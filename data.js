@@ -1,11 +1,11 @@
-// 自动生成的数据 - 更新时间: 2026-11-30T05:32:51.438920Z
+// 自动生成的数据 - 更新时间: 2026-12-01T13:29:06.377910Z
 const siteData = {
   "metadata": {
     "title": "伊朗战争追踪",
-    "lastUpdate": "2026-11-30T05:32:51.438873Z",
-    "totalEvents": 31,
+    "lastUpdate": "2026-12-01T13:29:06.377849Z",
+    "totalEvents": 33,
     "sources": {
-      "international": 17,
+      "international": 19,
       "iranian": 14,
       "social": 0,
       "osm": 0
@@ -13,44 +13,16 @@ const siteData = {
   },
   "events": [
     {
-      "id": "evt_2f7d9d66",
-      "title": "阿拉格奇表示，伊朗提出的“两天方案”以开放霍尔木兹海峡仍在谈判桌上",
-      "summary": "伊朗海军还表示，有三艘油轮在霍尔木兹海峡触雷，并指责美国提供了“误导性保证”。",
-      "date": "2026-11-30T03:57:40Z",
-      "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+      "id": "evt_85a5f9d5",
+      "title": "以色列极端分子在约旦河西岸纵火焚烧教堂，引发众怒",
+      "summary": "两座教堂遭到破坏，其中一座受损严重，袭击者留下了写有“圣战”字样的涂鸦。",
+      "date": "2026-12-01T13:10:07Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 32.0,
-        "lng": 53.0,
-        "name": "中东地区"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says"
-      }
-    },
-    {
-      "id": "evt_a7d0fc11",
-      "title": "以色列将根据新法律对首例巴勒斯坦人判处死刑",
-      "summary": "以色列军方打算根据修订后的法律起诉卡德里·萨马拉（Qadri Samara），他被指控在被占领的约旦河西岸杀害一名定居者。",
-      "date": "2026-11-30T02:04:11Z",
-      "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss"
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "category": "military",
@@ -65,20 +37,76 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Israel to seek death penalty for Palestinian in first case under new law"
+        "en": "Israeli extremists set fire to churches in West Bank, drawing outrage"
       }
     },
     {
-      "id": "evt_3bd88201",
-      "title": "以色列批准外国部队试点进入加沙地带以“解除哈马斯的武装”",
-      "summary": "以色列内阁批准首批由美国支持的国际稳定部队进入巴勒斯坦领土。",
-      "date": "2026-11-30T00:02:34Z",
-      "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+      "id": "evt_fe505032",
+      "title": "沙班的进球入围亚足联女足冠军联赛小组赛最佳进球提名",
+      "summary": "德黑兰——巴姆·卡通队前锋法蒂玛·沙班在对阵奈高香女子足球俱乐部的比赛中打入一粒精彩进球，该进球已入围亚足联女子冠军联赛（AWCL）小组赛最佳进球奖的提名，使这位伊朗前锋成为亚洲最优秀足球人才中的佼佼者。",
+      "date": "2026-12-01T12:52:59Z",
+      "url": "https://www.tehrantimes.com/news/532733/Shaban-s-goal-nominated-for-AWCL-Goal-of-the-Group-Stage",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/532733/Shaban-s-goal-nominated-for-AWCL-Goal-of-the-Group-Stage"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Shaban’s goal nominated for AWCL Goal of the Group Stage"
+      }
+    },
+    {
+      "id": "evt_badd5bdb",
+      "title": "卫生官员：15年来艾滋病毒感染率下降79%",
+      "summary": "德黑兰——伊朗卫生部传染病管理中心主任Qobad Moradi表示，过去15年来，伊朗的新增艾滋病毒感染病例数从5000–6000例降至不到2000例，降幅达79%。",
+      "date": "2026-12-01T12:27:50Z",
+      "url": "https://www.tehrantimes.com/news/532732/HIV-infections-drop-by-79-in-15-years-health-official",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/532732/HIV-infections-drop-by-79-in-15-years-health-official"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "HIV infections drop by 79% in 15 years: health official"
+      }
+    },
+    {
+      "id": "evt_7175638f",
+      "title": "以色列艾森科特与纳夫塔利·贝内特、亚伊尔·拉皮德达成联合政府协议",
+      "summary": "这位前军方首脑表示，在与主要合作伙伴达成联合协议后，他已接近组建政府。",
+      "date": "2026-12-01T12:25:28Z",
+      "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid?traffic_source=rss"
         }
       ],
       "category": "military",
@@ -93,23 +121,107 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’"
+        "en": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid"
       }
     },
     {
-      "id": "evt_17cba287",
-      "title": "伊朗战争直播：美国声称摧毁了伊朗在霍尔木兹海峡的布雷船",
-      "summary": "阿拉格齐表示，在与美国的间接谈判中“没有新的进展”，与此同时，沙特领导的联军与胡塞武装正在相互攻击。",
-      "date": "2026-11-30T00:00:00Z",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+      "id": "evt_40f7472f",
+      "title": "伊朗霍尔木兹甘省的3座新沿海城市重塑了该省的聚居格局和面向海洋的经济",
+      "summary": "德黑兰——霍尔木兹甘省通过规划建设三座新城，进入了沿海定居点发展的新阶段：位于班达尔阿巴斯以东的哈利杰法尔斯（波斯湾）、位于贾斯克的马克兰中部以及位于帕尔西安的库什克。",
+      "date": "2026-12-01T12:23:25Z",
+      "url": "https://www.tehrantimes.com/news/532730/Hormozgan-s-3-new-coastal-cities-redraw-settlement-sea-oriented",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/532730/Hormozgan-s-3-new-coastal-cities-redraw-settlement-sea-oriented"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Hormozgan’s 3 new coastal cities redraw settlement, sea-oriented economy in Iran"
+      }
+    },
+    {
+      "id": "evt_6bbcddc4",
+      "title": "能源部编制60项运营计划，以确保寒冷季节的电力供应稳定",
+      "summary": "德黑兰——能源部长强调了确保天然气供应紧张的省份稳定供电的必要性，宣布已编制60项年度寒冷期供电运营计划，并呼吁发布实施这些计划的必要命令。",
+      "date": "2026-12-01T12:13:36Z",
+      "url": "https://www.tehrantimes.com/news/532729/Energy-ministry-compiles-60-operational-plans-to-ensure-stable",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/532729/Energy-ministry-compiles-60-operational-plans-to-ensure-stable"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Energy ministry compiles 60 operational plans to ensure stable electricity supply in cold season"
+      }
+    },
+    {
+      "id": "evt_765636d9",
+      "title": "以色列定居者在约旦河西岸纵火焚烧三座教堂",
+      "summary": "以色列定居者袭击了一名教堂牧师，并在被占领的约旦河西岸纵火焚烧了三座教堂和一座清真寺。",
+      "date": "2026-12-01T12:00:20Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss"
         }
       ],
       "category": "military",
+      "location": {
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Israeli settlers set fire to three churches in West Bank"
+      }
+    },
+    {
+      "id": "evt_e7c0b684",
+      "title": "印度和巴基斯坦有了新的战场：Netflix",
+      "summary": "随着一部巴基斯坦剧集成为这两个邻国之间最新的导火索，Netflix正面临来自两国政府的压力。",
+      "date": "2026-12-01T11:44:16Z",
+      "url": "https://www.aljazeera.com/features/2026/12/1/india-and-pakistan-have-a-new-battlefield-netflix?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/features/2026/12/1/india-and-pakistan-have-a-new-battlefield-netflix?traffic_source=rss"
+        }
+      ],
+      "category": "political",
       "location": {
         "lat": 32.0,
         "lng": 53.0,
@@ -121,20 +233,20 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Iran war live: US claims to destroy Iranian mine-laying vessel in Hormuz"
+        "en": "India and Pakistan have a new battlefield: Netflix"
       }
     },
     {
-      "id": "evt_5bc5586a",
-      "title": "佩泽什基安：海军力量对于保护伊朗的战略利益至关重要",
-      "summary": "德黑兰——马苏德·佩泽什基安总统强调了加强伊朗海军能力以维护国家主权、保护海上边界和捍卫国家战略利益的重要性。",
-      "date": "2026-11-29T21:35:34Z",
-      "url": "https://www.tehrantimes.com/news/532679/Pezeshkian-Naval-power-essential-to-protecting-Iran-s-strategic",
+      "id": "evt_4e10c5f2",
+      "title": "成立国家工作组，促进无障碍旅游",
+      "summary": "德黑兰——伊朗已成立一个国家工作组，负责协调改善全国旅游业无障碍环境的工作，该工作组汇集了政府机构、私营部门代表、残疾人组织、旅游协会和学术专家。",
+      "date": "2026-12-01T11:36:05Z",
+      "url": "https://www.tehrantimes.com/news/532719/National-task-force-established-to-promote-accessible-tourism",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532679/Pezeshkian-Naval-power-essential-to-protecting-Iran-s-strategic"
+          "url": "https://www.tehrantimes.com/news/532719/National-task-force-established-to-promote-accessible-tourism"
         }
       ],
       "category": "military",
@@ -149,20 +261,20 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Pezeshkian: Naval power essential to protecting Iran’s strategic interests"
+        "en": "National task force established to promote accessible tourism"
       }
     },
     {
-      "id": "evt_e3a7ad94",
-      "title": "伊朗表示，国际原子能机构不能在拒绝谴责核设施袭击的同时要求进行视察",
-      "summary": "德黑兰——伊朗原子能组织（AEOI）负责人穆罕默德·埃斯拉米（Mohammad Eslami）重申了伊朗核活动的透明度，并表示国际原子能机构（IAEA）不能一方面要求对遭受军事袭击的设施进行视察，另一方面又拒绝谴责这些袭击。",
-      "date": "2026-11-29T21:29:29Z",
-      "url": "https://www.tehrantimes.com/news/532678/IAEA-cannot-demand-inspections-while-refusing-to-condemn-attacks",
+      "id": "evt_1b98ead0",
+      "title": "龙舟：在德黑兰体验体育旅游的新方式",
+      "summary": "德黑兰——在德黑兰的阿扎迪湖，划龙舟不仅仅是一项新奇的体育活动。它将团队合作、休闲娱乐以及开发伊朗首都旅游业鲜为人知的一面潜力融为一体。",
+      "date": "2026-12-01T11:33:32Z",
+      "url": "https://www.tehrantimes.com/news/532723/Dragon-boat-a-new-way-to-experience-sports-tourism-in-Tehran",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532678/IAEA-cannot-demand-inspections-while-refusing-to-condemn-attacks"
+          "url": "https://www.tehrantimes.com/news/532723/Dragon-boat-a-new-way-to-experience-sports-tourism-in-Tehran"
         }
       ],
       "category": "military",
@@ -177,20 +289,20 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "IAEA cannot demand inspections while refusing to condemn attacks on nuclear sites, Iran says"
+        "en": "Dragon boat, a new way to experience sports tourism in Tehran"
       }
     },
     {
-      "id": "evt_dd68abac",
-      "title": "佩泽什基安：伊朗寻求通过理性进行谈判，但不会屈服于胁迫",
-      "summary": "德黑兰——马苏德·佩泽什基安总统重申了伊朗愿意通过理性接触开展外交谈判，并强调该国不会屈服于侵略、威胁或恐吓企图。",
-      "date": "2026-11-29T21:25:42Z",
-      "url": "https://www.tehrantimes.com/news/532677/Pezeshkian-Iran-seeks-negotiations-through-reason-but-will",
+      "id": "evt_3fe84db2",
+      "title": "伊朗红新月会、红十字与红新月联会、红十字国际委员会讨论拓展人道主义合作的途径",
+      "summary": "德黑兰——伊朗红新月会（IRCS）负责人与红十字会与红新月会国际联合会（IFRC）和红十字国际委员会（ICRC）代表在日内瓦举行会议，讨论了扩大合作、加强人道主义危机防备和提升行动能力的途径。双方强调，有必要将拟议的合作框架转化为具体的方案和行动。",
+      "date": "2026-12-01T11:31:57Z",
+      "url": "https://www.tehrantimes.com/news/532727/IRCS-IFRC-ICRC-discuss-ways-to-expand-humanitarian-cooperation",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532677/Pezeshkian-Iran-seeks-negotiations-through-reason-but-will"
+          "url": "https://www.tehrantimes.com/news/532727/IRCS-IFRC-ICRC-discuss-ways-to-expand-humanitarian-cooperation"
         }
       ],
       "category": "military",
@@ -205,20 +317,48 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Pezeshkian: Iran seeks negotiations through reason, but will not submit to coercion"
+        "en": "IRCS, IFRC, ICRC discuss ways to expand humanitarian cooperation"
       }
     },
     {
-      "id": "evt_2e13ec34",
-      "title": "在霍尔木兹海峡紧张局势升级之际，一艘伊朗船只遭到袭击，两艘油轮发生爆炸",
-      "summary": "德黑兰——据伊朗陆军和伊朗伊斯兰革命卫队（IRGC）分别发表的声明，周日凌晨，一艘载有三人的伊朗渔船在伊朗南部锡里克县（Sirik County）沿海被一架美国无人机击中，同时，两艘油轮在霍尔木兹海峡触雷后爆炸并起火。",
-      "date": "2026-11-29T21:14:11Z",
-      "url": "https://www.tehrantimes.com/news/532676/Strike-on-Iranian-boat-two-tanker-explosions-amid-rising-tensions",
+      "id": "evt_e14fa76e",
+      "title": "在黎巴嫩被捕的叙利亚将军巴萨姆·哈桑是谁？",
+      "summary": "法国通缉的巴沙尔·阿萨德前顾问，涉嫌参与2013年叙利亚化学武器袭击。",
+      "date": "2026-12-01T11:28:32Z",
+      "url": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 33.8938,
+        "lng": 35.5018,
+        "name": "黎巴嫩"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?"
+      }
+    },
+    {
+      "id": "evt_a66a69f3",
+      "title": "伊朗警方代表团出席国际刑警组织大会会议",
+      "summary": "德黑兰——伊朗执法司令部的一个高级别代表团出席了在香港举行的国际刑警组织（INTERPOL）第94届大会，这次会议的重点是扩大国际警察合作、信息共享和打击跨国犯罪。",
+      "date": "2026-12-01T11:28:27Z",
+      "url": "https://www.tehrantimes.com/news/532725/Iranian-police-delegation-attends-INTERPOL-General-Assembly-meeting",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532676/Strike-on-Iranian-boat-two-tanker-explosions-amid-rising-tensions"
+          "url": "https://www.tehrantimes.com/news/532725/Iranian-police-delegation-attends-INTERPOL-General-Assembly-meeting"
         }
       ],
       "category": "military",
@@ -233,20 +373,20 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Strike on Iranian boat, two tanker explosions amid rising tensions in Strait of Hormuz"
+        "en": "Iranian police delegation attends INTERPOL General Assembly meeting"
       }
     },
     {
-      "id": "evt_b8eb0893",
-      "title": "美国不能再逃避其义务了",
-      "summary": "印度果阿邦——华盛顿必须放弃其胁迫政策，真诚地回应德黑兰的正当要求，并认识到不能通过威胁、军事施压或外交欺诈来重新开放霍尔木兹海峡。美国人民也发出了强有力的反战政治信号。",
-      "date": "2026-11-29T21:09:17Z",
-      "url": "https://www.tehrantimes.com/news/532675/America-cannot-duck-its-obligations-any-longer",
+      "id": "evt_d2f0c4b3",
+      "title": "冒险旅游在伊朗被认为具有巨大潜力",
+      "summary": "德黑兰——旅游业利益相关方表示，伊朗在发展探险旅游、吸引寻求亲近自然和体验式活动的国际游客方面具有巨大潜力，但该行业需要一个明确的监管框架、安全标准和协调一致的投资。",
+      "date": "2026-12-01T11:26:22Z",
+      "url": "https://www.tehrantimes.com/news/532722/Adventure-tourism-seen-as-having-significant-potential-in-Iran",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532675/America-cannot-duck-its-obligations-any-longer"
+          "url": "https://www.tehrantimes.com/news/532722/Adventure-tourism-seen-as-having-significant-potential-in-Iran"
         }
       ],
       "category": "military",
@@ -261,20 +401,20 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "America cannot duck its obligations any longer"
+        "en": "Adventure tourism seen as having significant potential in Iran"
       }
     },
     {
-      "id": "evt_3309f9f0",
-      "title": "伊朗加强对霍尔木兹海峡的控制；美国担心伊朗的势力范围，正在新建基地",
-      "summary": "德黑兰——伊朗伊斯兰革命卫队（IRGC）发言人侯赛因·莫希比（Hossein Mohebbi）准将重申，霍尔木兹海峡仍处于伊朗的控制和主权之下，并强调任何船只都不能在未经伊朗武装部队（特别是伊斯兰革命卫队）事先协调和授权的情况下通过这条战略水道。",
-      "date": "2026-11-29T20:59:29Z",
-      "url": "https://www.tehrantimes.com/news/532674/Iran-tightens-grip-on-Strait-of-Hormuz-US-builds-new-bases-fearing",
+      "id": "evt_8191813b",
+      "title": "土库曼斯坦有意借鉴伊朗在禁毒方面的专长",
+      "summary": "德黑兰——土库曼斯坦表示有兴趣通过扩大双边合作，借鉴伊朗在打击毒品方面的经验和成就。",
+      "date": "2026-12-01T11:00:29Z",
+      "url": "https://www.tehrantimes.com/news/532721/Turkmenistan-interested-in-drawing-on-Iran-s-expertise-in-counter-narcotics",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532674/Iran-tightens-grip-on-Strait-of-Hormuz-US-builds-new-bases-fearing"
+          "url": "https://www.tehrantimes.com/news/532721/Turkmenistan-interested-in-drawing-on-Iran-s-expertise-in-counter-narcotics"
         }
       ],
       "category": "military",
@@ -289,23 +429,135 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Iran tightens grip on Strait of Hormuz; US builds new bases fearing Iranian reach"
+        "en": "Turkmenistan interested in drawing on Iran’s expertise in counter-narcotics"
       }
     },
     {
-      "id": "evt_8791ffbd",
-      "title": "阿拉格契：经济合作组织在区域发展中发挥着战略作用",
-      "summary": "德黑兰——伊朗外交部长阿巴斯·阿拉格齐强调了经济合作组织（ECO）在区域发展中的战略作用，称其是加强成员国之间合作、为该地区建设更美好未来的重要且可靠的平台。",
-      "date": "2026-11-29T20:53:37Z",
-      "url": "https://www.tehrantimes.com/news/532673/Araghchi-ECO-plays-strategic-role-in-regional-development",
+      "id": "evt_3746fd32",
+      "title": "《巴勒斯坦周刊》：以色列杀害加沙官员；定居者失控暴行",
+      "summary": "以色列的袭击造成加沙高级官员丧生，而定居者的暴力行为日益凸显出以色列军方内部的分歧。",
+      "date": "2026-12-01T10:55:08Z",
+      "url": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Palestine weekly: Israel kills Gaza officials; settlers run amok"
+      }
+    },
+    {
+      "id": "evt_e35325b2",
+      "title": "土耳其足球场上展现对巴勒斯坦的声援",
+      "summary": "在伊斯坦布尔与贝西克塔斯队的比赛前，加拉塔萨雷队的球员们身穿支持巴勒斯坦的球衣。",
+      "date": "2026-12-01T09:54:24Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/palestine-solidarity-on-display-in-turkish-football?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/palestine-solidarity-on-display-in-turkish-football?traffic_source=rss"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "中东地区"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Palestine solidarity on display in Turkish football"
+      }
+    },
+    {
+      "id": "evt_7fec055d",
+      "title": "伊朗在纳杰夫开工建设10层医疗中心",
+      "summary": "伊朗红新月会（IRCS）已在伊拉克纳杰夫启动一座10层新医疗中心的建设，旨在为前往这座圣城的伊朗朝圣者提供更多医疗服务。",
+      "date": "2026-12-01T07:55:27Z",
+      "url": "https://www.tehrantimes.com/news/532718/Iran-Launches-Construction-of-10-Story-Medical-Center-in-Najaf",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532673/Araghchi-ECO-plays-strategic-role-in-regional-development"
+          "url": "https://www.tehrantimes.com/news/532718/Iran-Launches-Construction-of-10-Story-Medical-Center-in-Najaf"
         }
       ],
       "category": "military",
+      "location": {
+        "lat": 33.3152,
+        "lng": 44.3661,
+        "name": "伊拉克"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iran Launches Construction of 10-Story Medical Center in Najaf"
+      }
+    },
+    {
+      "id": "evt_13b0ba75",
+      "title": "保护巴勒斯坦人免受西岸定居者袭击的以色列退役将军",
+      "summary": "在今年定居者暴力行为激增之后，他们正试图防止巴勒斯坦人采摘橄榄时遭到袭击。",
+      "date": "2026-12-01T06:12:20Z",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "The retired Israeli generals protecting Palestinians from West Bank settler attacks"
+      }
+    },
+    {
+      "id": "evt_4889cfea",
+      "title": "新计划旨在使出口重回增长轨道",
+      "summary": "德黑兰——最高出口委员会秘书处负责人提到短期内难以弥补出口下滑的问题，并宣布了贸易促进组织支持出口商和简化贸易流程的计划。",
+      "date": "2026-12-01T00:40:00Z",
+      "url": "https://www.tehrantimes.com/news/532728/New-plans-aim-to-return-exports-to-a-growth-path",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/532728/New-plans-aim-to-return-exports-to-a-growth-path"
+        }
+      ],
+      "category": "diplomatic",
       "location": {
         "lat": 35.6892,
         "lng": 51.389,
@@ -317,23 +569,23 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Araghchi: ECO plays strategic role in regional development"
+        "en": "New plans aim to return exports to a growth path"
       }
     },
     {
-      "id": "evt_f80c0a2c",
-      "title": "俄罗斯特使警告称，美国在里海的特遣部队威胁到沿岸国家",
-      "summary": "德黑兰——俄罗斯驻伊朗大使警告称，五角大楼新成立的“铁门”特遣队（Task Force Iron Gate）的责任范围延伸至里海的过境航线，对五个沿岸国的利益和主权构成直接威胁。",
-      "date": "2026-11-29T20:47:14Z",
-      "url": "https://www.tehrantimes.com/news/532672/Russian-envoy-warns-US-task-force-in-Caspian-Sea-threatens-littoral",
+      "id": "evt_629f8745",
+      "title": "伊朗伊斯兰革命卫队海军表示，其对霍尔木兹海峡的情报和行动拥有全面掌控权",
+      "summary": "德黑兰——伊朗伊斯兰革命卫队（IRGC）海军表示，其对整个霍尔木兹海峡保持全面的情报和行动监视，并声称从东段到西段，这条战略水道的任何部分都未超出其控制范围。",
+      "date": "2026-11-30T20:14:37Z",
+      "url": "https://www.tehrantimes.com/news/532716/IRGC-Navy-says-it-maintains-full-intelligence-and-operational",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532672/Russian-envoy-warns-US-task-force-in-Caspian-Sea-threatens-littoral"
+          "url": "https://www.tehrantimes.com/news/532716/IRGC-Navy-says-it-maintains-full-intelligence-and-operational"
         }
       ],
-      "category": "military",
+      "category": "political",
       "location": {
         "lat": 35.6892,
         "lng": 51.389,
@@ -345,23 +597,23 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Russian envoy warns US task force in Caspian Sea threatens littoral states"
+        "en": "IRGC Navy says it maintains full intelligence and operational control over Strait of Hormuz"
       }
     },
     {
-      "id": "evt_1b56c3ef",
-      "title": "伊朗陆军参谋长：在伊朗的条件得到满足之前，霍尔木兹海峡将保持关闭",
-      "summary": "德黑兰——伊朗陆军司令阿米尔·哈塔米少将强调，在伊朗的条件得到满足之前，霍尔木兹海峡将保持封锁状态，并重申武装部队决心加强该国的海上力量，对侵略者予以严厉惩罚。",
-      "date": "2026-11-29T20:41:59Z",
-      "url": "https://www.tehrantimes.com/news/532671/Strait-of-Hormuz-to-remain-closed-until-Iran-s-conditions-are",
+      "id": "evt_b68f8d4f",
+      "title": "Elahiyeh书城放映克里斯蒂安·蒙吉的《峡湾》",
+      "summary": "德黑兰——周一，德黑兰的埃拉希耶书城放映了由克里斯蒂安·蒙久（Cristian Mungiu）编剧、导演并联合制作的2026年法律惊悚片家庭剧情片《峡湾》（Fjord）。",
+      "date": "2026-11-30T20:01:02Z",
+      "url": "https://www.tehrantimes.com/news/532636/Elahiyeh-Book-City-screens-Cristian-Mungiu-s-Fjord",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532671/Strait-of-Hormuz-to-remain-closed-until-Iran-s-conditions-are"
+          "url": "https://www.tehrantimes.com/news/532636/Elahiyeh-Book-City-screens-Cristian-Mungiu-s-Fjord"
         }
       ],
-      "category": "military",
+      "category": "diplomatic",
       "location": {
         "lat": 35.6892,
         "lng": 51.389,
@@ -373,27 +625,27 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Strait of Hormuz to remain closed until Iran’s conditions are met: army chief"
+        "en": "Elahiyeh Book City screens Cristian Mungiu’s ‘Fjord’"
       }
     },
     {
-      "id": "evt_91cae644",
-      "title": "高级神职人员认可哈梅内伊阿亚图拉为宗教权威",
-      "summary": "德黑兰——三名伊朗高级神职人员认可伊斯兰革命领袖阿亚图拉·赛义德·穆吉塔巴·侯赛尼·哈梅内伊（Ayatollah Seyyed Mojtaba Hosseini Khamenei）为合格的宗教效仿权威（Marja），确认他有资格发布宗教裁决，并在伊斯兰教法事务上得到信众的效仿。",
-      "date": "2026-11-29T20:39:32Z",
-      "url": "https://www.tehrantimes.com/news/532670/Senior-clerics-endorse-Ayatollah-Khamenei-as-Marja",
+      "id": "evt_60d2bc45",
+      "title": "黎巴嫩逮捕了因涉嫌与化学武器袭击有关而被通缉的叙利亚前将军",
+      "summary": "巴萨姆·哈桑（Bassam al-Hassan）曾负责监督叙利亚的化学武器计划，并曾担任被推翻的总统巴沙尔·阿萨德（Bashar al-Assad）的高级顾问。",
+      "date": "2026-11-30T19:37:09Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532670/Senior-clerics-endorse-Ayatollah-Khamenei-as-Marja"
+          "type": "international",
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "category": "military",
       "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
+        "lat": 33.8938,
+        "lng": 35.5018,
+        "name": "黎巴嫩"
       },
       "languages": [
         "zh",
@@ -401,27 +653,27 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Senior clerics endorse Ayatollah Khamenei as Marja"
+        "en": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks"
       }
     },
     {
-      "id": "evt_56ed89e5",
-      "title": "议会批准情报部结构改革",
-      "summary": "德黑兰——伊朗议员周日批准了一项快速修订《情报部设立法》的计划中的第1条，该条引入了两项重大结构性变革：在情报部任命一名最高领袖代表，以及设立一个独立的保护组织。",
-      "date": "2026-11-29T20:35:49Z",
-      "url": "https://www.tehrantimes.com/news/532669/Majlis-approves-reform-of-Intelligence-Ministry-structure",
+      "id": "evt_723c3010",
+      "title": "近东救济工程处主任专员在接受英国广播公司采访时表示，以色列新政府是重塑关系的契机",
+      "summary": "克里斯蒂安·桑德斯还表示，如果实施得当，允许所谓的国际稳定部队进入加沙的试点项目可能会奏效。",
+      "date": "2026-11-30T18:41:40Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532669/Majlis-approves-reform-of-Intelligence-Ministry-structure"
+          "type": "international",
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "category": "military",
       "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
       },
       "languages": [
         "zh",
@@ -429,27 +681,27 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Majlis approves reform of Intelligence Ministry structure"
+        "en": "New Israeli government is opportunity for reset, Unrwa chief tells BBC"
       }
     },
     {
-      "id": "evt_5756680a",
-      "title": "以色列的空袭和推土机不断摧毁黎巴嫩南部的村庄",
-      "summary": "德黑兰——本周末，以色列的飞机、大炮和推土机再次蹂躏黎巴嫩南部，从边境地带到利塔尼河以北的村庄都遭到袭击，而由美国斡旋的“停火框架”则被揭露为一场空洞的闹剧。",
-      "date": "2026-11-29T20:24:56Z",
-      "url": "https://www.tehrantimes.com/news/532664/Israeli-airstrikes-and-bulldozers-keep-erasing-southern-Lebanese",
+      "id": "evt_a024f31c",
+      "title": "胡塞武装称其袭击目标是沙特天然气设施和吉达港",
+      "summary": "此次袭击发生之际，沙特领导的联军表示，他们袭击了由胡塞武装控制的也门拉斯伊萨港。",
+      "date": "2026-11-29T21:25:49Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532664/Israeli-airstrikes-and-bulldozers-keep-erasing-southern-Lebanese"
+          "type": "international",
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "category": "military",
       "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
+        "lat": 15.5527,
+        "lng": 47.5198,
+        "name": "也门"
       },
       "languages": [
         "zh",
@@ -457,27 +709,27 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Israeli airstrikes and bulldozers keep erasing southern Lebanese villages"
+        "en": "Houthis say they targeted Saudi gas facilities and port of Jeddah"
       }
     },
     {
-      "id": "evt_431c2ba1",
-      "title": "也门的胡塞武装已使沙特阿拉伯变得极度脆弱",
-      "summary": "德黑兰——也门的安萨尔拉运动与沙特阿拉伯正陷入一轮不断升级的导弹和无人机袭击、空袭和报复性威胁之中，双方日益将战略性经济基础设施和港口作为目标。",
-      "date": "2026-11-29T20:24:42Z",
-      "url": "https://www.tehrantimes.com/news/532661/Yemen-s-Ansarallah-has-turned-Saudi-Arabia-highly-vulnerable",
+      "id": "evt_da166321",
+      "title": "据报道，以色列领导层对手讨论分歧，但未计划进一步会谈",
+      "summary": "看守总理本雅明·内塔尼亚胡和反对党领袖加迪·艾森科特曾试图弥合他们之间的“重大分歧”。",
+      "date": "2026-11-29T14:47:03Z",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532661/Yemen-s-Ansarallah-has-turned-Saudi-Arabia-highly-vulnerable"
+          "type": "international",
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "category": "military",
       "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
       },
       "languages": [
         "zh",
@@ -485,41 +737,13 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Yemen’s Ansarallah has turned Saudi Arabia highly vulnerable"
-      }
-    },
-    {
-      "id": "evt_6fc68329",
-      "title": "叙利亚的教堂敲响警钟",
-      "summary": "德黑兰——关于大马士革新政府下基督徒面临的真正危险的警告声音越来越大。",
-      "date": "2026-11-29T20:24:08Z",
-      "url": "https://www.tehrantimes.com/news/532663/Syrian-churches-sound-the-alarm",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532663/Syrian-churches-sound-the-alarm"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Syrian churches sound the alarm"
+        "en": "Israeli leadership rivals discuss differences but no more talks planned, reports say"
       }
     },
     {
       "id": "evt_e66fb7b9",
       "title": "在沙特阿拉伯境内，胡塞武装的袭击考验着该国的安全形象",
-      "summary": "尽管发生了袭击，但利雅得的市场和餐厅仍然熙熙攘攘，居民对政府保护他们的能力表示信任。",
+      "summary": "尽管发生了袭击事件，但利雅得的市场和餐厅仍然熙熙攘攘，居民表示相信政府会保护他们。",
       "date": "2026-11-27T06:04:51Z",
       "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -546,7 +770,7 @@ const siteData = {
     },
     {
       "id": "evt_3a6c6b23",
-      "title": "科威特发生空袭，两名意大利人丧生，伊朗否认对此负责",
+      "title": "科威特空袭造成两名意大利人死亡，伊朗否认对此负责",
       "summary": "据意大利外交部称，这对夫妇是德国莱茵金属公司的技术人员。",
       "date": "2026-11-26T21:17:53Z",
       "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
@@ -575,7 +799,7 @@ const siteData = {
     {
       "id": "evt_343453e2",
       "title": "以色列对加沙的空袭造成八名巴勒斯坦人死亡，其中包括哈马斯政治官员及其妻子",
-      "summary": "这些杀戮是以色列针对其所称的哈马斯目标的一系列几乎每天发生的袭击中的最新一次。",
+      "summary": "这些杀戮是以色列针对其所称的哈马斯目标近乎每日发动的一系列袭击中的最新一次。",
       "date": "2026-11-26T10:14:08Z",
       "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -602,8 +826,8 @@ const siteData = {
     },
     {
       "id": "evt_3f3a2e24",
-      "title": "伊朗抗议活动后，死刑女囚发出绝望呼吁",
-      "summary": "人权组织表示，被判处死刑的女抗议者和持不同政见者人数之多，是几十年来所罕见的。",
+      "title": "伊朗抗议活动后，死刑女囚发出绝望的呼吁",
+      "summary": "人权组织表示，被判处死刑的女抗议者和持不同政见者的人数之多，是几十年来所罕见的。",
       "date": "2026-11-26T06:01:58Z",
       "url": "https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -657,177 +881,9 @@ const siteData = {
       }
     },
     {
-      "id": "evt_a851cafa",
-      "title": "以色列空袭炸死加沙市哈马斯高级安全官员及其家人",
-      "summary": "据医生称，哈马斯在加沙北部地区的内部安全部门负责人穆罕默德·阿布·奥夫（Mohammed Abu al-Ouf）与妻子和两个十几岁的女儿一同遇害。",
-      "date": "2026-11-25T14:06:13Z",
-      "url": "https://www.bbc.co.uk/news/articles/cmd718zydz9qo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cmd718zydz9qo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Israeli strike kills senior Hamas security official and family in Gaza City"
-      }
-    },
-    {
-      "id": "evt_4eb30bb6",
-      "title": "抗议者呼吁以色列释放未被起诉的巴勒斯坦学生",
-      "summary": "26岁的马赫迪·通西（Mahdi Tunsi）本月早些时候被从大学宿舍带走，此后一直被关押，但未被起诉。",
-      "date": "2026-11-25T10:03:42Z",
-      "url": "https://www.bbc.co.uk/news/articles/cw62p8z9edjlo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cw62p8z9edjlo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Protesters call on Israel to free Palestinian student held without charge"
-      }
-    },
-    {
-      "id": "evt_7d8af312",
-      "title": "以色列空袭炸死加沙的哈马斯内部安全负责人",
-      "summary": "据报道，努伊姆·阿布·纳赫勒（Naeem Abu Nahel）是周二以色列空袭中丧生的七名巴勒斯坦人之一，他上任仅两个月。",
-      "date": "2026-11-24T15:35:53Z",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Israeli air strike kills Hamas internal security chief in Gaza"
-      }
-    },
-    {
-      "id": "evt_a690ad61",
-      "title": "战争爆发两年后，叙利亚地雷伤亡人数飙升",
-      "summary": "数据显示，在因冲突遗留爆炸物而死伤的人中，有近1000名儿童。",
-      "date": "2026-11-24T15:17:28Z",
-      "url": "https://www.bbc.co.uk/news/articles/c893rl37ywdgo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c893rl37ywdgo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 33.5138,
-        "lng": 36.2765,
-        "name": "叙利亚"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Land mine casualties soar in Syria, two years after war"
-      }
-    },
-    {
-      "id": "evt_14f687e0",
-      "title": "律师称，伊朗当局鞭打了未戴头巾演出的女歌手",
-      "summary": "据报道，帕拉斯图·艾哈迈迪、三名音乐家和一名制作人均在库姆市被鞭刑74下。",
-      "date": "2026-11-23T18:04:20Z",
-      "url": "https://www.bbc.co.uk/news/articles/cq1j6585l5g6o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cq1j6585l5g6o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 32.0,
-        "lng": 53.0,
-        "name": "中东地区"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iranian authorities flog singer who performed without hijab, lawyers say"
-      }
-    },
-    {
-      "id": "evt_5620f6e4",
-      "title": "乐施会表示，以色列的袭击已将加沙变成“有毒的荒地”",
-      "summary": "报告指出，由于以色列的行动，几乎整个加沙地带都有可能受到污染的迹象。",
-      "date": "2026-11-23T17:07:25Z",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4gzzxvxl3o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c8r4gzzxvxl3o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Israeli attacks have turned Gaza into 'toxic wasteland', Oxfam says"
-      }
-    },
-    {
       "id": "evt_c0837b61",
-      "title": "也门胡塞武装的推进可能进一步 destabilise 全球经济",
-      "summary": "BBC的安全事务记者撰文指出，伊朗支持的胡塞武装正在取得进展，其推进可能带来危险的后果。",
+      "title": "也门胡塞武装的推进可能进一步破坏全球经济的稳定",
+      "summary": "BBC安全事务记者撰文指出，伊朗支持的胡塞武装正在取得进展，其推进可能带来危险的后果。",
       "date": "2026-11-16T21:40:07Z",
       "url": "https://www.bbc.co.uk/news/articles/cmy97qperq9eo?at_medium=RSS&at_campaign=rss",
       "sources": [
