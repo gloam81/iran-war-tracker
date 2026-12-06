@@ -1,11 +1,11 @@
-// 自动生成的数据 - 更新时间: 2026-12-05T05:32:24.338151Z
+// 自动生成的数据 - 更新时间: 2026-12-06T05:10:55.794463Z
 const siteData = {
   "metadata": {
     "title": "伊朗战争追踪",
-    "lastUpdate": "2026-12-05T05:32:24.338118Z",
-    "totalEvents": 35,
+    "lastUpdate": "2026-12-06T05:10:55.794378Z",
+    "totalEvents": 37,
     "sources": {
-      "international": 21,
+      "international": 23,
       "iranian": 14,
       "social": 0,
       "osm": 0
@@ -13,72 +13,16 @@ const siteData = {
   },
   "events": [
     {
-      "id": "evt_755d6df6",
-      "title": "特朗普称，美国F-16战斗机飞行员在霍尔木兹海峡附近坠机后获救",
-      "summary": "美国总统特朗普证实，一架F-16战斗机在阿曼海岸坠毁后，飞行员已安全获救。",
-      "date": "2026-12-05T04:16:28Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+      "id": "evt_1f25384b",
+      "title": "以色列超正统派领袖讨论艾森科特的联合政府提议",
+      "summary": "随着艾森科特面临组建新政府的最后期限，关于兵役豁免的谈判仍在继续。",
+      "date": "2026-12-06T02:28:16Z",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss"
-        }
-      ],
-      "category": "political",
-      "location": {
-        "lat": 32.0,
-        "lng": 53.0,
-        "name": "中东地区"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz"
-      }
-    },
-    {
-      "id": "evt_f6756993",
-      "title": "武装分子在巴基斯坦的巴里克铜金矿劫持外国人士为人质",
-      "summary": "俾路支省首席部长表示，巴基斯坦安全部队正在开展解救人质的行动。",
-      "date": "2026-12-05T03:10:28Z",
-      "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss"
-        }
-      ],
-      "category": "political",
-      "location": {
-        "lat": 32.0,
-        "lng": 53.0,
-        "name": "中东地区"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine"
-      }
-    },
-    {
-      "id": "evt_53332822",
-      "title": "人权组织敦促调查以色列涉嫌在加沙掠夺财产的行为",
-      "summary": "欧洲-地中海人权观察组织（Euro-Med Human Rights Monitor）提出以色列从加沙废墟中向欧洲出口金属的嫌疑。",
-      "date": "2026-12-05T01:21:19Z",
-      "url": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss"
         }
       ],
       "category": "military",
@@ -93,20 +37,20 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Rights group urges probe into suspected Israeli looting of property in Gaza"
+        "en": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal"
       }
     },
     {
-      "id": "evt_edca18d7",
-      "title": "伊朗战争直播：美国空军F-16战斗机在霍尔木兹海峡附近坠毁",
-      "summary": "一架美国F-16战斗机在霍尔木兹海峡附近坠毁，飞行员获救，事故原因正在调查中。",
-      "date": "2026-12-05T00:00:00Z",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+      "id": "evt_1c25feb7",
+      "title": "真主党抗议活动中，手榴弹炸伤黎巴嫩安全部队",
+      "summary": "在真主党支持者举行的抗议活动中发生的冲突中，有80多名黎巴嫩士兵和安保人员受伤。",
+      "date": "2026-12-06T02:19:56Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss"
         }
       ],
       "category": "military",
@@ -121,20 +65,20 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz"
+        "en": "Grenade injures Lebanese security forces during Hezbollah protests"
       }
     },
     {
-      "id": "evt_dec0eaf7",
-      "title": "人权组织称，一名巴勒斯坦人在以色列监狱中因医疗疏忽而死亡",
-      "summary": "巴塞姆·奥梅尔是自以色列对加沙发动战争以来已知在以色列羁押中死亡的93名巴勒斯坦人之一。",
-      "date": "2026-12-04T23:47:16Z",
-      "url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+      "id": "evt_dbd11fd4",
+      "title": "为什么以色列的四旋翼无人机要向加沙空投香烟？",
+      "summary": "以色列的四轴飞行器正在向加沙空投香烟、咖啡和打火机，以及传单。",
+      "date": "2026-12-06T02:00:38Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss"
         }
       ],
       "category": "military",
@@ -149,20 +93,48 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Palestinian dies of medical neglect in Israeli prison, rights groups say"
+        "en": "Why are Israeli quadcopters dropping cigarettes on Gaza?"
       }
     },
     {
-      "id": "evt_337579ea",
-      "title": "阿富汗塔利班指责巴基斯坦纵容“伊斯兰国”的毒品种植园蓬勃发展",
-      "summary": "阿富汗外交部长指责巴基斯坦窝藏“伊斯兰国”武装分子，并允许其种植高利润的罂粟。",
-      "date": "2026-12-04T23:45:38Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss",
+      "id": "evt_da6c1974",
+      "title": "伊朗战争直播：伊朗伊斯兰革命卫队称有五艘油轮起火；真主党在贝鲁特举行抗议活动",
+      "summary": "真主党表示，其支持者将继续抗议将武器案件提交该国最高法院的决定。",
+      "date": "2026-12-06T00:00:00Z",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "中东地区"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut"
+      }
+    },
+    {
+      "id": "evt_19a78a1e",
+      "title": "Full Stop组织将巴勒斯坦行动组织（Palestine Action）的抗议者从“恐怖主义”指控中解救出来",
+      "summary": "一名英国警官告诉一名抗议者，在“巴勒斯坦行动”的标语上加一个句号就可以避免被捕。",
+      "date": "2026-12-05T23:47:47Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss"
         }
       ],
       "category": "political",
@@ -177,20 +149,356 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish"
+        "en": "Full stop saves Palestine Action protester from ‘terrorism’ arrest"
       }
     },
     {
-      "id": "evt_53dc5c7e",
-      "title": "德黑兰的艺术画廊里有什么？",
-      "summary": "Sharif画廊正在举办Bahar Sohrab的绘画作品展。 \n这场名为“Simorgh”的展览将于12月18日在画廊结束，画廊地址为库德斯广场附近的沙里亚提大街马赫鲁扎德巷11号。",
-      "date": "2026-12-04T17:54:49Z",
-      "url": "https://www.tehrantimes.com/news/532793/What-s-in-Tehran-art-galleries",
+      "id": "evt_1c0b0f43",
+      "title": "伯利恒圣诞树在动荡时期亮起",
+      "summary": "自加沙战争期间暂停庆祝活动以来，伯利恒已是第二年在马槽广场点亮圣诞树。",
+      "date": "2026-12-05T23:39:45Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.5,
+        "lng": 34.47,
+        "name": "加沙"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Bethlehem Christmas tree lights up during troubled times"
+      }
+    },
+    {
+      "id": "evt_3b458545",
+      "title": "伊朗称，五艘油轮在霍尔木兹海峡起火。",
+      "summary": "伊朗伊斯兰革命卫队的海军部队称，这些船只正在非法运输原油，并使用“未经授权的航线”。",
+      "date": "2026-12-05T23:34:18Z",
+      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "中东地区"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Five oil tankers catch fire in Strait of Hormuz, Iran says"
+      }
+    },
+    {
+      "id": "evt_2dbce9b3",
+      "title": "Google地图如何辜负巴勒斯坦人",
+      "summary": "半岛电视台的莱拉·瓦拉赫（Leila Warah）解释了谷歌的地图系统是如何助长以色列占领行为的正常化。",
+      "date": "2026-12-05T22:38:26Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "How Google Maps is failing Palestinians"
+      }
+    },
+    {
+      "id": "evt_9f59eed8",
+      "title": "佩泽什基安呼吁加强伊朗与泰国的关系并扩大合作",
+      "summary": "德黑兰——伊朗总统马苏德·佩泽什基安呼吁伊朗与泰国加强关系并扩大合作，并表示希望两国长期关系将进入一个更加活跃的阶段。",
+      "date": "2026-12-05T19:26:12Z",
+      "url": "https://www.tehrantimes.com/news/532864/Pezeshkian-calls-for-stronger-Iran-Thailand-ties-and-expanded",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532793/What-s-in-Tehran-art-galleries"
+          "url": "https://www.tehrantimes.com/news/532864/Pezeshkian-calls-for-stronger-Iran-Thailand-ties-and-expanded"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Pezeshkian calls for stronger Iran-Thailand ties and expanded cooperation"
+      }
+    },
+    {
+      "id": "evt_eb0c064c",
+      "title": "伊朗伊斯兰革命卫队（IRGC）展示了具备集群攻击能力的升级版Paveh巡航导弹",
+      "summary": "德黑兰——伊朗伊斯兰革命卫队（IRGC）已揭幕其Paveh巡航导弹的升级版，该导弹具备飞行中通信能力，据报道，这使多枚导弹能够在作战期间交换信息并协调其行动。",
+      "date": "2026-12-05T19:22:35Z",
+      "url": "https://www.tehrantimes.com/news/532863/IRGC-unveils-upgraded-Paveh-cruise-missile-with-swarm-attack",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/532863/IRGC-unveils-upgraded-Paveh-cruise-missile-with-swarm-attack"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "IRGC unveils upgraded Paveh cruise missile with swarm-attack capability"
+      }
+    },
+    {
+      "id": "evt_349d0b0b",
+      "title": "伊朗：西方对制裁的重新包装是“玩世不恭”地企图使犯罪合法化",
+      "summary": "德黑兰——伊朗谴责西方国家企图通过将单边制裁重新包装为“定向”和“智能”措施等名目来使其合法化，并称此举是玩世不恭地企图为德黑兰认为违反国际法和构成危害人类罪的行为洗白。",
+      "date": "2026-12-05T19:16:26Z",
+      "url": "https://www.tehrantimes.com/news/532862/Western-rebranding-of-sanctions-a-cynical-bid-to-legitimize",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/532862/Western-rebranding-of-sanctions-a-cynical-bid-to-legitimize"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Western rebranding of sanctions a ‘cynical’ bid to legitimize crimes: Iran"
+      }
+    },
+    {
+      "id": "evt_2d43ed87",
+      "title": "《人类欲望画廊》有声书已发布",
+      "summary": "德黑兰——伊朗作家莫森·法拉吉（Mohsen Faraji）的短篇小说集《人类欲望画廊》（Gallery of Human Desires）有声读物已由Avaye Chirok研究所出版，由巴赫曼·瓦赫舒尔（Bahman Vakhshour）朗读。",
+      "date": "2026-12-05T19:05:43Z",
+      "url": "https://www.tehrantimes.com/news/532837/Audiobook-of-Gallery-of-Human-Desires-released",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/532837/Audiobook-of-Gallery-of-Human-Desires-released"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Audiobook of ‘Gallery of Human Desires’ released"
+      }
+    },
+    {
+      "id": "evt_64381317",
+      "title": "IAF将放映获奖纪录片《你可以看到一切》（You Can See Everything）",
+      "summary": "德黑兰——德黑兰的伊朗艺术家论坛（IAF）将于周日上映由内森·菲尔德（Nathan Fielder）和兰斯·奥本海姆（Lance Oppenheim）执导和制作的2026年美国纪录片《你可以看到一切》（You Can See Everything）。",
+      "date": "2026-12-05T19:05:28Z",
+      "url": "https://www.tehrantimes.com/news/532834/IAF-to-screen-award-winning-documentary-You-Can-See-Everything",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/532834/IAF-to-screen-award-winning-documentary-You-Can-See-Everything"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "IAF to screen award-winning documentary ‘You Can See Everything’"
+      }
+    },
+    {
+      "id": "evt_942364e3",
+      "title": "三岛由纪夫的《葵姬》在哈蒙剧院上演",
+      "summary": "德黑兰——日本剧作家三岛由纪夫创作的戏剧《葵姬》正在德黑兰的哈蒙剧院上演。",
+      "date": "2026-12-05T19:04:50Z",
+      "url": "https://www.tehrantimes.com/news/532835/Yukio-Mishima-s-The-Lady-Aoi-on-stage-at-Hamoon-Theater",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/532835/Yukio-Mishima-s-The-Lady-Aoi-on-stage-at-Hamoon-Theater"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Yukio Mishima’s “The Lady Aoi” on stage at Hamoon Theater"
+      }
+    },
+    {
+      "id": "evt_cff911c4",
+      "title": "首届“鲁霍拉的战士”国际诗歌大会在霍梅因开幕",
+      "summary": "德黑兰——首届“鲁霍拉的战士”国际诗歌大会于周五在伊朗中部城市霍梅因的伊玛目·霍梅尼历史故居开幕，诗人、文化界人士、官员和烈士家属齐聚一堂，共同参加这场彰显诗歌在捍卫伊斯兰革命理想和抵抗文化方面作用的盛会。",
+      "date": "2026-12-05T19:03:11Z",
+      "url": "https://www.tehrantimes.com/news/532838/First-intl-Soldier-of-Ruhollah-poetry-congress-opens-in-Khomein",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/532838/First-intl-Soldier-of-Ruhollah-poetry-congress-opens-in-Khomein"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "First intl. ‘Soldier of Ruhollah’ poetry congress opens in Khomein"
+      }
+    },
+    {
+      "id": "evt_182909e4",
+      "title": "民意调查显示，如今一半的美国年轻人将以色列称为敌人",
+      "summary": "德黑兰——12月3日发布的里根研究所调查显示，如今，半数30岁以下的美国人认为以色列是美国的敌人，反对向以色列提供武器的美国人多于支持者。",
+      "date": "2026-12-05T17:51:30Z",
+      "url": "https://www.tehrantimes.com/news/532852/Half-of-young-Americans-now-call-Israel-an-enemy-poll-finds",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/532852/Half-of-young-Americans-now-call-Israel-an-enemy-poll-finds"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Half of young Americans now call Israel an enemy, poll finds"
+      }
+    },
+    {
+      "id": "evt_34ea1a23",
+      "title": "黎巴嫩抗议活动进入第五天，真主党领导人誓言“侵略不会得逞”",
+      "summary": "德黑兰——真主党秘书长纳伊姆·卡西姆（Naim Qassem）周六宣布发起一场“捍卫我们的存在”的运动，以对抗他所称的贝鲁特的“监护当局”，与此同时，针对达尔拜达尔（Dahr al-Baydar）爆炸物案件的抗议活动已进入连续第五天。",
+      "date": "2026-12-05T17:51:04Z",
+      "url": "https://www.tehrantimes.com/news/532851/Fifth-day-of-protests-in-Lebanon-as-Hezbollah-leader-vows-aggression",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/532851/Fifth-day-of-protests-in-Lebanon-as-Hezbollah-leader-vows-aggression"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Fifth day of protests in Lebanon as Hezbollah leader vows ‘aggression will not pass’"
+      }
+    },
+    {
+      "id": "evt_bbf1093c",
+      "title": "经济合作组织（ECO）走廊能力的机遇",
+      "summary": "《凯汉报》在一篇文章中重点报道了在德黑兰举行的第18届经济合作组织峰会。该报写道，此次峰会为审视经济合作组织成员国的过境和走廊能力提供了机会。中亚内陆国家依靠邻国的过境路线来获得通往公海和国际市场的通道。",
+      "date": "2026-12-05T17:50:37Z",
+      "url": "https://www.tehrantimes.com/news/532861/Opportunity-for-ECO-s-corridor-capacities",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/532861/Opportunity-for-ECO-s-corridor-capacities"
         }
       ],
       "category": "diplomatic",
@@ -205,20 +513,20 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "What’s in Tehran art galleries"
+        "en": "Opportunity for ECO's corridor capacities"
       }
     },
     {
-      "id": "evt_aadfbae2",
-      "title": "Ali Boozari入选博洛尼亚童书展第61届插画展评委会",
-      "summary": "德黑兰——伊朗艺术家阿里·布扎里（Ali Boozari）已被选为第61届插画展的评委，该展览将于2027年4月在意大利博洛尼亚举行的博洛尼亚童书展期间举办。",
-      "date": "2026-12-04T17:54:16Z",
-      "url": "https://www.tehrantimes.com/news/532792/Ali-Boozari-selected-for-jury-of-61st-Illustrators-Exhibition",
+      "id": "evt_e372be80",
+      "title": "官员表示，德黑兰经合组织峰会削弱了孤立伊朗的努力",
+      "summary": "德黑兰——伊朗官员表示，第18届经济合作组织（ECO）峰会在德黑兰成功举行，区域各国派出了高级别代表团与会，这打击了孤立伊朗的企图，并彰显了伊朗承受经济压力的能力。",
+      "date": "2026-12-05T17:47:47Z",
+      "url": "https://www.tehrantimes.com/news/532860/Tehran-ECO-summit-undermines-efforts-to-isolate-Iran-officials",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532792/Ali-Boozari-selected-for-jury-of-61st-Illustrators-Exhibition"
+          "url": "https://www.tehrantimes.com/news/532860/Tehran-ECO-summit-undermines-efforts-to-isolate-Iran-officials"
         }
       ],
       "category": "military",
@@ -233,20 +541,20 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Ali Boozari selected for jury of 61st Illustrators Exhibition at Bologna Children's Book Fair"
+        "en": "Tehran ECO summit undermines efforts to isolate Iran, officials say"
       }
     },
     {
-      "id": "evt_d49ce711",
-      "title": "一本关于以色列大学如何参与暴力侵害巴勒斯坦人的行为的书籍以波斯文出版",
-      "summary": "德黑兰——玛雅·温德（Maya Wind）所著的《象牙塔与钢铁之塔：以色列大学如何剥夺巴勒斯坦人的自由》一书的波斯文译本已在伊朗各地的书店上架。",
-      "date": "2026-12-04T17:53:50Z",
-      "url": "https://www.tehrantimes.com/news/532794/Book-on-how-Israeli-universities-collaborate-in-violence-against",
+      "id": "evt_49c9480b",
+      "title": "伊朗称，美国F-16战斗机被另一架美国战斗机击落",
+      "summary": "德黑兰——伊朗哈塔姆·安比亚中央指挥部发言人表示，一架美国F-16战斗机在霍尔木兹海峡附近坠毁，被另一架美国F-16发射的导弹击中，他称该事件是美国军方指挥结构内部存在严重混乱的证据。",
+      "date": "2026-12-05T17:42:08Z",
+      "url": "https://www.tehrantimes.com/news/532859/US-F-16-was-downed-by-another-American-fighter-jet-Iran-says",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532794/Book-on-how-Israeli-universities-collaborate-in-violence-against"
+          "url": "https://www.tehrantimes.com/news/532859/US-F-16-was-downed-by-another-American-fighter-jet-Iran-says"
         }
       ],
       "category": "military",
@@ -261,20 +569,20 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Book on how Israeli universities collaborate in violence against Palestinians published in Persian"
+        "en": "US F-16 was downed by another American fighter jet, Iran says"
       }
     },
     {
-      "id": "evt_94b7ee15",
-      "title": "以色列的侵略和冬季洪灾使加沙流离失所者营地沦为灾区",
-      "summary": "德黑兰——自周三以来，加沙地带遭受冬季暴雨袭击，67个流离失所者安置点的2.25万多顶帐篷被淹，低洼的难民营变成了污水横流的洼地，而以色列的炮火仍在不断轰击流离失所的家庭。",
-      "date": "2026-12-04T17:52:47Z",
-      "url": "https://www.tehrantimes.com/news/532812/Israeli-aggression-and-winter-floods-turn-Gaza-displacement-camps",
+      "id": "evt_e01bea07",
+      "title": "伊朗致力于和平与谈判，绝不屈服于胁迫",
+      "summary": "德黑兰——伊朗总统马苏德·佩泽什基安重申了伊朗对和平与平等基础上的公平谈判的承诺，强调该国绝不会屈服于胁迫或恐吓，同时他还阐述了德黑兰对地区局势发展以及与邻国关系的立场。",
+      "date": "2026-12-05T17:38:35Z",
+      "url": "https://www.tehrantimes.com/news/532858/Iran-committed-to-peace-and-negotiations-without-yielding-to",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532812/Israeli-aggression-and-winter-floods-turn-Gaza-displacement-camps"
+          "url": "https://www.tehrantimes.com/news/532858/Iran-committed-to-peace-and-negotiations-without-yielding-to"
         }
       ],
       "category": "military",
@@ -289,48 +597,20 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Israeli aggression and winter floods turn Gaza displacement camps into disaster zones"
+        "en": "Iran committed to peace and negotiations without yielding to coercion"
       }
     },
     {
-      "id": "evt_36dcdb1d",
-      "title": "美国和沙特阿拉伯的操纵将黎巴嫩推向内乱，同时妖魔化抵抗力量",
-      "summary": "黎巴嫩南部——以色列继续占领黎巴嫩南部的大片地区，摧毁整座村庄，用白磷炸弹轰炸农田，绑架黎巴嫩公民，同时拒绝红十字国际委员会探视被拘留者。",
-      "date": "2026-12-04T17:51:45Z",
-      "url": "https://www.tehrantimes.com/news/532810/US-Saudi-tutelage-pushes-Lebanon-toward-internal-ruin-while-demonizing",
+      "id": "evt_df66fb00",
+      "title": "阿拉格希：持久结束战争需要外交和区域合作",
+      "summary": "德黑兰——伊朗外交部长阿巴斯·阿拉格齐呼吁永久结束战争，并强调，如果暂时停止敌对行动却未能解决冲突重燃的可能性，就无法提供持久的解决方案。周六，在2026年多哈论坛期间，他与埃及、沙特和阿曼外长举行会谈，发表了上述言论。此次外交互动主要围绕地区局势发展以及缓和西亚地区紧张局势的努力。",
+      "date": "2026-12-05T17:36:00Z",
+      "url": "https://www.tehrantimes.com/news/532856/Araghchi-Lasting-end-to-war-requires-diplomacy-regional-cooperation",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532810/US-Saudi-tutelage-pushes-Lebanon-toward-internal-ruin-while-demonizing"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "US-Saudi tutelage pushes Lebanon toward internal ruin while demonizing the resistance"
-      }
-    },
-    {
-      "id": "evt_6ae1a020",
-      "title": "阿曼外交大臣：伊朗是连接海湾阿拉伯国家与中亚的战略门户",
-      "summary": "德黑兰——阿曼外交大臣巴德尔·本·哈马德·阿勒布赛迪（Badr Albusaidi）将伊朗描述为连接波斯湾地区与中亚的战略门户，强调加强区域经济合作、扩大互联互通以及共同努力克服区域危机的重要性。",
-      "date": "2026-12-04T17:51:00Z",
-      "url": "https://www.tehrantimes.com/news/532822/Oman-FM-Iran-is-strategic-gateway-linking-Persian-Gulf-states",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532822/Oman-FM-Iran-is-strategic-gateway-linking-Persian-Gulf-states"
+          "url": "https://www.tehrantimes.com/news/532856/Araghchi-Lasting-end-to-war-requires-diplomacy-regional-cooperation"
         }
       ],
       "category": "military",
@@ -345,237 +625,13 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Oman FM: Iran is strategic gateway linking Persian Gulf states to Central Asia"
-      }
-    },
-    {
-      "id": "evt_7e3b9aa0",
-      "title": "伊朗驳斥联合国秘书长 关于已失效的第2231号决议的报告",
-      "summary": "德黑兰——伊朗已正式反对联合国秘书长关于第2231号决议执行情况的新报告，强调该决议已于2025年10月18日正式失效，联合国安全理事会不再有任何法律依据来发布进一步的报告或开展相关程序。",
-      "date": "2026-12-04T17:48:23Z",
-      "url": "https://www.tehrantimes.com/news/532821/Iran-rejects-UN-Sec-Gen-s-report-on-expired-resolution-2231",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532821/Iran-rejects-UN-Sec-Gen-s-report-on-expired-resolution-2231"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iran rejects UN Sec. Gen.’s report on expired resolution 2231"
-      }
-    },
-    {
-      "id": "evt_edcb14ac",
-      "title": "阿拉格希：叙利亚对伊朗的债务在全额清偿前仍应予偿付",
-      "summary": "德黑兰——伊朗外交部长阿巴斯·阿拉格齐强调，叙利亚对伊朗的未偿还财务义务在完全偿清之前仍具有法律效力，并驳斥了叙利亚过渡政府拒绝承认前政府所累积债务的做法。",
-      "date": "2026-12-04T17:46:10Z",
-      "url": "https://www.tehrantimes.com/news/532820/Araghchi-Syria-s-debt-to-Iran-remains-payable-until-fully-settled",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532820/Araghchi-Syria-s-debt-to-Iran-remains-payable-until-fully-settled"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Araghchi: Syria’s debt to Iran remains payable until fully settled"
-      }
-    },
-    {
-      "id": "evt_d5270199",
-      "title": "礼萨伊：在伊朗的条件得到完全满足之前，霍尔木兹海峡将保持关闭状态",
-      "summary": "德黑兰——伊朗最高国家安全委员会秘书莫森·礼萨伊（Mohsen Rezaei）重申，在伊朗的七项条件全部得到完全满足之前，霍尔木兹海峡将保持封锁状态，并强调该国武装部队已做好充分准备，以应对任何威胁或敌对行动。",
-      "date": "2026-12-04T17:41:28Z",
-      "url": "https://www.tehrantimes.com/news/532816/Rezaei-Strait-of-Hormuz-to-remain-closed-until-Iran-s-conditions",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532816/Rezaei-Strait-of-Hormuz-to-remain-closed-until-Iran-s-conditions"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Rezaei: Strait of Hormuz to remain closed until Iran's conditions are fully met"
-      }
-    },
-    {
-      "id": "evt_8c60af8e",
-      "title": "巴盖伊：欧洲要求独立于美国的呼声来得太晚了",
-      "summary": "德黑兰——伊朗外交部发言人埃斯梅尔·巴盖伊（Esmaeil Baqaei）批评欧洲国家面对美国和以色列对伊朗的侵略未能捍卫国际法，并表示欧洲最近呼吁在战略上独立于华盛顿，是在多年沉默、双重标准和政治共谋之后才提出的。",
-      "date": "2026-12-04T17:41:01Z",
-      "url": "https://www.tehrantimes.com/news/532814/Baqaei-Europe-s-call-for-independence-from-US-comes-too-late",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532814/Baqaei-Europe-s-call-for-independence-from-US-comes-too-late"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Baqaei: Europe’s call for independence from US comes too late"
-      }
-    },
-    {
-      "id": "evt_0628efab",
-      "title": "伊朗和俄罗斯将在两个月内敲定民防合作协议",
-      "summary": "德黑兰——伊朗民防负责人古拉姆礼萨·贾拉利准将周四宣布，在莫斯科举行的会谈后，伊朗和俄罗斯已同意在未来两个月内敲定一项民防合作协议。",
-      "date": "2026-12-04T17:40:29Z",
-      "url": "https://www.tehrantimes.com/news/532818/Iran-Russia-to-finalize-civil-defense-cooperation-agreement",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532818/Iran-Russia-to-finalize-civil-defense-cooperation-agreement"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iran, Russia to finalize civil defense cooperation agreement within two months"
-      }
-    },
-    {
-      "id": "evt_878e895a",
-      "title": "佩泽什基安与地区领导人就地区合作举行会谈",
-      "summary": "德黑兰——伊朗总统马苏德·佩泽什基安周五在德黑兰举行的第18届经济合作组织（ECO）峰会期间，分别会晤了伊拉克总统、塔吉克斯坦总统、巴基斯坦总理和土耳其副总统，重点讨论了地区安全、结束冲突的外交努力、加强经济联系以及邻国之间更紧密的协调。",
-      "date": "2026-12-04T17:33:36Z",
-      "url": "https://www.tehrantimes.com/news/532813/Pezeshkian-holds-talks-with-regional-leaders-on-regional-cooperation",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532813/Pezeshkian-holds-talks-with-regional-leaders-on-regional-cooperation"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Pezeshkian holds talks with regional leaders on regional cooperation"
-      }
-    },
-    {
-      "id": "evt_7ccf9c72",
-      "title": "佩泽什基安敦促经济合作组织成员国将区域潜力转化为切实的经济收益",
-      "summary": "德黑兰——伊朗总统马苏德·佩泽什基安呼吁经济合作组织（ECO）成员国超越宣言，将共同的经济潜力转化为具体项目，并提出了一项结构性行动计划，以推进区域贸易、投资、交通和能源合作。",
-      "date": "2026-12-04T17:33:21Z",
-      "url": "https://www.tehrantimes.com/news/532817/Pezeshkian-urges-ECO-members-to-turn-regional-potential-into",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532817/Pezeshkian-urges-ECO-members-to-turn-regional-potential-into"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Pezeshkian urges ECO members to turn regional potential into tangible economic gains"
-      }
-    },
-    {
-      "id": "evt_5e46861e",
-      "title": "大使表示，印度的ITEC计划通过知识共享加强了伊朗与印度的关系",
-      "summary": "德黑兰——印度驻伊朗大使周四表示，印度的技术合作计划已为来自160多个国家的20多万名专业人士提供了培训机会，这体现了新德里通过知识共享和能力建设来开展国际合作的方针。",
-      "date": "2026-12-04T17:23:40Z",
-      "url": "https://www.tehrantimes.com/news/532815/India-s-ITEC-programme-strengthens-Iran-India-ties-through-knowledge-sharin",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532815/India-s-ITEC-programme-strengthens-Iran-India-ties-through-knowledge-sharin"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "India’s ITEC programme strengthens Iran-India ties through knowledge-sharing, ambassador says"
+        "en": "Araghchi: Lasting end to war requires diplomacy, regional cooperation"
       }
     },
     {
       "id": "evt_5c268a5a",
       "title": "叙利亚称海军司令在沙特演习中丧生，胡塞武装声称发动了袭击",
-      "summary": "叙利亚官员向路透社表示，他们死于也门胡塞武装的袭击，而胡塞武装称他们袭击了两个沙特基地。",
+      "summary": "叙利亚官员向路透社表示，他们死于也门胡塞武装的袭击，而胡塞武装则称他们袭击了两个沙特基地。",
       "date": "2026-12-03T19:10:57Z",
       "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -603,7 +659,7 @@ const siteData = {
     {
       "id": "evt_831d3e48",
       "title": "加沙暴雨引发更多洪灾，一名男孩溺亡，数千人流离失所",
-      "summary": "据男孩的家人称，他溺亡于一个农用池塘中，当时加沙正遭遇一个月内第二次暴雨和大风的袭击。",
+      "summary": "据男孩的家人说，他淹死在一个农业池塘里，当时加沙正遭遇一个月内第二次的暴雨和大风袭击。",
       "date": "2026-12-03T14:52:17Z",
       "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -631,7 +687,7 @@ const siteData = {
     {
       "id": "evt_543ebb3d",
       "title": "组建以色列新执政联盟的竞逐受到最后通牒的冲击",
-      "summary": "纳夫塔利·贝内特表示，他不会加入一个依靠阿拉伯政党支持的政府，并为超正统犹太教政党加入政府设定了苛刻的条件。",
+      "summary": "纳夫塔利·贝内特表示，他不会加入一个依靠阿拉伯政党支持的政府，并为超正统犹太教政党的加入设定了苛刻的条件。",
       "date": "2026-12-03T13:51:18Z",
       "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -658,7 +714,7 @@ const siteData = {
     },
     {
       "id": "evt_f7f05d4c",
-      "title": "欧盟部队在阿拉伯海上登临疑似俄罗斯“影子船队”的船只",
+      "title": "欧盟部队在阿拉伯海上登临疑似俄罗斯“影子船队”的船舶",
       "summary": "BBC Verify对航运数据的分析表明，该油轮也与伊朗有着长期的联系。",
       "date": "2026-12-02T13:50:57Z",
       "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
@@ -687,7 +743,7 @@ const siteData = {
     {
       "id": "evt_e56b0dc3",
       "title": "以色列极端分子纵火的约旦河西岸教堂内部",
-      "summary": "两座教堂在纵火袭击中受损，袭击者留下了写有“宗教战争”的涂鸦。",
+      "summary": "两座教堂在纵火袭击中受损，袭击者留下了“宗教战争”的涂鸦。",
       "date": "2026-12-01T19:05:05Z",
       "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -714,8 +770,8 @@ const siteData = {
     },
     {
       "id": "evt_39c5e8af",
-      "title": "联合国表示，以色列和真主党可能在黎巴嫩冲突中犯有战争罪行",
-      "summary": "以色列驳斥该报告存在偏见，并表示联合国人权高专办传达的信息是“恐怖主义有好处”。",
+      "title": "联合国表示，以色列和真主党可能在黎巴嫩冲突中犯下战争罪行",
+      "summary": "以色列驳斥该报告存在偏见，并表示联合国人权高专办传达的信息是“恐怖主义有回报”。",
       "date": "2026-12-01T17:47:29Z",
       "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -771,7 +827,7 @@ const siteData = {
     {
       "id": "evt_13b0ba75",
       "title": "保护巴勒斯坦人免受西岸定居者袭击的以色列退役将军",
-      "summary": "在今年定居者暴力行为激增之后，他们正试图防止对采摘橄榄的巴勒斯坦人实施袭击。",
+      "summary": "在今年定居者暴力行为激增之后，他们正试图阻止对采摘橄榄的巴勒斯坦人的袭击。",
       "date": "2026-12-01T06:12:20Z",
       "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -798,8 +854,8 @@ const siteData = {
     },
     {
       "id": "evt_60d2bc45",
-      "title": "黎巴嫩逮捕了因涉嫌与化学武器袭击有关而被通缉的叙利亚前将军",
-      "summary": "巴萨姆·哈桑曾负责监督叙利亚的化学武器计划，并曾担任被罢黜的总统巴沙尔·阿萨德的高级顾问。",
+      "title": "黎巴嫩逮捕因涉嫌化学武器袭击而被通缉的叙利亚前将军",
+      "summary": "巴萨姆·哈桑（Bassam al-Hassan）曾负责监督叙利亚的化学武器计划，并曾担任被推翻的总统巴沙尔·阿萨德（Bashar al-Assad）的高级顾问。",
       "date": "2026-11-30T19:37:09Z",
       "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -826,7 +882,7 @@ const siteData = {
     },
     {
       "id": "evt_723c3010",
-      "title": "近东救济工程处主任专员在接受英国广播公司采访时表示，以色列新政府是重塑关系的契机",
+      "title": "近东救济工程处主任专员在接受BBC采访时表示，新一届以色列政府是重置关系的契机",
       "summary": "克里斯蒂安·桑德斯还表示，如果实施得当，允许所谓的国际稳定部队进入加沙的试点项目可能会奏效。",
       "date": "2026-11-30T18:41:40Z",
       "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
@@ -854,8 +910,8 @@ const siteData = {
     },
     {
       "id": "evt_a024f31c",
-      "title": "胡塞武装称其袭击目标是沙特天然气设施和吉达港",
-      "summary": "此次袭击发生之际，沙特领导的联军表示，他们袭击了由胡塞武装控制的也门拉斯伊萨港。",
+      "title": "胡塞武装称他们袭击了沙特天然气设施和吉达港",
+      "summary": "此次袭击发生之际，沙特领导的联军表示，他们袭击了胡塞武装控制的也门拉斯伊萨港。",
       "date": "2026-11-29T21:25:49Z",
       "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -911,7 +967,7 @@ const siteData = {
     {
       "id": "evt_e66fb7b9",
       "title": "在沙特阿拉伯境内，胡塞武装的袭击考验着该国的安全形象",
-      "summary": "尽管发生了袭击，但利雅得的市场和餐厅仍然熙熙攘攘，居民对政府保护他们的能力表示信任。",
+      "summary": "尽管发生了袭击事件，但利雅得的市场和餐厅仍然熙熙攘攘，居民们表示相信政府会保护他们。",
       "date": "2026-11-27T06:04:51Z",
       "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -938,7 +994,7 @@ const siteData = {
     },
     {
       "id": "evt_3a6c6b23",
-      "title": "科威特发生空袭，两名意大利人丧生，伊朗否认对此负责",
+      "title": "科威特空袭造成两名意大利人死亡，伊朗否认对此负责",
       "summary": "据意大利外交部称，这对夫妇是德国莱茵金属公司的技术人员。",
       "date": "2026-11-26T21:17:53Z",
       "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
@@ -967,7 +1023,7 @@ const siteData = {
     {
       "id": "evt_343453e2",
       "title": "以色列对加沙的空袭造成八名巴勒斯坦人死亡，其中包括哈马斯政治官员及其妻子",
-      "summary": "这些杀戮是以色列针对其所称的哈马斯目标近乎每日发动的一系列袭击中的最新一次。",
+      "summary": "这些杀戮是以色列针对其所称的哈马斯目标的一系列几乎每日发生的袭击中的最新事件。",
       "date": "2026-11-26T10:14:08Z",
       "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
       "sources": [
