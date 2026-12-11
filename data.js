@@ -1,28 +1,28 @@
-// 自动生成的数据 - 更新时间: 2026-12-10T12:24:25.339930Z
+// 自动生成的数据 - 更新时间: 2026-12-11T13:04:52.188143Z
 const siteData = {
   "metadata": {
     "title": "伊朗战争追踪",
-    "lastUpdate": "2026-12-10T12:24:25.339871Z",
-    "totalEvents": 31,
+    "lastUpdate": "2026-12-11T13:04:52.188058Z",
+    "totalEvents": 33,
     "sources": {
-      "international": 17,
-      "iranian": 14,
+      "international": 18,
+      "iranian": 15,
       "social": 0,
       "osm": 0
     }
   },
   "events": [
     {
-      "id": "evt_54b51d30",
-      "title": "内塔尼亚胡下台，艾森科特上任：对伊朗来说有何变化？",
-      "summary": "德黑兰将密切关注以色列的战争门槛是否发生变化，但不会指望出现战略转变。",
-      "date": "2026-12-10T12:05:35Z",
-      "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran?traffic_source=rss",
+      "id": "evt_d3f79725",
+      "title": "德黑兰南部发现6300年前的儿童墓葬",
+      "summary": "德黑兰——考古学家在德黑兰以南的沙赫尔-埃雷（Shahr-e Rey）古遗址切什梅-阿里（Cheshmeh-Ali）发现了至少三处可追溯至约6300年前的儿童墓葬遗迹，为我们提供了有关伊朗中部高原铜石器时代早期葬俗和社会生活的新见解。",
+      "date": "2026-12-11T12:54:29Z",
+      "url": "https://www.tehrantimes.com/news/533033/6-300-year-old-children-s-graves-discovered-in-southern-Tehran",
       "sources": [
         {
-          "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran?traffic_source=rss"
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533033/6-300-year-old-children-s-graves-discovered-in-southern-Tehran"
         }
       ],
       "category": "military",
@@ -37,20 +37,76 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Netanyahu out, Eisenkot in: What changes for Iran?"
+        "en": "6,300-year-old children’s graves discovered in southern Tehran"
       }
     },
     {
-      "id": "evt_eb271fd4",
-      "title": "加迪·艾森科特即将组建的以色列内阁：可能有哪些人？",
-      "summary": "了解加迪·艾森科特潜在以色列内阁中的敌对鹰派、回归的哈雷迪部长以及有争议的人选。",
-      "date": "2026-12-10T11:48:51Z",
-      "url": "https://www.aljazeera.com/news/2026/12/10/gadi-eisenkots-incoming-israeli-cabinet-who-might-be-in-it?traffic_source=rss",
+      "id": "evt_e6bbc35e",
+      "title": "伊朗两个村庄入选联合国世界旅游组织“世界最佳旅游村”名单",
+      "summary": "德黑兰——伊朗文化遗产、旅游和手工艺品部宣布，伊朗的两个村庄——阿尔达比勒省的Moeil村和塞姆南省的Qaleh Bala村——已被选入2026年联合国最佳旅游村庄网络。",
+      "date": "2026-12-11T12:54:11Z",
+      "url": "https://www.tehrantimes.com/news/533034/Two-Iranian-villages-join-UN-Tourism-s-list-of-World-s-Best-Tourism",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533034/Two-Iranian-villages-join-UN-Tourism-s-list-of-World-s-Best-Tourism"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Two Iranian villages join UN Tourism’s list of World’s Best Tourism Villages"
+      }
+    },
+    {
+      "id": "evt_f1c7728c",
+      "title": "在伊朗南部发现的萨珊王朝铭文可能揭示了古代节日的奥秘",
+      "summary": "德黑兰——在伊朗南部法尔斯省发现了一处罕见的萨珊王朝时期的铭文，其中提到了提尔月和巴德（风）日，伊朗考古学家表示，这一组合可能为这两个仪式日期与古老的提尔甘节之间的历史联系提供重要证据。",
+      "date": "2026-12-11T12:53:55Z",
+      "url": "https://www.tehrantimes.com/news/533035/Sasanian-inscription-discovered-in-southern-Iran-may-shed-light",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533035/Sasanian-inscription-discovered-in-southern-Iran-may-shed-light"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Sasanian inscription discovered in southern Iran may shed light on ancient festival"
+      }
+    },
+    {
+      "id": "evt_eb416aea",
+      "title": "艾森科特崛起，以色列首位中东裔总理，并非“奥巴马时刻”",
+      "summary": "艾森科特是摩洛哥犹太移民的后代，也是第一位北非裔总理。",
+      "date": "2026-12-11T12:07:58Z",
+      "url": "https://www.aljazeera.com/news/2026/12/11/rise-of-eisenkot-israels-first-mizrahi-premier-not-an-obama-moment?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/2026/12/10/gadi-eisenkots-incoming-israeli-cabinet-who-might-be-in-it?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/11/rise-of-eisenkot-israels-first-mizrahi-premier-not-an-obama-moment?traffic_source=rss"
         }
       ],
       "category": "military",
@@ -65,27 +121,27 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Gadi Eisenkot’s incoming Israeli cabinet: Who might be in it?"
+        "en": "Rise of Eisenkot, Israel’s first Mizrahi premier, not an ‘Obama moment’"
       }
     },
     {
-      "id": "evt_094a2d7c",
-      "title": "真主党呼吁举行反对黎巴嫩政府的抗议日",
-      "summary": "抗议日恰逢真主党部长抵制的内阁会议。",
-      "date": "2026-12-10T10:56:29Z",
-      "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
+      "id": "evt_b977a585",
+      "title": "特朗普祝贺以色列新总理艾森科特，内塔尼亚胡誓言继续斗争",
+      "summary": "随着以色列新政府在驱逐本雅明·内塔尼亚胡后上台，美国总统邀请加迪·艾森科特访问白宫。",
+      "date": "2026-12-11T11:40:39Z",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss"
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "category": "military",
       "location": {
-        "lat": 33.8938,
-        "lng": 35.5018,
-        "name": "黎巴嫩"
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
       },
       "languages": [
         "zh",
@@ -93,24 +149,276 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Hezbollah calls for day of protest against Lebanon’s government"
+        "en": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on"
       }
     },
     {
-      "id": "evt_b87d713b",
-      "title": "热门歌曲《Alfaaz》背后的巴基斯坦歌手接受半岛电视台采访",
-      "summary": "爆款歌曲《Alfaaz》的演唱者接受了半岛电视台的采访，谈到了这首歌在印度和巴基斯坦的火爆程度。",
-      "date": "2026-12-10T10:07:26Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/pakistani-singers-behind-hit-alfaaz-speak-to-al-jazeera?traffic_source=rss",
+      "id": "evt_90612ac1",
+      "title": "伊朗红新月会与科特迪瓦红十字会同意加强救济合作",
+      "summary": "德黑兰——伊朗红新月会（IRCS）会长皮尔胡塞因·科利万德（Pirhossein Kolivand）与科特迪瓦红十字会会长莱昂斯·布鲁诺（Léonce Bruno）商定，将扩大在医疗服务、救援人员培训、救护车服务、道路救援行动以及对弱势群体的支持等方面的合作。",
+      "date": "2026-12-11T11:35:22Z",
+      "url": "https://www.tehrantimes.com/news/533032/Iranian-Red-Crescent-C%C3%B4te-d-Ivoire-Red-Cross-agree-to-boost",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533032/Iranian-Red-Crescent-C%C3%B4te-d-Ivoire-Red-Cross-agree-to-boost"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "中东地区"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iranian Red Crescent, Côte d’Ivoire Red Cross agree to boost relief co-op"
+      }
+    },
+    {
+      "id": "evt_8912fedd",
+      "title": "世界粮食计划署发布伊朗11月报告",
+      "summary": "德黑兰——世界粮食计划署（WFP）发布了一份报告，详细阐述了11月份在伊朗开展的活动。",
+      "date": "2026-12-11T11:32:45Z",
+      "url": "https://www.tehrantimes.com/news/533030/WFP-releases-November-report-on-Iran",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533030/WFP-releases-November-report-on-Iran"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "WFP releases November report on Iran"
+      }
+    },
+    {
+      "id": "evt_6ed707e7",
+      "title": "下台的以色列总理内塔尼亚胡呼吁抗议艾森科特",
+      "summary": "面对政治和法律压力，这位下台的领导人誓言要推翻“邪恶、左倾和危险的政府”。",
+      "date": "2026-12-11T11:26:09Z",
+      "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/pakistani-singers-behind-hit-alfaaz-speak-to-al-jazeera?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot"
+      }
+    },
+    {
+      "id": "evt_3a0b9126",
+      "title": "伊朗对停靠以色列港口的船舶实施为期24个月的霍尔木兹禁令：我们所了解的情况",
+      "summary": "伊朗已经禁止与以色列有关的船只通过霍尔木兹海峡，那么这项新禁令会带来什么变化？",
+      "date": "2026-12-11T11:05:38Z",
+      "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know"
+      }
+    },
+    {
+      "id": "evt_38e37a1d",
+      "title": "在加沙，我梦见番茄和婴儿的衣服",
+      "summary": "对于一位即将迎来第一个孩子的年轻女性来说，即使是最简单的食物也成了奢侈品。",
+      "date": "2026-12-11T10:27:09Z",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/11/in-gaza-i-dream-of-tomatoes-and-baby-clothes?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/features/longform/2026/12/11/in-gaza-i-dream-of-tomatoes-and-baby-clothes?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.5,
+        "lng": 34.47,
+        "name": "加沙"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "In Gaza, I dream of tomatoes and baby clothes"
+      }
+    },
+    {
+      "id": "evt_0bbfe35e",
+      "title": "以色列总理加迪·艾森科特的新内阁有哪些成员？",
+      "summary": "内阁拥有强大的安全背景，其成员包括前以色列安全总局局长和一位退役少将。",
+      "date": "2026-12-11T09:13:11Z",
+      "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?"
+      }
+    },
+    {
+      "id": "evt_5a45be1e",
+      "title": "山区牧民：牧场的守护者、知识的传承者和生计的维持者",
+      "summary": "德黑兰——山区牧民在保护脆弱的山区生态系统、保护牧场以及维护传统知识和生计方面发挥着至关重要的作用，这些主题在每年12月11日举行的国际山区日上得到了强调。",
+      "date": "2026-12-11T09:11:07Z",
+      "url": "https://www.tehrantimes.com/news/533027/Mountain-pastoralists-guardians-of-rangelands-knowledge-and",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533027/Mountain-pastoralists-guardians-of-rangelands-knowledge-and"
+        }
+      ],
+      "category": "diplomatic",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Mountain pastoralists: guardians of rangelands, knowledge and livelihoods"
+      }
+    },
+    {
+      "id": "evt_2a454ac4",
+      "title": "《生化危机》将在阿拉斯巴兰文化中心放映",
+      "summary": "德黑兰——由美国电影人扎克·克雷格执导的2026年恐怖片《生化危机》于周三在阿拉斯巴兰文化中心上映，随后与电影专家Kourosh Jahed举行了点评会。",
+      "date": "2026-12-11T08:18:01Z",
+      "url": "https://www.tehrantimes.com/news/532977/Resident-Evil-to-be-reviewed-at-Arasbaran-Cultural-Center",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/532977/Resident-Evil-to-be-reviewed-at-Arasbaran-Cultural-Center"
         }
       ],
       "category": "political",
       "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "‘Resident Evil’ to be reviewed at Arasbaran Cultural Center"
+      }
+    },
+    {
+      "id": "evt_ff6be061",
+      "title": "洛尔卡的《伯纳达·阿尔瓦的屋子》将在德黑兰剧院上演朗读会",
+      "summary": "德黑兰——西班牙剧作家费德里科·加西亚·洛尔卡（Federico García Lorca）创作的1936年戏剧《伯纳达·阿尔巴之家》（The House of Bernarda Alba）的第二幕朗读将于12月11日（星期五）在德黑兰剧院上演，由萨哈尔·贝兰万德（Sahar Beiranvand）执导。",
+      "date": "2026-12-11T08:17:48Z",
+      "url": "https://www.tehrantimes.com/news/533009/Lorca-s-The-House-of-Bernarda-Alba-to-be-read-at-Tehran-Theater",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533009/Lorca-s-The-House-of-Bernarda-Alba-to-be-read-at-Tehran-Theater"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Lorca’s “The House of Bernarda Alba” to be read at Tehran Theater Complex"
+      }
+    },
+    {
+      "id": "evt_1ed43bbf",
+      "title": "外交部长阿拉格齐：美国在该地区的霸权已经结束",
+      "summary": "伊朗外交部长阿巴斯·阿拉格齐在接受Al Sharqiya News采访时表示，尽管面临美国的压力，伊朗已变得更加强大，并呼吁建立一个不受外国干涉的新区域秩序。",
+      "date": "2026-12-11T08:08:03Z",
+      "url": "https://www.tehrantimes.com/news/533025/FM-Araghchi-US-Dominance-in-the-Region-Has-Ended",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533025/FM-Araghchi-US-Dominance-in-the-Region-Has-Ended"
+        }
+      ],
+      "category": "military",
+      "location": {
         "lat": 32.0,
         "lng": 53.0,
         "name": "中东地区"
@@ -121,20 +429,132 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Pakistani singers behind hit ‘Alfaaz’ speak to Al Jazeera"
+        "en": "FM Araghchi: US Dominance in the Region Has Ended"
       }
     },
     {
-      "id": "evt_2258da8c",
-      "title": "以色列议会预计将批准新政府，艾森科特将接替内塔尼亚胡担任总理",
-      "summary": "加迪·艾森科特（Gadi Eisenkot）只需在周四的信任投票中获得简单多数票，即可罢免以色列任职时间最长的总理。",
-      "date": "2026-12-10T05:49:20Z",
-      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+      "id": "evt_c2d943fb",
+      "title": "“欧佩克的合作宣言是维护石油市场稳定和能源安全的工具”",
+      "summary": "德黑兰——在石油输出国组织（欧佩克）秘书处发布的《合作宣言》十周年致辞中，伊朗代理石油部长强调：伊朗伊斯兰共和国认为该宣言是促进全球石油市场稳定、加强国际能源安全以及为世界经济可持续增长做出贡献的重要工具。",
+      "date": "2026-12-11T07:26:33Z",
+      "url": "https://www.tehrantimes.com/news/533024/OPEC-s-declaration-of-cooperation-a-tool-for-oil-market-stability",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533024/OPEC-s-declaration-of-cooperation-a-tool-for-oil-market-stability"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "‘OPEC’s declaration of cooperation, a tool for oil market stability, energy security’"
+      }
+    },
+    {
+      "id": "evt_5e082ab5",
+      "title": "加强贸易与投资：马来西亚与伊朗在呼罗珊-礼萨省建立新的经济关系",
+      "summary": "德黑兰——为大力推动双边经济关系，马来西亚候任驻伊朗大使Dato’ Wan Aznainizam Yusri bin Wan Abdul Rashid近日前往呼罗珊-礼萨省，探索贸易、投资和工业合作的新途径。",
+      "date": "2026-12-11T07:22:25Z",
+      "url": "https://www.tehrantimes.com/news/533023/Strengthening-trade-investment-Malaysia-Iran-forge-new-economic",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533023/Strengthening-trade-investment-Malaysia-Iran-forge-new-economic"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Strengthening trade, investment: Malaysia, Iran forge new economic ties in Khorasan Razavi province"
+      }
+    },
+    {
+      "id": "evt_5a675c8f",
+      "title": "应霍拉姆沙赫尔商会的邀请，越南大使访问阿尔万德区，开启胡齐斯坦省贸易",
+      "summary": "德黑兰——应霍拉姆沙赫尔工商矿农联合会的邀请，越南驻伊朗大使阮良玉于12月9日经由阿巴丹国际机场抵达阿尔万德自由区。",
+      "date": "2026-12-11T07:06:37Z",
+      "url": "https://www.tehrantimes.com/news/533022/Vietnam-s-ambassador-visits-Arvand-zone-at-Khorramshahr-chamber",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533022/Vietnam-s-ambassador-visits-Arvand-zone-at-Khorramshahr-chamber"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Vietnam’s ambassador visits Arvand zone at Khorramshahr chamber invitation, opening Khuzestan trade"
+      }
+    },
+    {
+      "id": "evt_f92d65ac",
+      "title": "伊朗推动扩大欧亚贸易：从1.8亿的市场准入到经济合作组织（ECO）—欧亚经济联盟（EAEU）联合框架",
+      "summary": "德黑兰——伊朗工业、矿业和贸易部长在莫斯科之行的首个行程中，前往欧亚经济联盟（EAEU）总部，与该联盟执行委员会主席兼贸易部长举行会晤，双方就加快双边贸易的途径进行了讨论。",
+      "date": "2026-12-11T06:41:29Z",
+      "url": "https://www.tehrantimes.com/news/533021/Iran-pushes-for-expanded-Eurasian-trade-from-180-million-market",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533021/Iran-pushes-for-expanded-Eurasian-trade-from-180-million-market"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iran pushes for expanded Eurasian trade: from 180-million market access to joint ECO-EAEU framework"
+      }
+    },
+    {
+      "id": "evt_47beb4ec",
+      "title": "加迪·艾森科特成为以色列新总理——这会如何改变该国？",
+      "summary": "这位前军方首脑领导了以色列历史上最多元化的联合政府，将本雅明·内塔尼亚胡赶下台。",
+      "date": "2026-12-11T00:12:22Z",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "type": "international",
           "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
         }
       ],
       "category": "military",
@@ -149,48 +569,20 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM"
+        "en": "Gadi Eisenkot is Israel's new PM – how could it change the country?"
       }
     },
     {
-      "id": "evt_2fa19d4e",
-      "title": "五角大楼对伊朗战争隐瞒了什么？",
-      "summary": "最近一架美国F-16战斗机在霍尔木兹海峡附近被击落，加上五角大楼对该事件的解释前后矛盾，凸显出美国军方对其非法对伊朗发动战争的代价和后果缺乏透明度。",
-      "date": "2026-12-09T23:13:50Z",
-      "url": "https://www.tehrantimes.com/news/533019/What-Is-the-Pentagon-Hiding-About-the-Iran-War",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533019/What-Is-the-Pentagon-Hiding-About-the-Iran-War"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 32.0,
-        "lng": 53.0,
-        "name": "中东地区"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "What Is the Pentagon Hiding About the Iran War?"
-      }
-    },
-    {
-      "id": "evt_05288ab4",
-      "title": "以色列艾森科特在投票前扩大了执政联盟，与超正统派政党达成协议",
-      "summary": "反对党领袖需要在目前定于周四举行的信任投票中获得简单多数票，才能接替本雅明·内塔尼亚胡总理的职位。",
-      "date": "2026-12-09T21:41:34Z",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "id": "evt_9bca61f3",
+      "title": "视频：艾森科特成为以色列新总理，内塔尼亚胡接下来该怎么办？",
+      "summary": "以色列前国防军参谋长加迪·艾森科特接替本雅明·内塔尼亚胡担任总理，并誓言要“改变”该国的“发展方向”。",
+      "date": "2026-12-10T22:12:55Z",
+      "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "type": "international",
           "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "category": "military",
@@ -205,23 +597,51 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party"
+        "en": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?"
       }
     },
     {
-      "id": "evt_d1b38bf9",
-      "title": "专家：阿联酋利用NBA进行“体育洗白”，以支持在苏丹实施种族灭绝的RSF民兵",
-      "summary": "人权专家和美国前官员周二表示，阿联酋正在利用其与NBA的赞助计划来“粉饰”其对一支被指控在苏丹犯下种族灭绝罪行的民兵组织的支持。",
-      "date": "2026-12-09T16:30:09Z",
-      "url": "https://www.tehrantimes.com/news/533018/UAE-using-NBA-to-sportswash-support-for-RSF-militia-committing",
+      "id": "evt_39886004",
+      "title": "阿拉格希：伊朗边境的不安全是红线，对话是唯一的出路",
+      "summary": "德黑兰——伊朗外交部长阿巴斯·阿拉格齐强调，伊朗边境的不安全和不稳定是伊朗伊斯兰共和国的红线，重申德黑兰支持伊拉克的统一和领土完整，并呼吁通过对话来解决巴格达与库尔德斯坦地区政府（KRG）之间悬而未决的分歧。",
+      "date": "2026-12-10T19:49:19Z",
+      "url": "https://www.tehrantimes.com/news/533020/Araghchi-Insecurity-along-Iran-s-borders-is-a-red-line-dialogue",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533018/UAE-using-NBA-to-sportswash-support-for-RSF-militia-committing"
+          "url": "https://www.tehrantimes.com/news/533020/Araghchi-Insecurity-along-Iran-s-borders-is-a-red-line-dialogue"
         }
       ],
-      "category": "humanitarian",
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Araghchi: Insecurity along Iran’s borders is a red line, dialogue only way forward"
+      }
+    },
+    {
+      "id": "evt_a85c7b22",
+      "title": "TOBANK：推动旅游银行的数字化转型和智慧银行创新",
+      "summary": "旅游银行 (Tourism Bank) 秉承旅游金融集团 (Tourism Financial Group) 的战略性数字化转型路线图，将其新银行平台 TOBANK 定位为智能、无网点银行的领先推动者，在扩大无障碍金融服务的同时，提升伊朗银行网络的运营效率。",
+      "date": "2026-12-10T17:43:00Z",
+      "url": "https://www.tehrantimes.com/news/532998/TOBANK-Driving-Digital-Transformation-and-Smart-Banking-Innovation",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/532998/TOBANK-Driving-Digital-Transformation-and-Smart-Banking-Innovation"
+        }
+      ],
+      "category": "military",
       "location": {
         "lat": 32.0,
         "lng": 53.0,
@@ -233,119 +653,7 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "UAE using NBA to 'sportswash' support for RSF militia committing genocide in Sudan: experts"
-      }
-    },
-    {
-      "id": "evt_f5d4d442",
-      "title": "在纪念乌兹别克斯坦宪法日仪式上，德黑兰和塔什干重申两国关系",
-      "summary": "德黑兰——周二下午，一场纪念乌兹别克斯坦共和国宪法通过34周年的仪式在德黑兰举行，乌兹别克斯坦驻伊朗大使法里丁·纳斯里耶夫（Fariddin Nasriev）、伊朗议会（议会）副议长阿里·尼克扎德（Ali Nikzad）、伊朗议员和官员以及多位外国大使和外交官出席了仪式。",
-      "date": "2026-12-09T16:09:32Z",
-      "url": "https://www.tehrantimes.com/news/533017/Tehran-Tashkent-reaffirm-ties-at-ceremony-marking-Uzbek-Constitution",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533017/Tehran-Tashkent-reaffirm-ties-at-ceremony-marking-Uzbek-Constitution"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Tehran, Tashkent reaffirm ties at ceremony marking Uzbek Constitution anniversary"
-      }
-    },
-    {
-      "id": "evt_2682df19",
-      "title": "在黎巴嫩，当你失去主权时，他们会称你为主权主义者。",
-      "summary": "伦敦——黎巴嫩抵抗运动和黎巴嫩政府在对待以色列占领实体的问题上存在两个根本性分歧：如何应对占领，以及与该实体关系的性质。",
-      "date": "2026-12-09T15:35:07Z",
-      "url": "https://www.tehrantimes.com/news/533016/In-Lebanon-when-you-lose-your-sovereignty-they-call-you-sovereignist",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533016/In-Lebanon-when-you-lose-your-sovereignty-they-call-you-sovereignist"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "In Lebanon, when you lose your sovereignty, they call you sovereignist"
-      }
-    },
-    {
-      "id": "evt_3ca3310e",
-      "title": "泄露的文件揭露了以色列安全总局（Shin Bet）与美国合谋影响以色列选举的阴谋",
-      "summary": "德黑兰——泄露的机密文件揭露了以色列国内安全局（辛贝特）与美国官员（有迹象指向卡什·帕特尔）之间的一项秘密联合行动。",
-      "date": "2026-12-09T14:24:26Z",
-      "url": "https://www.tehrantimes.com/news/533015/Leaked-files-expose-Shin-Bet-US-plot-to-influence-Israeli-elections",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533015/Leaked-files-expose-Shin-Bet-US-plot-to-influence-Israeli-elections"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Leaked files expose Shin Bet-US plot to influence Israeli elections"
-      }
-    },
-    {
-      "id": "evt_7320110e",
-      "title": "冻雨、药品封锁和以色列的袭击使加沙陷入更深的灾难",
-      "summary": "德黑兰 — 巴勒斯坦卫生部12月8日（星期二）表示，过去一个月来，加沙地带已有13名巴勒斯坦人因严酷的冬季天气而死亡。暴雨、大风和严寒袭击了因以色列多年来实施的种族灭绝式轰炸和封锁而早已破败不堪的难民营。",
-      "date": "2026-12-09T13:58:14Z",
-      "url": "https://www.tehrantimes.com/news/533014/Freezing-rain-blocked-medicine-and-Israeli-attacks-push-Gaza",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533014/Freezing-rain-blocked-medicine-and-Israeli-attacks-push-Gaza"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Freezing rain, blocked medicine, and Israeli attacks push Gaza deeper into disaster"
+        "en": "TOBANK: Driving Digital Transformation and Smart Banking Innovation at Tourism Bank"
       }
     },
     {
@@ -377,93 +685,9 @@ const siteData = {
       }
     },
     {
-      "id": "evt_7a14e227",
-      "title": "也门袭击沙特标志性建筑王国塔",
-      "summary": "官员表示，沙特阿拉伯的地标性建筑王国塔在周三凌晨的也门袭击中受损，有13人受伤。就在几天前，沙特另一座地标性建筑也遭到袭击。",
-      "date": "2026-12-09T13:19:10Z",
-      "url": "https://www.tehrantimes.com/news/533013/Yemen-hits-Saudi-iconic-Kingdom-Tower",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533013/Yemen-hits-Saudi-iconic-Kingdom-Tower"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 15.5527,
-        "lng": 47.5198,
-        "name": "也门"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Yemen hits Saudi iconic Kingdom Tower"
-      }
-    },
-    {
-      "id": "evt_c8bab947",
-      "title": "伊朗学者在新书《影响力之战》中探讨叙事之争",
-      "summary": "德黑兰——伊朗研究员兼媒体学者法尔沙德·马赫迪普尔（Farshad Mahdipour）推出了新书《影响力之战：2022年动荡与第二次强加战争的叙事分析》，该书探讨了媒体、叙事和影响力行动如何在政治和军事冲突期间塑造公众认知。",
-      "date": "2026-12-09T13:17:50Z",
-      "url": "https://www.tehrantimes.com/news/533012/Iranian-scholar-explores-the-battle-for-narratives-in-new-book",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533012/Iranian-scholar-explores-the-battle-for-narratives-in-new-book"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iranian scholar explores the battle for narratives in new book on ‘The War of Influence’"
-      }
-    },
-    {
-      "id": "evt_28969568",
-      "title": "阿拉格希：美国正向各国施压，要求其加强对伊朗的制裁",
-      "summary": "德黑兰——伊朗外交部长阿巴斯·阿拉格齐警告称，美国正在向包括伊拉克在内的多个国家施压，要求其加强对伊朗的制裁并加剧经济限制，并强调该地区日益紧张的局势只能通过政治接触来解决，而不是通过军事行动或胁迫性措施。",
-      "date": "2026-12-09T13:04:02Z",
-      "url": "https://www.tehrantimes.com/news/533011/Araghchi-US-pressuring-countries-to-tighten-sanctions-on-Iran",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533011/Araghchi-US-pressuring-countries-to-tighten-sanctions-on-Iran"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Araghchi: US pressuring countries to tighten sanctions on Iran"
-      }
-    },
-    {
       "id": "evt_e51c9833",
-      "title": "伊朗因流感疫情和天然气短缺而实施公共停摆",
-      "summary": "伊朗领导人警告民众，由于美国袭击了该国的天然气基础设施，今年冬天的情况将更加严峻。",
+      "title": "伊朗因流感疫情和天然气短缺而实施公共停业",
+      "summary": "伊朗领导人警告民众，由于美国袭击了该国的天然气基础设施，今年的冬天将更加严寒。",
       "date": "2026-12-09T12:49:43Z",
       "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -486,90 +710,6 @@ const siteData = {
       "originalTexts": {
         "fa": null,
         "en": "Iran in public shutdown over flu outbreak and gas shortages"
-      }
-    },
-    {
-      "id": "evt_88eeab61",
-      "title": "领袖：敌人企图挑起民族和宗教不和，以削弱伊朗",
-      "summary": "德黑兰——伊斯兰革命领袖阿亚图拉·赛义德·莫扎塔巴·哈梅内伊强调，必须警惕雇佣军和企图挑拨离间的分子。",
-      "date": "2026-12-09T12:49:13Z",
-      "url": "https://www.tehrantimes.com/news/533010/Leader-Enemies-seek-to-sow-ethnic-and-religious-discord-to-weaken",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533010/Leader-Enemies-seek-to-sow-ethnic-and-religious-discord-to-weaken"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Leader: Enemies seek to sow ethnic and religious discord to weaken Iran"
-      }
-    },
-    {
-      "id": "evt_e9bd9b78",
-      "title": "朱利安尼：伊朗的排球传统值得尊重",
-      "summary": "德黑兰——伊朗新任国家排球队主教练阿尔贝托·朱利亚尼（Alberto Giuliani）表示，他为执掌国家队感到自豪，并强调他已做好准备，以奉献精神、积极态度和雄心壮志迎接挑战。",
-      "date": "2026-12-09T10:49:46Z",
-      "url": "https://www.tehrantimes.com/news/532981/Giuliani-Iran-s-volleyball-legacy-deserves-respect",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/532981/Giuliani-Iran-s-volleyball-legacy-deserves-respect"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Giuliani: Iran’s volleyball legacy deserves respect"
-      }
-    },
-    {
-      "id": "evt_99bb0175",
-      "title": "卫生部和世卫组织举办伤员管理课程",
-      "summary": "德黑兰——伊朗卫生部正与世界卫生组织（WHO）和卫生管理人员发展研究所合作，举办三期大规模伤亡管理（MCM）能力建设课程中的第一期。",
-      "date": "2026-12-09T10:46:11Z",
-      "url": "https://www.tehrantimes.com/news/533008/Health-ministry-WHO-holding-casualty-management-course",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533008/Health-ministry-WHO-holding-casualty-management-course"
-        }
-      ],
-      "category": "humanitarian",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Health ministry, WHO holding casualty management course"
       }
     },
     {
@@ -601,65 +741,9 @@ const siteData = {
       }
     },
     {
-      "id": "evt_62202c10",
-      "title": "国家人工智能平台处于最终开发阶段",
-      "summary": "德黑兰——沙里夫理工大学附属先进信息、通信和技术研究中心的成员Masoud Kaviani表示，国家人工智能（AI）平台正处于最后阶段，即产品交付阶段。",
-      "date": "2026-12-09T09:56:50Z",
-      "url": "https://www.tehrantimes.com/news/533006/National-AI-platform-in-final-development-stage",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533006/National-AI-platform-in-final-development-stage"
-        }
-      ],
-      "category": "diplomatic",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "National AI platform in final development stage"
-      }
-    },
-    {
-      "id": "evt_38f30a2f",
-      "title": "即将举办“研究与技术周”活动",
-      "summary": "德黑兰——全国科研与技术周将于12月12日（周六）拉开帷幕，主题为“科研与技术：强大而有韧性的伊朗的驱动力”。",
-      "date": "2026-12-09T09:13:45Z",
-      "url": "https://www.tehrantimes.com/news/533003/Research-and-Technology-Week-to-be-held",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533003/Research-and-Technology-Week-to-be-held"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Research and Technology Week to be held"
-      }
-    },
-    {
       "id": "evt_252f8e65",
       "title": "阿萨德上台两年后，叙利亚的乐观情绪让位于现实主义",
-      "summary": "这里可能更加稳定和安全，但许多叙利亚人表示，现在的生活比在阿萨德统治时期还要艰难。",
+      "summary": "这里可能更加稳定和安全，但许多叙利亚人表示，现在的生活比在阿萨德统治时期更加艰难。",
       "date": "2026-12-08T05:53:15Z",
       "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -710,34 +794,6 @@ const siteData = {
       "originalTexts": {
         "fa": null,
         "en": "Israel is on the verge of a new government. What next?"
-      }
-    },
-    {
-      "id": "evt_46552237",
-      "title": "艾森科特的计划可能让他成为以色列下一任总理，但这是一种赌博",
-      "summary": "意见分歧的议会必须在未来七天内通过一次岌岌可危的信任投票，批准加迪·艾森科特的新政府。",
-      "date": "2026-12-07T13:10:26Z",
-      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Eisenkot's plan could make him Israel's next PM - but it's a gamble"
       }
     },
     {
@@ -798,7 +854,7 @@ const siteData = {
     },
     {
       "id": "evt_c075def5",
-      "title": "真主党表示，它正在发起政治运动来捍卫其存在",
+      "title": "真主党表示正在发起政治运动以捍卫其存在",
       "summary": "在此之前，真主党支持者进行了多日的抗议活动，标志着黎巴嫩政治紧张局势的显著升级。",
       "date": "2026-12-05T18:55:01Z",
       "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
@@ -855,7 +911,7 @@ const siteData = {
     {
       "id": "evt_e66fb7b9",
       "title": "在沙特阿拉伯境内，胡塞武装的袭击考验着该国的安全形象",
-      "summary": "尽管发生了袭击事件，但利雅得的市场和餐厅仍然熙熙攘攘，居民对政府保护他们的能力表示信任。",
+      "summary": "尽管发生了袭击，但利雅得的市场和餐厅仍然熙熙攘攘，居民表示相信政府会保护他们。",
       "date": "2026-11-27T06:04:51Z",
       "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
       "sources": [
