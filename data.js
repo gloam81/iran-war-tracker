@@ -1,35 +1,35 @@
-// 自动生成的数据 - 更新时间: 2026-12-17T04:08:25.673785Z
+// 自动生成的数据 - 更新时间: 2026-12-18T03:30:05.698367Z
 const siteData = {
   "metadata": {
     "title": "伊朗战争追踪",
-    "lastUpdate": "2026-12-17T04:08:25.673744Z",
-    "totalEvents": 31,
+    "lastUpdate": "2026-12-18T03:30:05.698325Z",
+    "totalEvents": 30,
     "sources": {
       "international": 18,
-      "iranian": 13,
+      "iranian": 12,
       "social": 0,
       "osm": 0
     }
   },
   "events": [
     {
-      "id": "evt_1895f743",
-      "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-      "summary": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
-      "date": "2026-12-17T01:02:48Z",
-      "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+      "id": "evt_c8cd32f5",
+      "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+      "summary": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
+      "date": "2026-12-18T01:28:51Z",
+      "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss"
         }
       ],
       "category": "military",
       "location": {
-        "lat": 33.3152,
-        "lng": 44.3661,
-        "name": "伊拉克"
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
       },
       "languages": [
         "zh",
@@ -37,14 +37,238 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants"
+        "en": "Canada suggests Iran link to Toronto shootings, offers few details"
+      }
+    },
+    {
+      "id": "evt_e27ec69f",
+      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "summary": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+      "date": "2026-12-18T00:07:56Z",
+      "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.5,
+        "lng": 34.47,
+        "name": "加沙"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Egypt signs agreement with Board of Peace, Gaza body for police training"
+      }
+    },
+    {
+      "id": "evt_9d810565",
+      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "summary": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+      "date": "2026-12-18T00:00:00Z",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll"
+      }
+    },
+    {
+      "id": "evt_d2037249",
+      "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+      "summary": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+      "date": "2026-12-17T22:31:11Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist"
+      }
+    },
+    {
+      "id": "evt_b44c8fe7",
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "date": "2026-12-17T15:55:52Z",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Israel's new government condemned for advancing plans for 3,000 settler homes"
+      }
+    },
+    {
+      "id": "evt_9cf82791",
+      "title": "Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast",
+      "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+      "date": "2026-12-17T14:42:20Z",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "中东地区"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast"
+      }
+    },
+    {
+      "id": "evt_f5775490",
+      "title": "New Vietnam–Iran business coordination mechanism set as investment proposals target West Azarbaijan",
+      "summary": "TEHRAN- The establishment of a direct business coordination mechanism between Iran’s West Azarbaijan Province and Vietnam, together with proposed investments in the mining, advanced agricultural processing and textile and garment sectors, opens new avenues for economic cooperation between the two countries.",
+      "date": "2026-12-17T12:52:29Z",
+      "url": "https://www.tehrantimes.com/news/533250/New-Vietnam-Iran-business-coordination-mechanism-set-as-investment",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533250/New-Vietnam-Iran-business-coordination-mechanism-set-as-investment"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "New Vietnam–Iran business coordination mechanism set as investment proposals target West Azarbaijan"
+      }
+    },
+    {
+      "id": "evt_48f1acfc",
+      "title": "Nematzadeh edges closer to taekwondo comeback",
+      "summary": "TEHRAN - Around six months after undergoing surgery for a knee anterior cruciate ligament (ACL) injury, young Iranian taekwondo star Mobina Nematzadeh is approaching the final stages of her rehabilitation and moving closer to a return to the mat.",
+      "date": "2026-12-17T08:48:31Z",
+      "url": "https://www.tehrantimes.com/news/533232/Nematzadeh-edges-closer-to-taekwondo-comeback",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533232/Nematzadeh-edges-closer-to-taekwondo-comeback"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Nematzadeh edges closer to taekwondo comeback"
+      }
+    },
+    {
+      "id": "evt_892a0f0f",
+      "title": "FIVB Men's Club World Championship: Foolad beat Vôlei Renata",
+      "summary": "TEHRAN - Iran’s Foolad defeated Brazil's Vôlei Renata 3-1 (25-23, 17-25, 25-19, 25-18) in the 2026 FIVB Men's Club World Championship Wednesday night.",
+      "date": "2026-12-17T08:45:01Z",
+      "url": "https://www.tehrantimes.com/news/533249/FIVB-Men-s-Club-World-Championship-Foolad-beat-V%C3%B4lei-Renata",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533249/FIVB-Men-s-Club-World-Championship-Foolad-beat-V%C3%B4lei-Renata"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "FIVB Men's Club World Championship: Foolad beat Vôlei Renata"
       }
     },
     {
       "id": "evt_2d5caa0a",
       "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "date": "2026-12-17T01:00:52Z",
+      "date": "2026-12-17T04:43:02Z",
       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
@@ -66,118 +290,6 @@ const siteData = {
       "originalTexts": {
         "fa": null,
         "en": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says"
-      }
-    },
-    {
-      "id": "evt_23d70b29",
-      "title": "Israeli attack on UN troops raises questions over Syria mission",
-      "summary": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
-      "date": "2026-12-17T00:24:27Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Israeli attack on UN troops raises questions over Syria mission"
-      }
-    },
-    {
-      "id": "evt_b569baac",
-      "title": "Outrage after Israeli strike on UN facility in Syria kills four",
-      "summary": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
-      "date": "2026-12-17T00:21:08Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Outrage after Israeli strike on UN facility in Syria kills four"
-      }
-    },
-    {
-      "id": "evt_abc91e2b",
-      "title": "Another miserable night in Gaza",
-      "summary": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
-      "date": "2026-12-17T00:07:52Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.5,
-        "lng": 34.47,
-        "name": "加沙"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Another miserable night in Gaza"
-      }
-    },
-    {
-      "id": "evt_0a65f42d",
-      "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-      "summary": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
-      "date": "2026-12-17T00:00:00Z",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 32.0,
-        "lng": 53.0,
-        "name": "中东地区"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iran war live: Houthi attack on Saudi power plant causes limited outage"
       }
     },
     {
@@ -461,118 +573,6 @@ const siteData = {
       }
     },
     {
-      "id": "evt_ff9811fc",
-      "title": "Leaked US plan to disarm Hezbollah fuels fears of Lebanon-Israel military coordination",
-      "summary": "A leaked U.S. initiative to disarm Hezbollah has raised fears in Beirut that Washington is seeking to draw the Lebanese army into direct military coordination with Israel.",
-      "date": "2026-12-16T15:33:55Z",
-      "url": "https://www.tehrantimes.com/news/533239/Leaked-US-plan-to-disarm-Hezbollah-fuels-fears-of-Lebanon-Israel",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533239/Leaked-US-plan-to-disarm-Hezbollah-fuels-fears-of-Lebanon-Israel"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Leaked US plan to disarm Hezbollah fuels fears of Lebanon-Israel military coordination"
-      }
-    },
-    {
-      "id": "evt_7ae8df49",
-      "title": "Genocidal monster: The face has changed, but Israel’s policy remains the same",
-      "summary": "TEHRAN — Israel has changed governments, reshuffled its political leadership and replaced familiar faces with new ones, but its treatment of Palestinians has remained remarkably consistent.",
-      "date": "2026-12-16T15:21:29Z",
-      "url": "https://www.tehrantimes.com/news/533238/Genocidal-monster-The-face-has-changed-but-Israel-s-policy",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533238/Genocidal-monster-The-face-has-changed-but-Israel-s-policy"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Genocidal monster: The face has changed, but Israel’s policy remains the same"
-      }
-    },
-    {
-      "id": "evt_7930c48a",
-      "title": "Trump, the EU, and Morocco are rewarding a genocidal regime’s rebrand",
-      "summary": "TEHRAN — Gadi Eisenkot had been prime minister for five days when Europe’s top diplomat landed in al-Quds (Jerusalem) to tell Israelis that their supposed country “wants change.”",
-      "date": "2026-12-16T14:56:59Z",
-      "url": "https://www.tehrantimes.com/news/533237/Trump-the-EU-and-Morocco-are-rewarding-a-genocidal-regime-s",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533237/Trump-the-EU-and-Morocco-are-rewarding-a-genocidal-regime-s"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Trump, the EU, and Morocco are rewarding a genocidal regime’s rebrand"
-      }
-    },
-    {
-      "id": "evt_bcbb64f4",
-      "title": "Vietnam’s ambassador visits Mehr Media Group, gives exclusive interview to Tehran Times",
-      "summary": "TEHRAN- Vietnam’s Ambassador to Iran Nguyen Luong Ngoc visited the Mehr Media Group on December 15, and met with CEO Dr. Mohammad Mahdi Rahmati.\nHe toured various sections of the group, which comprises the Mehr News Agency and the Tehran Times newspaper, and was briefed on its media activities and capacities. The ambassador also gave an exclusive interview to the Tehran Times.",
-      "date": "2026-12-16T14:35:19Z",
-      "url": "https://www.tehrantimes.com/photo/533236/Vietnam-s-ambassador-visits-Mehr-Media-Group-gives-exclusive",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/photo/533236/Vietnam-s-ambassador-visits-Mehr-Media-Group-gives-exclusive"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Vietnam’s ambassador visits Mehr Media Group, gives exclusive interview to Tehran Times"
-      }
-    },
-    {
       "id": "evt_7f3d5654",
       "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
       "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
@@ -797,62 +797,6 @@ const siteData = {
       }
     },
     {
-      "id": "evt_995b4ef7",
-      "title": "Iranian man denies spying on UK Foreign Office staff",
-      "summary": "It is alleged the taxi driver carried out surveillance on Foreign Office staff for Iran.",
-      "date": "2026-12-09T13:50:03Z",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 32.0,
-        "lng": 53.0,
-        "name": "中东地区"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iranian man denies spying on UK Foreign Office staff"
-      }
-    },
-    {
-      "id": "evt_1c3c913a",
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "date": "2026-12-09T10:33:42Z",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 15.5527,
-        "lng": 47.5198,
-        "name": "也门"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say"
-      }
-    },
-    {
       "id": "evt_252f8e65",
       "title": "Two years after Assad, optimism gives way to realism in Syria",
       "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
@@ -878,6 +822,34 @@ const siteData = {
       "originalTexts": {
         "fa": null,
         "en": "Two years after Assad, optimism gives way to realism in Syria"
+      }
+    },
+    {
+      "id": "evt_13b0ba75",
+      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+      "summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+      "date": "2026-12-01T06:12:20Z",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "The retired Israeli generals protecting Palestinians from West Bank settler attacks"
       }
     }
   ]
