@@ -1,11 +1,11 @@
-// 自动生成的数据 - 更新时间: 2026-12-19T03:25:55.064892Z
+// 自动生成的数据 - 更新时间: 2026-12-20T03:05:59.556855Z
 const siteData = {
   "metadata": {
     "title": "伊朗战争追踪",
-    "lastUpdate": "2026-12-19T03:25:55.064858Z",
-    "totalEvents": 31,
+    "lastUpdate": "2026-12-20T03:05:59.556803Z",
+    "totalEvents": 36,
     "sources": {
-      "international": 17,
+      "international": 22,
       "iranian": 14,
       "social": 0,
       "osm": 0
@@ -13,44 +13,16 @@ const siteData = {
   },
   "events": [
     {
-      "id": "evt_2119323c",
-      "title": "伊朗战争直播：德黑兰指责美国武装反对派，并缴获武器",
-      "summary": "伊朗声称美国仍在武装反对派，并表示在一个月内就缴获了近500件走私武器。",
-      "date": "2026-12-19T00:00:00Z",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+      "id": "evt_c47e097e",
+      "title": "数千人参加以色列迄今为止规模最大的反新政府抗议活动",
+      "summary": "警方称，有29名警员受伤，20多人被捕，示威者点燃篝火并封锁了一条高速公路。",
+      "date": "2026-12-20T02:13:56Z",
+      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons"
-      }
-    },
-    {
-      "id": "evt_0854e769",
-      "title": "加拿大对国际法的承诺止步于巴勒斯坦",
-      "summary": "一份新的法庭报告揭示了加拿大在过去和现在对以色列所犯罪行的共谋程度。",
-      "date": "2026-12-18T23:55:31Z",
-      "url": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
         }
       ],
       "category": "military",
@@ -65,20 +37,20 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Canada’s commitment to international law stops at Palestine"
+        "en": "Thousands join Israel’s biggest protest yet against new government"
       }
     },
     {
-      "id": "evt_bad3e62c",
-      "title": "无人机袭击罗马尼亚附近海域的三艘船只，造成一名船长失踪",
-      "summary": "袭击分两波发生在罗马尼亚苏利纳港附近，该港口靠近乌克兰边境。",
-      "date": "2026-12-18T23:24:58Z",
-      "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+      "id": "evt_bf725455",
+      "title": "13岁伊朗女孩冲入球场拥抱最喜爱的球员",
+      "summary": "人群为一名13岁的伊朗女孩欢呼，她冲进足球场拥抱自己最喜爱的球员。",
+      "date": "2026-12-20T01:41:09Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss"
         }
       ],
       "category": "military",
@@ -93,13 +65,601 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Drones hit three ships off Romania, leaving one captain missing"
+        "en": "13 year old Iranian girl invades pitch to hug favourite player"
+      }
+    },
+    {
+      "id": "evt_14483fc7",
+      "title": "为什么美国军人要离开军队？",
+      "summary": "美国空军飞行员亚历杭德罗·穆尼兹（Alejandro Muniz）因对伊朗的战争而辞职，而像他这样的人绝非个例。",
+      "date": "2026-12-20T01:12:41Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "中东地区"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Why are US servicemen leaving the military?"
+      }
+    },
+    {
+      "id": "evt_e703c06c",
+      "title": "伊拉克民兵抗议政府的解除武装令",
+      "summary": "在政府下达解除武装令后，伊拉克真主党旅的支持者在巴士拉举行集会。",
+      "date": "2026-12-20T01:00:05Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 33.3152,
+        "lng": 44.3661,
+        "name": "伊拉克"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iraqi militias protest government disarmament order"
+      }
+    },
+    {
+      "id": "evt_576406a2",
+      "title": "据官方媒体报道，约旦将处决三名参与致命教堂袭击的男子",
+      "summary": "这三名男子是两名约旦兄弟及其姐夫，他们于11月被判处死刑。",
+      "date": "2026-12-20T00:54:42Z",
+      "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "中东地区"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Jordan to execute three men for deadly church attack, state media say"
+      }
+    },
+    {
+      "id": "evt_2ae06c99",
+      "title": "以色列爆发反政府示威活动",
+      "summary": "以色列前总理本雅明·内塔尼亚胡在特拉维夫向数千名反政府示威者发表讲话。",
+      "date": "2026-12-20T00:04:24Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Anti-govt protests erupt in Israel"
+      }
+    },
+    {
+      "id": "evt_4d710b43",
+      "title": "伊朗战争直播：德黑兰警告美国，如果战斗再起，将面临“更大”的风险",
+      "summary": "这一警告是在叙利亚和尼泊尔要求以色列对造成四名尼泊尔维和人员死亡的袭击承担责任之际发出的。",
+      "date": "2026-12-20T00:00:26Z",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes"
+      }
+    },
+    {
+      "id": "evt_0ab54006",
+      "title": "伊朗声称美国正在武装反对派。这是真的吗？",
+      "summary": "伊朗表示，情报部上个月发现了近500件走私武器并予以没收。",
+      "date": "2026-12-19T23:44:32Z",
+      "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "中东地区"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iran claims the US is arming dissidents. Is it true?"
+      }
+    },
+    {
+      "id": "evt_f1fba604",
+      "title": "美国计划向以色列运送价值60亿美元的武器，令民主党高层“感到愤怒”",
+      "summary": "美国国务院表示，将向四个盟国出售价值78亿美元（61亿英镑）的武器。",
+      "date": "2026-12-19T19:12:38Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel"
+      }
+    },
+    {
+      "id": "evt_86867baa",
+      "title": "意大利驻德黑兰代表团面临信任考验",
+      "summary": "德黑兰——据Mehr通讯社报道，鉴于罗马在对伊朗的40天战争期间采取的立场存在争议，意大利外交和领事代表团对德黑兰的可能访问或将成为两国之间信任的又一次考验。",
+      "date": "2026-12-19T18:59:24Z",
+      "url": "https://www.tehrantimes.com/news/533331/Italy-s-Tehran-mission-faces-a-test-of-trust",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533331/Italy-s-Tehran-mission-faces-a-test-of-trust"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Italy’s Tehran mission faces a test of trust"
+      }
+    },
+    {
+      "id": "evt_f4185be4",
+      "title": "伊朗资深演员法拉马尔兹·塞迪吉去世，享年77岁",
+      "summary": "德黑兰——伊朗资深演员法拉马尔兹·塞迪吉（Faramarz Sedighi）因出演《蛇牙》（Snake Fang）和《心碎者》（Delshodegan）等广受好评的电影而闻名，他于周五晚在德黑兰的家中因心脏骤停去世，享年77岁。",
+      "date": "2026-12-19T18:47:04Z",
+      "url": "https://www.tehrantimes.com/news/533305/Veteran-Iranian-actor-Faramarz-Sedighi-dies-at-77",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533305/Veteran-Iranian-actor-Faramarz-Sedighi-dies-at-77"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Veteran Iranian actor Faramarz Sedighi dies at 77"
+      }
+    },
+    {
+      "id": "evt_6d513723",
+      "title": "哈达德·阿德尔强调波斯语在伊朗软实力中的作用",
+      "summary": "德黑兰——萨迪基金会主席古拉姆-阿里·哈达德-阿德尔强调了保护波斯语和在全球范围内推广波斯语教学的重要性，他将语言描述为国家软实力的关键组成部分和文化外交的重要工具。",
+      "date": "2026-12-19T18:46:32Z",
+      "url": "https://www.tehrantimes.com/news/533306/Haddad-Adel-stresses-Persian-s-role-in-Iran-s-soft-power",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533306/Haddad-Adel-stresses-Persian-s-role-in-Iran-s-soft-power"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Haddad-Adel stresses Persian's role in Iran's soft power"
+      }
+    },
+    {
+      "id": "evt_a616f241",
+      "title": "退伍军人哈吉·贾拉勒·哈吉巴巴埃的回忆录以英文出版",
+      "summary": "德黑兰——由莱拉·纳扎里·吉兰德（Leila Nazari Gilandeh）撰写、伊朗大学出版社出版的《哈吉·贾拉勒：哈吉·贾拉勒·哈吉巴巴伊的回忆录》（Hajj Jalal: The Memoirs of Hajj Jalal Hajibabaei）英文版于周三在哈马丹（Hamedan）举行揭幕仪式，伊朗文化和伊斯兰指导部部长赛义德·阿巴斯·萨利希（Seyed Abbas Salehi）出席了仪式。",
+      "date": "2026-12-19T18:45:58Z",
+      "url": "https://www.tehrantimes.com/news/533300/Memoirs-of-war-veteran-Hajj-Jalal-Hajibabaei-published-in-English",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533300/Memoirs-of-war-veteran-Hajj-Jalal-Hajibabaei-published-in-English"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Memoirs of war veteran Hajj Jalal Hajibabaei published in English"
+      }
+    },
+    {
+      "id": "evt_012a6be4",
+      "title": "在艾森科特的领导下，同样的屠杀和封锁仍在继续",
+      "summary": "德黑兰——以色列于周六封锁了被占领的约旦河西岸，关闭了50多个检查站，并在夜间突袭中抓捕了至少16名巴勒斯坦人。与此同时，以色列议员推动多项法案，旨在向巴勒斯坦人支付遣散费，让他们永久离开。而在加沙，流离失所的家庭正遭受严寒和洪水侵袭，15万顶帐篷被困在边境。",
+      "date": "2026-12-19T18:45:23Z",
+      "url": "https://www.tehrantimes.com/news/533315/Under-Eisenkot-the-same-killings-and-lockdowns-continue",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533315/Under-Eisenkot-the-same-killings-and-lockdowns-continue"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Under Eisenkot, the same killings and lockdowns continue"
+      }
+    },
+    {
+      "id": "evt_f7e8ff8d",
+      "title": "伊拉克抵抗组织警告称，突袭和扣押将付出沉重代价，并拒绝解除武装",
+      "summary": "德黑兰——阿布·侯赛因·哈米达维周五采取了强硬立场。伊拉克真主党旅的秘书长警告说，任何对抵抗战士或其家人的伤害都将付出沉重代价，并谴责最近对清真寺和住宅的突袭是一种不可坐视的侮辱。",
+      "date": "2026-12-19T18:43:35Z",
+      "url": "https://www.tehrantimes.com/news/533314/Iraqi-resistance-warns-raids-and-seizures-will-carry-heavy-price",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533314/Iraqi-resistance-warns-raids-and-seizures-will-carry-heavy-price"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iraqi resistance warns raids and seizures will carry heavy price, rejects disarmament"
+      }
+    },
+    {
+      "id": "evt_6b134f49",
+      "title": "针对伊朗人民的心理战",
+      "summary": "《伊朗日报》分析了围绕伊朗核设施所受威胁的心理战和媒体攻势。在最近的紧张局势以及军事行动未能实现美国和以色列的目标之后，人们的注意力转向了一场以核威胁为中心、旨在在伊朗人中散播恐惧的精心策划的心理战。",
+      "date": "2026-12-19T18:41:04Z",
+      "url": "https://www.tehrantimes.com/news/533330/Psychological-warfare-against-Iranian-people",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533330/Psychological-warfare-against-Iranian-people"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Psychological warfare against Iranian people"
+      }
+    },
+    {
+      "id": "evt_11c27f6f",
+      "title": "伊朗驳斥美国的指控，要求以色列无条件撤出黎巴嫩南部",
+      "summary": "德黑兰——伊朗驻联合国代表团驳斥了美国就黎巴嫩问题对德黑兰的指控，指责华盛顿企图转移人们对以色列持续占领黎巴嫩领土、一再侵犯该国主权和领土完整以及对该国人民犯下罪行的注意力。",
+      "date": "2026-12-19T18:07:35Z",
+      "url": "https://www.tehrantimes.com/news/533328/Iran-rejects-US-accusations-demands-unconditional-Israeli-withdrawal",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533328/Iran-rejects-US-accusations-demands-unconditional-Israeli-withdrawal"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iran rejects US accusations, demands unconditional Israeli withdrawal from S. Lebanon"
+      }
+    },
+    {
+      "id": "evt_0d5bd5da",
+      "title": "伊朗称，两名国民在英国被定罪反映了“仇视伊朗情绪”",
+      "summary": "德黑兰——伊朗驻伦敦大使馆驳斥了英国政府关于伊朗参与两名伊朗国民近期在英国被定罪的间谍活动的指控，并表示被告与伊朗政府之间不存在经证实的联系。",
+      "date": "2026-12-19T18:04:18Z",
+      "url": "https://www.tehrantimes.com/news/533321/Conviction-of-two-nationals-in-UK-reflects-Iranophobia-Iran",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533321/Conviction-of-two-nationals-in-UK-reflects-Iranophobia-Iran"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Conviction of two nationals in UK reflects ‘Iranophobia’, Iran says"
+      }
+    },
+    {
+      "id": "evt_ae2e48b1",
+      "title": "伊朗将军警告称，美国再次挑起冲突将导致人员和经济损失日益增加",
+      "summary": "德黑兰——伊朗武装部队总参谋长警告称，与伊朗再次发生军事对抗将使美国军人面临比以往冲突更大的风险，同时进一步消耗华盛顿的军事资源，并给美国纳税人带来额外的经济负担。",
+      "date": "2026-12-19T18:04:03Z",
+      "url": "https://www.tehrantimes.com/news/533324/Iranian-general-warns-of-mounting-human-and-economic-costs-of",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533324/Iranian-general-warns-of-mounting-human-and-economic-costs-of"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iranian general warns of mounting human and economic costs of renewed US conflict"
+      }
+    },
+    {
+      "id": "evt_8d9792c5",
+      "title": "伊朗敦促金砖国家建立金融机制，以应对单边制裁",
+      "summary": "德黑兰——伊朗呼吁金砖国家成员将反对单边制裁的立场转化为切实的经济和金融措施，并提议建立一个协调框架，以加强集团内部贸易、扩大银行业合作、促进以本国货币进行交易，并减少成员国受域外限制的影响。",
+      "date": "2026-12-19T18:01:27Z",
+      "url": "https://www.tehrantimes.com/news/533325/Iran-urges-BRICS-to-build-financial-mechanisms-to-counter-unilateral",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533325/Iran-urges-BRICS-to-build-financial-mechanisms-to-counter-unilateral"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iran urges BRICS to build financial mechanisms to counter unilateral sanctions"
+      }
+    },
+    {
+      "id": "evt_4b2c76e6",
+      "title": "伊朗在国际海事组织（IMO）对美国的海上措施提出质疑",
+      "summary": "德黑兰——伊朗已在国际海事组织（IMO）正式对美国针对其航运业的军事和制裁相关措施提出质疑，呼吁立即停止对伊朗港口的海上封锁、滥用国际指定的紧急无线电频率以及对伊朗船只卫星通信的限制。",
+      "date": "2026-12-19T17:58:15Z",
+      "url": "https://www.tehrantimes.com/news/533319/Iran-challenges-US-maritime-measures-at-IMO",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533319/Iran-challenges-US-maritime-measures-at-IMO"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iran challenges US maritime measures at IMO"
+      }
+    },
+    {
+      "id": "evt_8de41623",
+      "title": "伊朗驳斥柏林单方面声明，称其无助于地区和平",
+      "summary": "德黑兰——伊朗批评了八国外长在柏林会晤后发表的联合声明，表示除非他们正视危机的根源，明确谴责对伊朗的军事侵略并追究责任人的责任，否则旨在缓解西亚和波斯湾紧张局势的外交努力将依然无效。",
+      "date": "2026-12-19T17:57:32Z",
+      "url": "https://www.tehrantimes.com/news/533320/Iran-dismisses-one-sided-Berlin-statement-as-unhelpful-to-regional",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533320/Iran-dismisses-one-sided-Berlin-statement-as-unhelpful-to-regional"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iran dismisses one-sided Berlin statement as unhelpful to regional peace"
+      }
+    },
+    {
+      "id": "evt_3034056e",
+      "title": "佩泽什基安指责伊朗的对手虚伪，称他们正试图将地区局势的责任推卸给伊朗。",
+      "summary": "德黑兰——马苏德·佩泽什基安总统周六谴责伊朗的敌对方对伊朗人民犯下的“严重罪行”，指责他们以平民为目标，同时援引人权并试图将伊朗描绘成地区不安全的根源。",
+      "date": "2026-12-19T17:56:45Z",
+      "url": "https://www.tehrantimes.com/news/533322/Pezeshkian-accuses-Iran-s-adversaries-of-hypocrisy-says-they",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533322/Pezeshkian-accuses-Iran-s-adversaries-of-hypocrisy-says-they"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Pezeshkian accuses Iran’s adversaries of hypocrisy, says they are seeking to shift blame for regiona"
       }
     },
     {
       "id": "evt_8e7c922e",
       "title": "联合国维和部队将于明年逐步撤出黎巴嫩",
-      "summary": "联合国安理会投票通过一项决议，允许驻黎巴嫩维和特派团在部队任务期限结束后继续开展部分活动。",
+      "summary": "联合国安理会投票通过一项决议，允许黎巴嫩维和特派团在部队任务期限结束后继续开展部分活动。",
       "date": "2026-12-18T19:57:35Z",
       "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -122,398 +682,6 @@ const siteData = {
       "originalTexts": {
         "fa": null,
         "en": "UN peacekeepers to phase out Lebanon withdrawal over next year"
-      }
-    },
-    {
-      "id": "evt_088cf040",
-      "title": "爱泼斯坦档案削弱了特朗普的掌控力",
-      "summary": "德黑兰——唐纳德·特朗普对《埃普斯坦档案透明度法案II》的否决只存续了不到12个小时。周三深夜，就在该法案即将自动生效的几分钟前，特朗普盖章否决了该法案，称其“违宪”，并声称该法案危及受害者的隐私。截至周四晚间，由共和党掌控的国会在众议院以415票对5票、在参议院以98票对1票否决了该否决案。",
-      "date": "2026-12-18T16:45:26Z",
-      "url": "https://www.tehrantimes.com/news/533287/Epstein-Files-Break-Trump-s-Grip",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533287/Epstein-Files-Break-Trump-s-Grip"
-        }
-      ],
-      "category": "diplomatic",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Epstein Files Break Trump’s Grip"
-      }
-    },
-    {
-      "id": "evt_8cbc330e",
-      "title": "拉皮德带着他对以色列罪行的否认来到热情好客的阿布扎比",
-      "summary": "德黑兰——亚伊尔·拉皮德（Yair Lapid）选择了阿布扎比作为他担任以色列最高外交官后的首次出访；阿联酋的王朝统治者为他提供了他想要的所有拍照机会。",
-      "date": "2026-12-18T16:34:29Z",
-      "url": "https://www.tehrantimes.com/news/533284/Lapid-takes-his-denial-of-Israeli-crimes-to-a-welcoming-Abu-Dhabi",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533284/Lapid-takes-his-denial-of-Israeli-crimes-to-a-welcoming-Abu-Dhabi"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Lapid takes his denial of Israeli crimes to a welcoming Abu Dhabi"
-      }
-    },
-    {
-      "id": "evt_85231347",
-      "title": "德黑兰的艺术画廊里有什么？",
-      "summary": "纳赛尔·阿齐齐（Nasser Azizi）的绘画作品系列目前正在Baa画廊展出。  \n此次名为“ASPA”的展览将于12月25日在位于Artesh大道Nakhl街Nastaran巷1号的画廊展出。",
-      "date": "2026-12-18T16:33:58Z",
-      "url": "https://www.tehrantimes.com/news/533268/What-s-in-Tehran-art-galleries",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533268/What-s-in-Tehran-art-galleries"
-        }
-      ],
-      "category": "diplomatic",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "What’s in Tehran art galleries"
-      }
-    },
-    {
-      "id": "evt_b2fdd18c",
-      "title": "俄罗斯电影人强调电影在促进伊朗与俄罗斯关系方面的作用",
-      "summary": "德黑兰——俄罗斯电影人埃莱奥诺拉·图哈雷利（Eleonora Tukhareli）将电影描述为一种共同语言，使来自不同国家的电影人能够进行交流和经验分享，并强调了国际合作和知识共享的重要性。",
-      "date": "2026-12-18T16:33:26Z",
-      "url": "https://www.tehrantimes.com/news/533269/Russian-filmmaker-highlights-cinema-s-role-in-fostering-Iran-Russia",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533269/Russian-filmmaker-highlights-cinema-s-role-in-fostering-Iran-Russia"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Russian filmmaker highlights cinema’s role in fostering Iran-Russia ties"
-      }
-    },
-    {
-      "id": "evt_df436ed3",
-      "title": "突尼斯举办艺术展，缅怀米纳卜遇难学生",
-      "summary": "德黑兰——一场名为“米纳卜”的展览在突尼斯举办，为期三天。展览展出了40件书法作品和书法绘画，这些作品均由米纳卜的沙贾雷·泰耶贝学校的学生创作，这些学生在2月份美国和以色列对伊朗的袭击中牺牲。",
-      "date": "2026-12-18T16:32:59Z",
-      "url": "https://www.tehrantimes.com/news/533253/Art-exhibition-in-Tunisia-honors-martyred-students-of-Minab",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533253/Art-exhibition-in-Tunisia-honors-martyred-students-of-Minab"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Art exhibition in Tunisia honors martyred students of Minab"
-      }
-    },
-    {
-      "id": "evt_3e5248a5",
-      "title": "伊朗对TRIPS协定的策略",
-      "summary": "《经济世界报》（Donya-e-Eqtesad）对扩大“特朗普国际和平与繁荣之路”（TRIPP）的协议进行了分析。如果新网络得到发展，伊朗可能会失去其作为连接中亚、高加索和中东的桥梁所具有的部分地缘政治优势。",
-      "date": "2026-12-18T16:32:25Z",
-      "url": "https://www.tehrantimes.com/news/533286/Iran-s-strategy-toward-the-TRIPP-agreement",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533286/Iran-s-strategy-toward-the-TRIPP-agreement"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 32.0,
-        "lng": 53.0,
-        "name": "中东地区"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iran’s strategy toward the TRIPP agreement"
-      }
-    },
-    {
-      "id": "evt_01edfccc",
-      "title": "卡塔尔重申致力于在伊朗和美国之间进行调解",
-      "summary": "德黑兰——卡塔尔首相兼外交大臣谢赫·穆罕默德·本·阿卜杜勒拉赫曼·萨尼重申了多哈致力于促进德黑兰与华盛顿之间对话的承诺，并强调持续的外交接触对于化解分歧和达成全面协议仍然至关重要。",
-      "date": "2026-12-18T16:27:47Z",
-      "url": "https://www.tehrantimes.com/news/533285/Qatar-reaffirms-commitment-to-mediate-between-Iran-and-US",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533285/Qatar-reaffirms-commitment-to-mediate-between-Iran-and-US"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Qatar reaffirms commitment to mediate between Iran and US"
-      }
-    },
-    {
-      "id": "evt_e7209f39",
-      "title": "伊朗就米纳卜袭击事件和美军调动问题向美国提出质疑",
-      "summary": "德黑兰——伊朗外交部发言人埃斯梅尔·巴盖伊呼吁对米纳卜学童遇害事件以及美国和以色列对伊朗发动军事侵略期间犯下的其他“战争罪行”进行独立调查，同时警告称，有报道称华盛顿利用海湾国家的酒店和平民建筑来庇护其军队，这违反了国际法，并使当地居民面临风险。",
-      "date": "2026-12-18T16:25:47Z",
-      "url": "https://www.tehrantimes.com/news/533283/Iran-challenges-US-over-Minab-attack-troop-relocations",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533283/Iran-challenges-US-over-Minab-attack-troop-relocations"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iran challenges US over Minab attack, troop relocations"
-      }
-    },
-    {
-      "id": "evt_657fb1dc",
-      "title": "美国众议院因伊朗战争争端否决了1.15万亿美元的国防法案",
-      "summary": "德黑兰——周三，美国众议院否决了一项1.15万亿美元的年度国防政策法案，此前国会就对伊朗的战争经费以及限制美国对该国军事行动的努力展开了激烈争论。",
-      "date": "2026-12-18T16:22:35Z",
-      "url": "https://www.tehrantimes.com/news/533282/US-House-rejects-1-15-trillion-defense-bill-over-Iran-war-dispute",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533282/US-House-rejects-1-15-trillion-defense-bill-over-Iran-war-dispute"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "US House rejects $1.15 trillion defense bill over Iran war dispute"
-      }
-    },
-    {
-      "id": "evt_3401cee0",
-      "title": "佩泽什基安：敌人企图利用经济困难加深伊朗内部的分歧",
-      "summary": "德黑兰——伊朗总统马苏德·佩泽什基安警告称，敌人正试图利用普通伊朗人面临的日益严峻的经济压力和困境来加深国内分裂，破坏该国的社会凝聚力，并呼吁全国团结一致，采取集体行动来挫败敌人的企图。",
-      "date": "2026-12-18T16:19:58Z",
-      "url": "https://www.tehrantimes.com/news/533281/Pezeshkian-Enemy-seeks-to-exploit-economic-hardship-to-deepen",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533281/Pezeshkian-Enemy-seeks-to-exploit-economic-hardship-to-deepen"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Pezeshkian: Enemy seeks to exploit economic hardship to deepen divisions in Iran"
-      }
-    },
-    {
-      "id": "evt_337f84bb",
-      "title": "伊朗伊斯兰革命卫队海军发出信号，将对违反霍尔木兹海峡规定的船只采取更严厉的措施",
-      "summary": "德黑兰——伊朗伊斯兰革命卫队（IRGC）海军宣布，将加强对参与未经授权的船对船（STS）原油转运的船舶的情报监测，这标志着对在霍尔木兹海峡违反伊朗规定的船舶采取了更严厉的措施。",
-      "date": "2026-12-18T16:17:10Z",
-      "url": "https://www.tehrantimes.com/news/533280/IRGC-Navy-signals-tougher-response-to-vessels-violating-Strait",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533280/IRGC-Navy-signals-tougher-response-to-vessels-violating-Strait"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "IRGC Navy signals tougher response to vessels violating Strait of Hormuz regulations"
-      }
-    },
-    {
-      "id": "evt_551d9ec6",
-      "title": "伊朗对柏林会谈的可信度提出质疑，表示要实现持久和平，就必须谴责侵略行为",
-      "summary": "德黑兰——伊朗对在柏林举行的关于西亚战争和海上安全的外交会议的可信性提出质疑，认为任何旨在结束冲突的有意义的努力都必须从明确谴责军事侵略、尊重国际法以及停止与侵略者合作开始。",
-      "date": "2026-12-18T16:02:16Z",
-      "url": "https://www.tehrantimes.com/news/533279/Iran-questions-credibility-of-Berlin-talks-says-lasting-peace",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533279/Iran-questions-credibility-of-Berlin-talks-says-lasting-peace"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iran questions credibility of Berlin talks, says lasting peace requires condemnation of aggression"
-      }
-    },
-    {
-      "id": "evt_6b3d012c",
-      "title": "阿拉格希：当美国接受失败时，战争就会结束",
-      "summary": "德黑兰——伊朗外交部长塞义德·阿巴斯·阿拉格齐周四晚间表示，当美国承认自己战败时，战争就会结束，并强调这一时刻为期不远。",
-      "date": "2026-12-18T15:58:34Z",
-      "url": "https://www.tehrantimes.com/news/533278/Araghchi-War-will-end-when-US-accepts-defeat",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533278/Araghchi-War-will-end-when-US-accepts-defeat"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Araghchi: War will end when US accepts defeat"
-      }
-    },
-    {
-      "id": "evt_d94aa8ad",
-      "title": "美国军官在米纳卜大屠杀后离开",
-      "summary": "德黑兰——26岁的美国空军飞行员学员亚历杭德罗·穆尼兹（Alejandro Muniz）少尉驻扎在俄克拉荷马州的范斯空军基地，他已成为自2月28日美以对伊朗开战以来首位以出于良心拒服兵役的理由光荣退役的美国军人。",
-      "date": "2026-12-18T15:55:18Z",
-      "url": "https://www.tehrantimes.com/news/533277/US-officer-walks-away-after-Minab-bloodbath",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533277/US-officer-walks-away-after-Minab-bloodbath"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "US officer walks away after Minab bloodbath"
       }
     },
     {
@@ -574,7 +742,7 @@ const siteData = {
     },
     {
       "id": "evt_9cf82791",
-      "title": "与沙特有关的油轮在吉布提海岸附近失火，7人失踪",
+      "title": "与沙特有关的油轮在吉布提海岸附近发生火灾，7人失踪",
       "summary": "吉布提表示，油轮起火原因不明，但印度表示油轮遭到袭击，失踪人员中包括两名印度海员。",
       "date": "2026-12-17T14:42:20Z",
       "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
@@ -602,8 +770,8 @@ const siteData = {
     },
     {
       "id": "evt_2d5caa0a",
-      "title": "该机构称，以色列炮兵在叙利亚南部打死四名联合国维和人员",
-      "summary": "以色列军方表示，在戈兰高地，炮火“意外”击中联合国阵地，造成尼泊尔维和人员丧生。",
+      "title": "该机构称，四名联合国维和人员在叙利亚南部被以色列炮火炸死",
+      "summary": "以色列军方表示，炮火“意外”击中戈兰高地的联合国阵地，导致尼泊尔维和人员丧生。",
       "date": "2026-12-17T04:43:02Z",
       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -657,37 +825,9 @@ const siteData = {
       }
     },
     {
-      "id": "evt_81e2e9cb",
-      "title": "以色列和欧盟的高级外交官承诺修复紧张关系",
-      "summary": "欧盟外交政策负责人与以色列外交部长讨论加沙战争和约旦河西岸的定居者暴力事件时，气氛积极。",
-      "date": "2026-12-15T14:46:47Z",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Israel and EU's top diplomats promise to repair strained relations"
-      }
-    },
-    {
       "id": "evt_4f2e152a",
       "title": "以色列新内阁批准对2023年10月7日袭击事件的调查",
-      "summary": "这将是以色列首次调查当局的失职，正是这种失职导致了由哈马斯领导的致命袭击得以发生。",
+      "summary": "这将是以色列首次调查当局的失职行为，正是这些失职行为导致了由哈马斯领导的致命袭击得以发生。",
       "date": "2026-12-14T16:03:02Z",
       "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -715,7 +855,7 @@ const siteData = {
     {
       "id": "evt_31c731e5",
       "title": "特朗普将于下周在佛罗里达州接待以色列新总理",
-      "summary": "这将是自这位前军方首脑周四获得以色列议员的足够支持以组建政府以来的首次与特朗普会晤。",
+      "summary": "这将是这位前军方首脑自周四获得以色列议员的足够支持以组建政府以来的首次与特朗普会晤。",
       "date": "2026-12-14T05:17:58Z",
       "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -743,7 +883,7 @@ const siteData = {
     {
       "id": "evt_30b2778e",
       "title": "以色列新任外交部长表示，加沙人的苦难是一场“人间悲剧”",
-      "summary": "在首次重要讲话中，亚伊尔·拉皮德表示，加沙地带巴勒斯坦人的困境“对以色列的安全毫无助益”。",
+      "summary": "在首次重要讲话中，雅伊尔·拉皮德表示，加沙地带巴勒斯坦人的困境“对以色列的安全毫无助益”。",
       "date": "2026-12-13T18:45:13Z",
       "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -770,8 +910,8 @@ const siteData = {
     },
     {
       "id": "evt_643d3376",
-      "title": "加沙医生救治了一名婴儿，其母亲在以色列空袭中丧生",
-      "summary": "以色列新任总理加迪·艾森科特（Gadi Eisenkot）上任之际，人们对局势抱有谨慎的乐观态度，但最近的袭击事件打破了这种乐观情绪。",
+      "title": "加沙医生救活了在以色列空袭中丧生的母亲所生下的婴儿",
+      "summary": "以色列新任总理加迪·艾森科特（Gadi Eisenkot）上任之初，人们曾抱持谨慎的乐观态度，但最近的袭击事件打破了这种乐观情绪。",
       "date": "2026-12-12T12:44:39Z",
       "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -799,7 +939,7 @@ const siteData = {
     {
       "id": "evt_47beb4ec",
       "title": "加迪·艾森科特成为以色列新总理——这会如何改变该国？",
-      "summary": "这位前军方首脑领导了以色列历史上最具多元性的联合政府，将本雅明·内塔尼亚胡赶下台。",
+      "summary": "这位前军方首脑领导了以色列历史上最多元的联合政府，将本雅明·内塔尼亚胡赶下台。",
       "date": "2026-12-11T00:12:22Z",
       "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -855,7 +995,7 @@ const siteData = {
     {
       "id": "evt_13b0ba75",
       "title": "保护巴勒斯坦人免受西岸定居者袭击的以色列退役将军",
-      "summary": "在今年定居者暴力行为激增之后，他们正试图防止巴勒斯坦橄榄采摘者遭到袭击。",
+      "summary": "在今年定居者暴力行为激增之后，他们正试图防止对采摘橄榄的巴勒斯坦人实施袭击。",
       "date": "2026-12-01T06:12:20Z",
       "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
       "sources": [
