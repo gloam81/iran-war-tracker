@@ -1,28 +1,2298 @@
-// 自动生成的数据 - 更新时间: 2026-12-20T03:05:59.556855Z
+// 自动生成的数据 - 更新时间: 2026-12-21T03:30:44.316852Z
 const siteData = {
   "metadata": {
     "title": "伊朗战争追踪",
-    "lastUpdate": "2026-12-20T03:05:59.556803Z",
-    "totalEvents": 36,
+    "lastUpdate": "2026-12-21T03:30:44.316662Z",
+    "totalEvents": 100,
     "sources": {
-      "international": 22,
-      "iranian": 14,
+      "international": 18,
+      "iranian": 82,
       "social": 0,
       "osm": 0
     }
   },
   "events": [
     {
-      "id": "evt_c47e097e",
-      "title": "数千人参加以色列迄今为止规模最大的反新政府抗议活动",
-      "summary": "警方称，有29名警员受伤，20多人被捕，示威者点燃篝火并封锁了一条高速公路。",
-      "date": "2026-12-20T02:13:56Z",
-      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+      "id": "evt_ffa0eb77",
+      "title": "بازار مالی",
+      "summary": "بازار مالی",
+      "date": "2026-12-21T03:30:25.766572Z",
+      "url": "https://www.khabaronline.ir/service/Economy/financial-market",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "KhabarOnline",
+          "url": "https://www.khabaronline.ir/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "بازار مالی"
+      }
+    },
+    {
+      "id": "evt_b5871502",
+      "title": "政治经济学",
+      "summary": "政治经济学",
+      "date": "2026-12-21T03:30:24.970035Z",
+      "url": "https://www.khabaronline.ir/service/Economy/political-economy",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "KhabarOnline",
+          "url": "https://www.khabaronline.ir/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "اقتصاد سیاسی"
+      }
+    },
+    {
+      "id": "evt_96751714",
+      "title": "بازار قیمت ها",
+      "summary": "بازار قیمت ها",
+      "date": "2026-12-21T03:30:24.206186Z",
+      "url": "https://www.khabaronline.ir/service/Economy/buy",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "KhabarOnline",
+          "url": "https://www.khabaronline.ir/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "بازار قیمت ها"
+      }
+    },
+    {
+      "id": "evt_d91db3f0",
+      "title": "اقتصاد کلان",
+      "summary": "اقتصاد کلان",
+      "date": "2026-12-21T03:30:23.407565Z",
+      "url": "https://www.khabaronline.ir/service/Economy/macroeconomics",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "KhabarOnline",
+          "url": "https://www.khabaronline.ir/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "اقتصاد کلان"
+      }
+    },
+    {
+      "id": "evt_3a90b253",
+      "title": "政党和人物",
+      "summary": "政党和人物",
+      "date": "2026-12-21T03:30:22.597168Z",
+      "url": "https://www.khabaronline.ir/service/Politics/parties",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "KhabarOnline",
+          "url": "https://www.khabaronline.ir/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "احزاب و شخصیت‌ها"
+      }
+    },
+    {
+      "id": "evt_18684897",
+      "title": "联系我们",
+      "summary": "联系我们",
+      "date": "2026-12-21T03:30:21.816534Z",
+      "url": "https://www.khabaronline.ir/news/1940521/",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "KhabarOnline",
+          "url": "https://www.khabaronline.ir/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "تماس با ما"
+      }
+    },
+    {
+      "id": "evt_ebe2584b",
+      "title": "تماس با ما",
+      "summary": "تماس با ما",
+      "date": "2026-12-21T03:30:12.616691Z",
+      "url": "https://www.mehrnews.com/news/2408727/",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "تماس با ما"
+      }
+    },
+    {
+      "id": "evt_95c7a3e3",
+      "title": "在阿拉温德举行了家庭游行",
+      "summary": "在阿拉温德举行了家庭游行",
+      "date": "2026-12-21T03:30:11.908855Z",
+      "url": "https://www.mehrnews.com/news/7049335/%D8%B1%D8%A7%D9%87%D9%BE%DB%8C%D9%85%D8%A7%DB%8C%DB%8C-%D8%AE%D8%A7%D9%86%D9%88%D8%A7%D8%AF%DA%AF%DB%8C-%D8%AF%D8%B1-%D8%A7%D9%84%D9%88%D9%86%D8%AF-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D8%B4%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "راهپیمایی خانوادگی در الوند برگزار شد"
+      }
+    },
+    {
+      "id": "evt_0879f42d",
+      "title": "红新月会救援人员的奉献故事：他跪下为同胞铺平道路",
+      "summary": "红新月会救援人员的奉献故事：他跪下为同胞铺平道路",
+      "date": "2026-12-21T03:30:10.118022Z",
+      "url": "https://www.mehrnews.com/news/7049349/%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D8%A7%DB%8C%D8%AB%D8%A7%D8%B1-%D8%A7%D9%85%D8%AF%D8%A7%D8%AF%DA%AF%D8%B1-%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D9%85%D8%B1-%D8%B2%D8%A7%D9%86%D9%88-%D8%B2%D8%AF-%D8%AA%D8%A7-%D9%85%D8%B3%DB%8C%D8%B1-%D8%B9%D8%A8%D9%88%D8%B1-%D9%87%D9%85-%D9%88%D8%B7%D9%86%D8%A7%D9%86%D8%B4",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "روایت ایثار امدادگر هلال‌احمر؛زانو زد تا مسیر عبور هم‌وطنانش هموار شود"
+      }
+    },
+    {
+      "id": "evt_c6147bf9",
+      "title": "朗古德革命广场295号，10月2日晚的爱情故事",
+      "summary": "朗古德革命广场295号，10月2日晚的爱情故事",
+      "date": "2026-12-21T03:30:09.043773Z",
+      "url": "https://www.mehrnews.com/news/7049337/%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D9%85%D9%87%D8%B1-%D8%A7%D8%B2-%D8%B4%D8%A8-%D8%AF%D9%88%DB%8C%D8%B3%D8%AA-%D9%88-%D9%86%D9%88%D8%AF-%D9%88-%D9%BE%D9%86%D8%AC-%D9%85%DB%8C%D8%AF%D8%A7%D9%86-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8-%D9%84%D9%86%DA%AF%D8%B1%D9%88%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "روایت مهر از شب دویست و نود و پنج میدان انقلاب لنگرود"
+      }
+    },
+    {
+      "id": "evt_9856df23",
+      "title": "阿斯塔拉-阿什拉菲耶，第295次集会；人民挺身而出，奋起抵抗",
+      "summary": "阿斯塔拉-阿什拉菲耶，第295次集会；人民挺身而出，奋起抵抗",
+      "date": "2026-12-21T03:30:08.266034Z",
+      "url": "https://www.mehrnews.com/news/7048121/%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%A7%D8%B4%D8%B1%D9%81%DB%8C%D9%87-%D8%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1-%DB%B2%DB%B9%DB%B5-%D9%85%D8%B1%D8%AF%D9%85-%D9%BE%D8%A7%DB%8C-%DA%A9%D8%A7%D8%B1-%D8%A7%DB%8C%D8%B3%D8%AA%D8%A7%D8%AF%DA%AF%DB%8C-%D9%88-%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "آستانه‌ اشرفیه در قرار ۲۹۵؛ مردم پای کار ایستادگی و مقاومت"
+      }
+    },
+    {
+      "id": "evt_1701af69",
+      "title": "必须惩罚向真主党和平集会开枪的肇事者",
+      "summary": "必须惩罚向真主党和平集会开枪的肇事者",
+      "date": "2026-12-21T03:30:07.366423Z",
+      "url": "https://www.mehrnews.com/news/7049358/%D9%84%D8%B2%D9%88%D9%85-%D9%85%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D9%86-%D8%AA%DB%8C%D8%B1%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%D8%A8%D9%87-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D9%85%D8%B3%D8%A7%D9%84%D9%85%D8%AA-%D8%A2%D9%85%DB%8C%D8%B2-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "لزوم مجازات عاملان تیراندازی به مراسم مسالمت‌آمیز حزب‌الله"
+      }
+    },
+    {
+      "id": "evt_a100e737",
+      "title": "每辆电动车都是节能的一步",
+      "summary": "每辆电动车都是节能的一步",
+      "date": "2026-12-21T03:30:06.472364Z",
+      "url": "https://www.mehrnews.com/news/7049331/%D9%87%D8%B1-%DA%A9%D8%B1%D8%AC%DB%8C-%DB%8C%DA%A9-%DA%AF%D8%A7%D9%85-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%D9%85%D8%B5%D8%B1%D9%81-%D8%A7%D9%86%D8%B1%DA%98%DB%8C",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "هر کرجی، یک گام برای کاهش مصرف انرژی"
+      }
+    },
+    {
+      "id": "evt_4774a001",
+      "title": "卡拉季人民集会的第二百九十五夜",
+      "summary": "卡拉季人民集会的第二百九十五夜",
+      "date": "2026-12-21T03:30:05.539026Z",
+      "url": "https://www.mehrnews.com/news/7049327/%D8%AF%D9%88%DB%8C%D8%B3%D8%AA-%D9%88-%D9%86%D9%88%D8%AF-%D9%88-%D9%BE%D9%86%D8%AC%D9%85%DB%8C%D9%86-%D8%B4%D8%A8-%D8%AA%D8%AC%D9%85%D8%B9%D8%A7%D8%AA-%D9%85%D8%B1%D8%AF%D9%85-%D9%81%D8%B1%D8%AF%DB%8C%D8%B3",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "دویست و نود و پنجمین شب تجمعات مردم فردیس"
+      }
+    },
+    {
+      "id": "evt_af4b46c1",
+      "title": "在第 295 次宣誓效忠之夜，阳光之地的人民重申契约",
+      "summary": "在第 295 次宣誓效忠之夜，阳光之地的人民重申契约",
+      "date": "2026-12-21T03:30:04.695200Z",
+      "url": "https://www.mehrnews.com/news/7049348/%D8%AA%D8%AC%D8%AF%DB%8C%D8%AF-%D9%85%DB%8C%D8%AB%D8%A7%D9%82-%D9%85%D8%B1%D8%AF%D9%85-%D8%B3%D8%B1%D8%B2%D9%85%DB%8C%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8-%D8%AF%D8%B1-%D8%B4%D8%A8-%DB%B2%DB%B9%DB%B5-%D8%A8%DB%8C%D8%B9%D8%AA",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "تجدید میثاق مردم سرزمین آفتاب در شب ۲۹۵ بیعت"
+      }
+    },
+    {
+      "id": "evt_5fb72573",
+      "title": "革命领袖在295周年纪念日当晚与哈梅内伊人民的盛大聚会",
+      "summary": "革命领袖在295周年纪念日当晚与哈梅内伊人民的盛大聚会",
+      "date": "2026-12-21T03:30:03.752915Z",
+      "url": "https://www.mehrnews.com/news/7049363/%D8%B4%DA%A9%D9%88%D9%87-%D8%AD%D8%B6%D9%88%D8%B1-%D9%85%D8%B1%D8%AF%D9%85-%D8%AE%D9%85%DB%8C%D9%86-%D8%AF%D8%B1-%D8%B4%D8%A8-%DB%B2%DB%B9%DB%B5-%D8%AA%D8%AC%D8%AF%DB%8C%D8%AF%D8%B9%D9%87%D8%AF-%D8%A8%D8%A7-%D8%B1%D9%87%D8%A8%D8%B1-%D9%85%D8%B9%D8%B8%D9%85-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "شکوه حضور مردم خمین در شب ۲۹۵ تجدیدعهد با رهبر معظم انقلاب"
+      }
+    },
+    {
+      "id": "evt_e3393843",
+      "title": "第295晚，乌尔米耶人民在支持伊斯兰政权方面表现出的力量与同情心",
+      "summary": "第295晚，乌尔米耶人民在支持伊斯兰政权方面表现出的力量与同情心",
+      "date": "2026-12-21T03:30:02.567296Z",
+      "url": "https://www.mehrnews.com/news/7049361/%D8%A7%D9%82%D8%AA%D8%AF%D8%A7%D8%B1-%D9%88-%D9%87%D9%85%D8%AF%D9%84%DB%8C-%D9%85%D8%B1%D8%AF%D9%85-%D8%A7%D8%B1%D9%88%D9%85%DB%8C%D9%87-%D8%AF%D8%B1-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%AF%D8%B1-%D8%B4%D8%A8-%DB%B2%DB%B9%DB%B5",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "اقتدار و همدلی مردم ارومیه در حمایت از نظام اسلامی در شب ۲۹۵"
+      }
+    },
+    {
+      "id": "evt_c3f275e9",
+      "title": "萨勒马斯人民在295号夜晚的同情决定",
+      "summary": "萨勒马斯人民在295号夜晚的同情决定",
+      "date": "2026-12-21T03:30:01.579608Z",
+      "url": "https://www.mehrnews.com/news/7049366/%D9%82%D8%B1%D8%A7%D8%B1-%D9%87%D9%85%D8%AF%D9%84%DB%8C-%D8%B4%D8%A8%D8%A7%D9%86%D9%87-%D9%85%D8%B1%D8%AF%D9%85-%D8%B3%D9%84%D9%85%D8%A7%D8%B3-%D9%BE%D8%A7%DB%8C-%D9%86%D8%B8%D8%A7%D9%85-%D9%88-%D8%B1%D9%87%D8%A8%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B4%D8%A8-%DB%B2%DB%B9%DB%B5",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "قرار همدلی شبانه مردم سلماس در شب ۲۹۵"
+      }
+    },
+    {
+      "id": "evt_bd28a7ec",
+      "title": "第295夜：在拉什特坚守；人民参与与贾瓦德·伊玛目（愿主赐福之）诞辰庆典的联系",
+      "summary": "第295夜：在拉什特坚守；人民参与与贾瓦德·伊玛目（愿主赐福之）诞辰庆典的联系",
+      "date": "2026-12-21T03:30:00.510465Z",
+      "url": "https://www.mehrnews.com/news/7049370/%D8%B4%D8%A8-%DB%B2%DB%B9%DB%B5-%D8%A7%DB%8C%D8%B3%D8%AA%D8%A7%D8%AF%DA%AF%DB%8C-%D8%AF%D8%B1-%D8%B1%D8%B4%D8%AA-%D9%BE%DB%8C%D9%88%D9%86%D8%AF-%D8%AD%D8%B6%D9%88%D8%B1-%D9%85%D8%B1%D8%AF%D9%85%DB%8C-%D8%A8%D8%A7-%D8%AC%D8%B4%D9%86-%D9%85%DB%8C%D9%84%D8%A7%D8%AF-%D8%A7%D9%85%D8%A7%D9%85-%D8%AC%D9%88%D8%A7%D8%AF-%D8%B9",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "شب ۲۹۵ ایستادگی در رشت؛ پیوند حضور مردمی با جشن میلاد امام جواد(ع)"
+      }
+    },
+    {
+      "id": "evt_48c8f9ec",
+      "title": "拉希贾恩的“力量”游行，第295次夜间集会",
+      "summary": "拉希贾恩的“力量”游行，第295次夜间集会",
+      "date": "2026-12-21T03:29:59.406524Z",
+      "url": "https://www.mehrnews.com/news/7049368/%D8%B1%D8%A7%D9%87%D9%BE%DB%8C%D9%85%D8%A7%DB%8C%DB%8C-%D8%A7%D9%82%D8%AA%D8%AF%D8%A7%D8%B1-%D9%84%D8%A7%D9%87%DB%8C%D8%AC%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AF%D9%88%DB%8C%D8%B3%D8%AA-%D9%88-%D9%86%D9%88%D8%AF-%D9%88-%D9%BE%D9%86%D8%AC%D9%85%DB%8C%D9%86-%D8%AD%D8%B6%D9%88%D8%B1-%D8%B4%D8%A8%D8%A7%D9%86%D9%87",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "راهپیمایی اقتدار لاهیجان در دویست و نود و پنجمین حضور شبانه"
+      }
+    },
+    {
+      "id": "evt_b896c379",
+      "title": "在阿姆拉什的“仁慈的夜”活动中分发了100份生活物资包",
+      "summary": "在阿姆拉什的“仁慈的夜”活动中分发了100份生活物资包",
+      "date": "2026-12-21T03:29:58.331267Z",
+      "url": "https://www.mehrnews.com/news/7049360/%D8%AA%D9%88%D8%B2%DB%8C%D8%B9-%DB%B1%DB%B0%DB%B0-%D8%A8%D8%B3%D8%AA%D9%87-%D9%85%D8%B9%DB%8C%D8%B4%D8%AA%DB%8C-%D8%AF%D8%B1-%D9%BE%D9%88%DB%8C%D8%B4-%DB%8C%D9%84%D8%AF%D8%A7%DB%8C-%D9%85%D9%87%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%D8%A7%D9%85%D9%84%D8%B4",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "توزیع ۱۰۰ بسته معیشتی در پویش یلدای مهربانی املش"
+      }
+    },
+    {
+      "id": "evt_0a41b76c",
+      "title": "布什尔民众在第295次集会中悼念公路部门烈士",
+      "summary": "布什尔民众在第295次集会中悼念公路部门烈士",
+      "date": "2026-12-21T03:29:57.262843Z",
+      "url": "https://www.mehrnews.com/news/7049364/%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D8%B1%D8%AF%D9%85-%D8%A8%D9%88%D8%B4%D9%87%D8%B1-%D8%AF%D8%B1-%D9%85%D9%88%D8%AC-%DB%B2%DB%B9%DB%B5-%D9%87%D9%85%D8%B1%D8%A7%D9%87-%D8%A8%D8%A7-%D8%AA%D8%AC%D9%84%DB%8C%D9%84-%D8%A7%D8%B2-%D8%B4%D9%87%D8%AF%D8%A7%DB%8C-%D8%B1%D8%A7%D9%87%D8%AF%D8%A7%D8%B1",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "تجمع مردم بوشهر در موج ۲۹۵ همراه با تجلیل از شهدای راهدار"
+      }
+    },
+    {
+      "id": "evt_d76e4021",
+      "title": "在295名烈士的追悼会上，迪尔镇居民的心情",
+      "summary": "在295名烈士的追悼会上，迪尔镇居民的心情",
+      "date": "2026-12-21T03:29:56.481321Z",
+      "url": "https://www.mehrnews.com/news/7049345/%D8%AD%D8%A7%D9%84-%D9%88-%D9%87%D9%88%D8%A7%DB%8C-%D9%85%D8%B1%D8%AF%D9%85-%D9%85%D8%A8%D8%B9%D9%88%D8%AB-%D8%AF%DB%8C%D8%B1-%D8%AF%D8%B1-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%DB%B2%DB%B9%DB%B5-%D8%AE%D9%88%D9%86%D8%AE%D9%88%D8%A7%D9%87%DB%8C-%D8%A7%D9%85%D8%A7%D9%85-%D8%B4%D9%87%DB%8C%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "حال و هوای مردم مبعوث دیّر در اجتماع ۲۹۵ خونخواهی امام شهید"
+      }
+    },
+    {
+      "id": "evt_748bfda5",
+      "title": "阿巴丹革命人民集会，295日晚",
+      "summary": "阿巴丹革命人民集会，295日晚",
+      "date": "2026-12-21T03:29:55.685046Z",
+      "url": "https://www.mehrnews.com/news/7049371/%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D9%85%D8%B1%D8%AF%D9%85-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8%DB%8C-%D8%A2%D8%A8%D8%AF%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B4%D8%A8-%DB%B2%DB%B9%DB%B5",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "اجتماع مردم انقلابی آبدان در شب ۲۹۵"
+      }
+    },
+    {
+      "id": "evt_79663120",
+      "title": "拉什顿丹与梅赫尔在晚间聚会上谈论能源消耗管理",
+      "summary": "拉什顿丹与梅赫尔在晚间聚会上谈论能源消耗管理",
+      "date": "2026-12-21T03:29:54.898420Z",
+      "url": "https://www.mehrnews.com/news/7049377/%D8%B1%D8%B4%D8%AA%D9%88%D9%86%D8%AF%D8%A7%D9%86-%D8%A8%D8%A7-%D9%85%D9%87%D8%B1-%D8%AF%D8%B1-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%B4%D8%A8%D8%A7%D9%86%D9%87-%D8%A7%D8%B2-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D9%85%D8%B5%D8%B1%D9%81-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D9%85%DB%8C-%DA%AF%D9%88%DB%8C%D9%86%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "رشتوندان با مهر در اجتماع شبانه از مدیریت مصرف انرژی می‌گویند"
+      }
+    },
+    {
+      "id": "evt_796bb614",
+      "title": "静修；从与真主的浪漫独处到培养有责任感的下一代",
+      "summary": "静修；从与真主的浪漫独处到培养有责任感的下一代",
+      "date": "2026-12-21T03:29:53.981804Z",
+      "url": "https://www.mehrnews.com/news/7047314/%D8%A7%D8%B9%D8%AA%DA%A9%D8%A7%D9%81-%D8%A7%D8%B2-%D8%AE%D9%84%D9%88%D8%AA-%D8%B9%D8%A7%D8%B4%D9%82%D8%A7%D9%86%D9%87-%D8%A8%D8%A7-%D8%AE%D8%AF%D8%A7-%D8%AA%D8%A7-%D8%AA%D8%B1%D8%A8%DB%8C%D8%AA-%D9%86%D8%B3%D9%84%DB%8C-%D9%85%D8%B3%D8%A6%D9%88%D9%84%DB%8C%D8%AA-%D9%BE%D8%B0%DB%8C%D8%B1",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "اعتکاف؛ از خلوت عاشقانه با خدا تا تربیت نسلی مسئولیت‌پذیر"
+      }
+    },
+    {
+      "id": "evt_0b8541e5",
+      "title": "他们获得了奖牌，但没有得到奖励！",
+      "summary": "他们获得了奖牌，但没有得到奖励！",
+      "date": "2026-12-21T03:29:53.131828Z",
+      "url": "https://www.mehrnews.com/news/7048179/%D9%85%D8%AF%D8%A7%D9%84-%DA%AF%D8%B1%D9%81%D8%AA%D9%86%D8%AF-%D9%BE%D8%A7%D8%AF%D8%A7%D8%B4-%D9%86%D9%87",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "مدال گرفتند، پاداش نه!"
+      }
+    },
+    {
+      "id": "evt_b8bd81e5",
+      "title": "一项对工人没有好处，但对部长有好处的决议",
+      "summary": "一项对工人没有好处，但对部长有好处的决议",
+      "date": "2026-12-21T03:29:52.322668Z",
+      "url": "https://www.mehrnews.com/news/7048540/%D9%85%D8%B5%D9%88%D8%A8%D9%87-%D8%A7%DB%8C-%DA%A9%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86-%D8%A2%D8%A8-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88%D9%84%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%88%D8%B2%DB%8C%D8%B1-%D9%86%D8%A7%D9%86-%D8%AF%D8%A7%D8%B4%D8%AA",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "مصوبه‌ای که برای کارگران آب نداشت ولی برای وزیر نان داشت"
+      }
+    },
+    {
+      "id": "evt_9a2566c9",
+      "title": "明亮的夜晚，心心相印的文明",
+      "summary": "明亮的夜晚，心心相印的文明",
+      "date": "2026-12-21T03:29:51.435704Z",
+      "url": "https://www.mehrnews.com/news/7047596/%D8%B4%D8%A8-%D9%87%D8%A7%DB%8C-%D8%B1%D9%88%D8%B4%D9%86-%D8%AA%D9%85%D8%AF%D9%86-%D9%87%D8%A7%DB%8C-%D9%87%D9%85%D8%AF%D9%84",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "شب‌های روشن، تمدن‌های همدل"
+      }
+    },
+    {
+      "id": "evt_ec4cbf09",
+      "title": "伊朗的国家安全：从外交考验到战略威慑的必要性",
+      "summary": "伊朗的国家安全：从外交考验到战略威慑的必要性",
+      "date": "2026-12-21T03:29:50.662508Z",
+      "url": "https://www.mehrnews.com/news/7048663/%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D9%85%D9%84%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D8%B2-%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D8%AF%DB%8C%D9%BE%D9%84%D9%85%D8%A7%D8%B3%DB%8C-%D8%AA%D8%A7-%D8%B6%D8%B1%D9%88%D8%B1%D8%AA-%D8%A8%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1%D9%86%D8%AF%DA%AF%DB%8C-%D8%B1%D8%A7%D9%87%D8%A8%D8%B1%D8%AF%DB%8C",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "امنیت ملی ایران؛ از آزمون دیپلماسی تا ضرورت بازدارندگی راهبردی"
+      }
+    },
+    {
+      "id": "evt_f4732589",
+      "title": "对全国400个投资项目进行初步识别和可行性研究",
+      "summary": "对全国400个投资项目进行初步识别和可行性研究",
+      "date": "2026-12-21T03:29:49.815282Z",
+      "url": "https://www.mehrnews.com/news/7049177/%D8%B4%D9%86%D8%A7%D8%B3%D8%A7%DB%8C%DB%8C-%D9%88-%D8%A7%D9%85%DA%A9%D8%A7%D9%86-%D8%B3%D9%86%D8%AC%DB%8C-%D8%A7%D9%88%D9%84%DB%8C%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%DB%B4%DB%B0%DB%B0-%D8%B7%D8%B1%D8%AD-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "شناسایی و امکان‌سنجی اولیه برای ۴۰۰ طرح سرمایه‌گذاری در کشور"
+      }
+    },
+    {
+      "id": "evt_f939b696",
+      "title": "在哈扎特·马苏梅（S）圣殿举行了纪念阿亚图拉·霍拉齐的仪式。",
+      "summary": "在哈扎特·马苏梅（S）圣殿举行了纪念阿亚图拉·霍拉齐的仪式。",
+      "date": "2026-12-21T03:29:48.516003Z",
+      "url": "https://www.mehrnews.com/news/7049193/%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D8%A8%D8%B2%D8%B1%DA%AF%D8%AF%D8%A7%D8%B4%D8%AA-%D8%A2%DB%8C%D8%AA-%D8%A7%D9%84%D9%84%D9%87-%D8%AE%D8%B1%D8%A7%D8%B2%DB%8C-%D8%AF%D8%B1-%D8%AD%D8%B1%D9%85-%D8%AD%D8%B6%D8%B1%D8%AA-%D9%85%D8%B9%D8%B5%D9%88%D9%85%D9%87-%D8%B3-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D8%B4%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "مراسم بزرگداشت آیت‌الله خرازی در حرم حضرت معصومه(س) برگزار شد"
+      }
+    },
+    {
+      "id": "evt_d526fb73",
+      "title": "菲丹：土耳其将继续努力结束该地区的战争",
+      "summary": "菲丹：土耳其将继续努力结束该地区的战争",
+      "date": "2026-12-21T03:29:47.491949Z",
+      "url": "https://www.mehrnews.com/news/7049160/%D9%81%DB%8C%D8%AF%D8%A7%D9%86-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D8%A8%D9%87-%D8%AA%D9%84%D8%A7%D8%B4-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%AF%D8%A7%D8%AF%D9%86-%D8%A8%D9%87-%D8%AC%D9%86%DA%AF-%D8%AF%D8%B1-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D8%A7%D8%AF%D8%A7%D9%85%D9%87-%D9%85%DB%8C-%D8%AF%D9%87%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "فیدان: ترکیه به تلاش برای پایان دادن به جنگ در منطقه ادامه می‌دهد"
+      }
+    },
+    {
+      "id": "evt_4abcf501",
+      "title": "医学、牙医学和药学综合考试的举行时间已变更",
+      "summary": "医学、牙医学和药学综合考试的举行时间已变更",
+      "date": "2026-12-21T03:29:46.677353Z",
+      "url": "https://www.mehrnews.com/news/7049196/%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D9%87%D8%A7%DB%8C-%D8%AC%D8%A7%D9%85%D8%B9-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D9%88-%D8%AF%D8%A7%D8%B1%D9%88%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "زمان برگزاری آزمون‌های جامع پزشکی، دندانپزشکی و داروسازی تغییر کرد"
+      }
+    },
+    {
+      "id": "evt_27da8177",
+      "title": "德黑兰一区的一条街道被命名为已故的阿克巴尔·阿卜迪。",
+      "summary": "德黑兰一区的一条街道被命名为已故的阿克巴尔·阿卜迪。",
+      "date": "2026-12-21T03:29:45.901057Z",
+      "url": "https://www.mehrnews.com/news/7049181/%D8%AE%DB%8C%D8%A7%D8%A8%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%85%D9%86%D8%B7%D9%82%D9%87-%DB%8C%DA%A9-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%D9%86%D8%A7%D9%85-%D8%B2%D9%86%D8%AF%D9%87-%DB%8C%D8%A7%D8%AF-%D8%A7%DA%A9%D8%A8%D8%B1-%D8%B9%D8%A8%D8%AF%DB%8C-%D9%86%D8%A7%D9%85-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "خیابانی در منطقه یک تهران به نام زنده‌یاد اکبر عبدی نام‌گذاری شد"
+      }
+    },
+    {
+      "id": "evt_728096c3",
+      "title": "在哈马丹捣毁恐怖主义团伙",
+      "summary": "在哈马丹捣毁恐怖主义团伙",
+      "date": "2026-12-21T03:29:45.036668Z",
+      "url": "https://www.mehrnews.com/news/7049187/%D8%A7%D9%86%D9%87%D8%AF%D8%A7%D9%85-%D8%A8%D8%A7%D9%86%D8%AF-%D8%AA%D8%B1%D9%88%D8%B1%DB%8C%D8%B3%D8%AA%DB%8C-%D8%AF%D8%B1-%D9%87%D9%85%D8%AF%D8%A7%D9%86",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "انهدام باند تروریستی در همدان"
+      }
+    },
+    {
+      "id": "evt_824a91a0",
+      "title": "在迈塔丁和巴赫蒂亚里扎德的会议上；",
+      "summary": "在迈塔丁和巴赫蒂亚里扎德的会议上；",
+      "date": "2026-12-21T03:29:44.241228Z",
+      "url": "https://www.mehrnews.com/news/7049223/شرایط-نقل-و-انتقالات-استقلال-برای-نیم-فصل-بررسی-شد",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "در نشست متدین و بختیاری‌زاده؛"
+      }
+    },
+    {
+      "id": "evt_32c4374f",
+      "title": "石油事务移交给“董事会”；佩泽什基安和加利巴夫强调要继续出口石油",
+      "summary": "石油事务移交给“董事会”；佩泽什基安和加利巴夫强调要继续出口石油",
+      "date": "2026-12-21T03:29:43.413765Z",
+      "url": "https://www.mehrnews.com/news/7049004/%D8%B3%DA%A9%D8%A7%D9%86-%D9%86%D9%81%D8%AA-%D8%A8%D9%87-%D8%A8%D9%88%D8%B1%D8%AF-%D8%B1%D8%B3%DB%8C%D8%AF-%D8%AA%D8%A3%DA%A9%DB%8C%D8%AF-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D9%88-%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81-%D8%A8%D8%B1-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "سکان نفت به «بورد» رسید؛ تأکید پزشکیان و قالیباف بر تداوم صادرات نفت"
+      }
+    },
+    {
+      "id": "evt_2ab6f718",
+      "title": "今天议会发生的事情；",
+      "summary": "今天议会发生的事情；",
+      "date": "2026-12-21T03:29:42.309100Z",
+      "url": "https://www.mehrnews.com/news/7049004/سکان-نفت-به-بورد-رسید-تأکید-پزشکیان-و-قالیباف-بر-تداوم-صادرات",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "آنچه امروز در مجلس گذشت؛"
+      }
+    },
+    {
+      "id": "evt_f27d1a54",
+      "title": "工资的增长应与人们生活成本的增长相匹配。",
+      "summary": "工资的增长应与人们生活成本的增长相匹配。",
+      "date": "2026-12-21T03:29:41.492619Z",
+      "url": "https://www.mehrnews.com/news/7047680/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%AD%D9%82%D9%88%D9%82-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%85%D8%AA%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%A7-%D8%B1%D8%B4%D8%AF-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C-%D9%85%D8%B1%D8%AF%D9%85-%D8%A8%D8%A7%D8%B4%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "افزایش حقوق باید متناسب با رشد هزینه‌های زندگی مردم باشد"
+      }
+    },
+    {
+      "id": "evt_178dadd8",
+      "title": "在接受梅尔通讯社采访时；",
+      "summary": "在接受梅尔通讯社采访时；",
+      "date": "2026-12-21T03:29:40.668615Z",
+      "url": "https://www.mehrnews.com/news/7047680/افزایش-حقوق-باید-متناسب-با-رشد-هزینه-های-زندگی-مردم-باشد",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "در گفتگو با مهر؛"
+      }
+    },
+    {
+      "id": "evt_4559a9fa",
+      "title": "美国参议院未能通过《国防授权法案》",
+      "summary": "美国参议院未能通过《国防授权法案》",
+      "date": "2026-12-21T03:29:39.511603Z",
+      "url": "https://www.mehrnews.com/news/7049234/%D8%B3%D9%86%D8%A7%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%87%D9%85-%D8%AF%D8%B1-%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D9%84%D8%A7%DB%8C%D8%AD%D9%87-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D8%AC%D9%88%D8%B2-%D8%AF%D9%81%D8%A7%D8%B9-%D9%85%D9%84%DB%8C-%D8%B4%DA%A9%D8%B3%D8%AA-%D8%AE%D9%88%D8%B1%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "سنای آمریکا هم در تصویب لایحه «قانون مجوز دفاع ملی» شکست خورد"
+      }
+    },
+    {
+      "id": "evt_f323ec8e",
+      "title": "65 岁后；",
+      "summary": "65 岁后；",
+      "date": "2026-12-21T03:29:38.622990Z",
+      "url": "https://www.mehrnews.com/news/7049234/سنای-آمریکا-هم-در-تصویب-لایحه-قانون-مجوز-دفاع-ملی-شکست-خورد",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "پس از ۶۵ سال؛"
+      }
+    },
+    {
+      "id": "evt_2cb696fa",
+      "title": "商会选举将于3月6日举行",
+      "summary": "商会选举将于3月6日举行",
+      "date": "2026-12-21T03:29:37.886770Z",
+      "url": "https://www.mehrnews.com/news/7049270/%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D8%AA%D8%A7%D9%82-%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%D8%B1%DA%AF%D8%A7%D9%86%DB%8C-%DB%B1%DB%B5-%D8%A7%D8%B3%D9%81%D9%86%D8%AF-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "انتخابات اتاق‌های بازرگانی ۱۵ اسفند برگزار می‌شود"
+      }
+    },
+    {
+      "id": "evt_65a22728",
+      "title": "从水果的价格和质量到人们对夜节的抱怨",
+      "summary": "从水果的价格和质量到人们对夜节的抱怨",
+      "date": "2026-12-21T03:29:37.017842Z",
+      "url": "https://www.mehrnews.com/news/7049050/%D8%A7%D8%B2-%DA%AF%D8%B1%D8%A7%D9%86%DB%8C-%D9%88-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D9%85%DB%8C%D9%88%D9%87-%D9%87%D8%A7-%D8%AA%D8%A7-%D8%AF%D8%B1%D8%AF%D8%AF%D9%84-%DB%8C%D9%84%D8%AF%D8%A7%DB%8C%DB%8C-%D9%85%D8%B1%D8%AF%D9%85-%D8%A7%D8%B2-%D8%AF%D8%B1%DB%8C%DA%86%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "از گرانی و کیفیت میوه‌ها تا درددل یلدایی مردم"
+      }
+    },
+    {
+      "id": "evt_3261d4c0",
+      "title": "دوربین مهر؛",
+      "summary": "دوربین مهر؛",
+      "date": "2026-12-21T03:29:36.199829Z",
+      "url": "https://www.mehrnews.com/news/7049050/از-گرانی-و-کیفیت-میوه-ها-تا-درددل-یلدایی-مردم-از-دریچه-دوربین",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "دوربین مهر؛"
+      }
+    },
+    {
+      "id": "evt_f9180549",
+      "title": "阿里夫部长关于打击红色肉类哄抬物价行为的指示",
+      "summary": "阿里夫部长关于打击红色肉类哄抬物价行为的指示",
+      "date": "2026-12-21T03:29:35.419658Z",
+      "url": "https://www.mehrnews.com/news/7049277/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D8%B9%D8%A7%D8%B1%D9%81-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%B1%D8%AE%D9%88%D8%B1%D8%AF-%D8%A8%D8%A7-%DA%AF%D8%B1%D8%A7%D9%86-%D9%81%D8%B1%D9%88%D8%B4%DB%8C-%DA%AF%D9%88%D8%B4%D8%AA-%D9%82%D8%B1%D9%85%D8%B2",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "دستور عارف برای برخورد با گران‌فروشی گوشت قرمز"
+      }
+    },
+    {
+      "id": "evt_21a8875e",
+      "title": "建立收受回扣医生的数据库",
+      "summary": "建立收受回扣医生的数据库",
+      "date": "2026-12-21T03:29:34.566221Z",
+      "url": "https://www.mehrnews.com/news/7049267/%D8%A7%DB%8C%D8%AC%D8%A7%D8%AF-%D8%A8%D8%A7%D9%86%DA%A9-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA%DB%8C-%D9%BE%D8%B2%D8%B4%DA%A9%D8%A7%D9%86-%D8%B2%DB%8C%D8%B1%D9%85%DB%8C%D8%B2%DB%8C-%D8%A8%DA%AF%DB%8C%D8%B1",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "ایجاد بانک اطلاعاتی پزشکان زیرمیزی بگیر"
+      }
+    },
+    {
+      "id": "evt_27a726db",
+      "title": "叶海亚·萨里：过去24小时内，沙特对也门发动了146次袭击",
+      "summary": "叶海亚·萨里：过去24小时内，沙特对也门发动了146次袭击",
+      "date": "2026-12-21T03:29:33.741099Z",
+      "url": "https://www.mehrnews.com/news/7049250/%DB%8C%D8%AD%DB%8C%DB%8C-%D8%B3%D8%B1%DB%8C%D8%B9-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B4%D8%A8%D8%A7%D9%86%D9%87-%D8%B1%D9%88%D8%B2-%DA%AF%D8%B0%D8%B4%D8%AA%D9%87-%DB%B1%DB%B4%DB%B6-%D8%A8%D8%A7%D8%B1-%D8%A8%D9%87-%DB%8C%D9%85%D9%86-%D8%AD%D9%85%D9%84%D9%87-%DA%A9%D8%B1%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "یحیی سریع: عربستان در شبانه روز گذشته ۱۴۶ بار به یمن حمله کرد"
+      }
+    },
+    {
+      "id": "evt_7515f4e6",
+      "title": "伊朗总统与阿塞拜疆总统的电话交谈",
+      "summary": "伊朗总统与阿塞拜疆总统的电话交谈",
+      "date": "2026-12-21T03:29:32.834252Z",
+      "url": "https://www.mehrnews.com/news/7049279/%DA%AF%D9%81%D8%AA%DA%AF%D9%88%DB%8C-%D8%AA%D9%84%D9%81%D9%86%DB%8C-%D8%B1%D9%88%D8%B3%D8%A7%DB%8C-%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "گفتگوی تلفنی روسای جمهور ایران و آذربایجان"
+      }
+    },
+    {
+      "id": "evt_8fe0f9e6",
+      "title": "2027年统一硕士研究生入学考试报名详情已公布",
+      "summary": "2027年统一硕士研究生入学考试报名详情已公布",
+      "date": "2026-12-21T03:29:31.962574Z",
+      "url": "https://www.mehrnews.com/news/7049201/%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA-%D8%AB%D8%A8%D8%AA-%D9%86%D8%A7%D9%85-%D8%A2%D8%B2%D9%85%D9%88%D9%86-%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%A7%D8%B1%D8%B4%D8%AF-%DB%8C%DA%A9%D9%BE%D8%A7%D8%B1%DA%86%D9%87-%D8%B3%D8%A7%D9%84-%DB%B1%DB%B4%DB%B0%DB%B6-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "جزئیات ثبت‌نام آزمون کارشناسی‌ارشد یکپارچه سال ۱۴۰۶ اعلام شد"
+      }
+    },
+    {
+      "id": "evt_96b94faf",
+      "title": "可参加三套考试；",
+      "summary": "可参加三套考试；",
+      "date": "2026-12-21T03:29:31.090482Z",
+      "url": "https://www.mehrnews.com/news/7049201/جزئیات-ثبت-نام-آزمون-کارشناسی-ارشد-یکپارچه-سال-۱۴۰۶-اعلام-شد",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "امکان شرکت در سه مجموعه امتحانی؛"
+      }
+    },
+    {
+      "id": "evt_27917fec",
+      "title": "法哈迪：12月22日学校将暂停教学活动",
+      "summary": "法哈迪：12月22日学校将暂停教学活动",
+      "date": "2026-12-21T03:29:30.213202Z",
+      "url": "https://www.mehrnews.com/news/7049289/%D9%81%D8%B1%D9%87%D8%A7%D8%AF%DB%8C-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%88%D9%84-%D8%AF%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%A7%D8%B3%D8%AA",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "فرهادی: فعالیت آموزشی مدارس اول دی تعطیل است"
+      }
+    },
+    {
+      "id": "evt_06353515",
+      "title": "签署塞姆南与中国六大合作领域；塞姆南-沙赫鲁德高速公路位居首位",
+      "summary": "签署塞姆南与中国六大合作领域；塞姆南-沙赫鲁德高速公路位居首位",
+      "date": "2026-12-21T03:29:29.256995Z",
+      "url": "https://www.mehrnews.com/news/7049303/%D8%A7%D9%85%D8%B6%D8%A7-%DB%B6-%D9%85%D8%AD%D9%88%D8%B1-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D8%B3%D9%85%D9%86%D8%A7%D9%86-%D9%88-%DA%86%DB%8C%D9%86-%D8%A2%D8%B2%D8%A7%D8%AF-%D8%B1%D8%A7%D9%87-%D8%B3%D9%85%D9%86%D8%A7%D9%86-%D8%B4%D8%A7%D9%87%D8%B1%D9%88%D8%AF-%D8%AF%D8%B1-%D8%B5%D8%AF%D8%B1",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "امضا ۶ محور همکاری سمنان و چین؛ آزاد راه سمنان - شاهرود در صدر است"
+      }
+    },
+    {
+      "id": "evt_38da1f67",
+      "title": "与洛雷斯坦君主主义团体有关的嫌疑人供述",
+      "summary": "与洛雷斯坦君主主义团体有关的嫌疑人供述",
+      "date": "2026-12-21T03:29:28.119940Z",
+      "url": "https://www.mehrnews.com/news/7049295/%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D9%81%D8%A7%D8%AA-%D8%B9%D8%A7%D9%85%D9%84-%D9%85%D8%B1%D8%AA%D8%A8%D8%B7-%D8%A8%D8%A7-%DA%AF%D8%B1%D9%88%D9%87%DA%A9-%D8%B3%D9%84%D8%B7%D9%86%D8%AA-%D8%B7%D9%84%D8%A8-%D8%AF%D8%B1-%D9%84%D8%B1%D8%B3%D8%AA%D8%A7%D9%86",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "اعترافات عامل مرتبط با گروهک سلطنت‌طلب در لرستان"
+      }
+    },
+    {
+      "id": "evt_fb7ff0a2",
+      "title": "马克龙将访问黎巴嫩",
+      "summary": "马克龙将访问黎巴嫩",
+      "date": "2026-12-21T03:29:27.207280Z",
+      "url": "https://www.mehrnews.com/news/7049288/%D9%85%D8%A7%DA%A9%D8%B1%D9%88%D9%86-%D8%A8%D9%87-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%85%DB%8C-%D8%B1%D9%88%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "ماکرون به لبنان می‌رود"
+      }
+    },
+    {
+      "id": "evt_0b7f6d0e",
+      "title": "事实核查；2026 年 12 月 20 日被辟谣的消息",
+      "summary": "事实核查；2026 年 12 月 20 日被辟谣的消息",
+      "date": "2026-12-21T03:29:26.386401Z",
+      "url": "https://www.mehrnews.com/news/7049320/%D9%81%DA%A9%D8%AA-%DA%86%DA%A9-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1%DB%8C-%DA%A9%D9%87-%DB%B2%DB%B9-%D8%A2%D8%B0%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%DA%A9%D8%B0%DB%8C%D8%A8-%D8%B4%D8%AF%D9%86%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "فکت چک؛ اخباری که ۲۹ آذر ۱۴۰۵ تکذیب شدند"
+      }
+    },
+    {
+      "id": "evt_bcd0ea2b",
+      "title": "谢赫·纳伊姆·卡西姆：我们的行动没有上限；美国大使应被驱逐",
+      "summary": "谢赫·纳伊姆·卡西姆：我们的行动没有上限；美国大使应被驱逐",
+      "date": "2026-12-21T03:29:25.434498Z",
+      "url": "https://www.mehrnews.com/news/7048961/%D8%B3%D8%AE%D9%86%D8%B1%D8%A7%D9%86%DB%8C-%D8%B4%DB%8C%D8%AE-%D9%86%D8%B9%DB%8C%D9%85-%D9%82%D8%A7%D8%B3%D9%85-%D8%AF%D8%B1-%D8%AC%D9%85%D8%B9-%D8%AD%D8%A7%D9%85%DB%8C%D8%A7%D9%86-%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "شیخ نعیم قاسم: سقفی برای اقدامات ما وجود ندارد؛ سفیر آمریکا اخراج شود"
+      }
+    },
+    {
+      "id": "evt_675ebc09",
+      "title": "佩泽什基安：维护民族团结与和谐必须成为国家的首要任务",
+      "summary": "佩泽什基安：维护民族团结与和谐必须成为国家的首要任务",
+      "date": "2026-12-21T03:29:24.525381Z",
+      "url": "https://www.mehrnews.com/news/7049084/%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D8%B5%DB%8C%D8%A7%D9%86%D8%AA-%D8%A7%D8%B2-%D9%88%D8%AD%D8%AF%D8%AA-%D9%88-%D8%A7%D9%86%D8%B3%D8%AC%D8%A7%D9%85-%D9%85%D9%84%DB%8C-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%B5%D8%AF%D8%B1-%D8%A7%D9%88%D9%84%D9%88%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "پزشکیان: صیانت از وحدت و انسجام ملی باید در صدر اولویت‌های کشور باشد"
+      }
+    },
+    {
+      "id": "evt_f2ce1274",
+      "title": "阿拉格契：伊朗人是历史的英雄",
+      "summary": "阿拉格契：伊朗人是历史的英雄",
+      "date": "2026-12-21T03:29:23.628679Z",
+      "url": "https://www.mehrnews.com/news/7049351/%D8%B9%D8%B1%D8%A7%D9%82%DA%86%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C%D8%A7%D9%86-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D9%87%D8%B3%D8%AA%D9%86%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "عراقچی: ایرانیان قهرمان تاریخ هستند"
+      }
+    },
+    {
+      "id": "evt_8614c943",
+      "title": "拉皮德：我们不能生活在伊朗导弹威胁的阴影之下",
+      "summary": "拉皮德：我们不能生活在伊朗导弹威胁的阴影之下",
+      "date": "2026-12-21T03:29:22.751932Z",
+      "url": "https://www.mehrnews.com/news/7049205/%D9%84%D8%A7%D9%BE%DB%8C%D8%AF-%D9%86%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%DB%8C%D9%85-%D8%B2%DB%8C%D8%B1-%D8%B3%D8%A7%DB%8C%D9%87-%D8%AA%D9%87%D8%AF%DB%8C%D8%AF-%D9%85%D9%88%D8%B4%DA%A9-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C-%DA%A9%D9%86%DB%8C%D9%85",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "لاپید: نمی‌توانیم زیر سایه تهدید موشک‌های ایران زندگی کنیم"
+      }
+    },
+    {
+      "id": "evt_490e12f0",
+      "title": "锡尔詹钢铁排球队获得世界俱乐部锦标赛第三名",
+      "summary": "锡尔詹钢铁排球队获得世界俱乐部锦标赛第三名",
+      "date": "2026-12-21T03:29:21.900112Z",
+      "url": "https://www.mehrnews.com/news/7049229/%D8%AA%DB%8C%D9%85-%D9%88%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%84-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%B3%DB%8C%D8%B1%D8%AC%D8%A7%D9%86-%D8%A8%D9%87-%D9%85%D9%82%D8%A7%D9%85-%D8%B3%D9%88%D9%85-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86-%D8%B1%D8%B3%DB%8C%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "تیم والیبال فولاد سیرجان به مقام سوم باشگاه های جهان رسید"
+      }
+    },
+    {
+      "id": "evt_9dd90104",
+      "title": "审查了埃斯特格拉尔队半赛季的转会情况",
+      "summary": "审查了埃斯特格拉尔队半赛季的转会情况",
+      "date": "2026-12-21T03:29:21.062431Z",
+      "url": "https://www.mehrnews.com/news/7049223/%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D9%86%D9%82%D9%84-%D9%88-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D8%B4%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "شرایط نقل و انتقالات استقلال برای نیم فصل بررسی شد"
+      }
+    },
+    {
+      "id": "evt_342f2a9c",
+      "title": "沙瓦尔普尔：即将举行的选举将有广大民众的广泛参与",
+      "summary": "沙瓦尔普尔：即将举行的选举将有广大民众的广泛参与",
+      "date": "2026-12-21T03:29:20.130029Z",
+      "url": "https://www.mehrnews.com/news/7049186/%D8%B4%D8%A7%D9%87%D9%88%D8%A7%D8%B1%D9%BE%D9%88%D8%B1-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%BE%DB%8C%D8%B4-%D8%B1%D9%88-%D8%A8%D8%A7-%D9%85%D8%B4%D8%A7%D8%B1%DA%A9%D8%AA-%DA%AF%D8%B3%D8%AA%D8%B1%D8%AF%D9%87-%D9%85%D8%B1%D8%AF%D9%85-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D8%B4%D9%88%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "شاهوارپور: انتخابات پیش رو با مشارکت گسترده مردم برگزار شود"
+      }
+    },
+    {
+      "id": "evt_233da0b7",
+      "title": "各县长应为举行地方议会选举做好充分准备",
+      "summary": "各县长应为举行地方议会选举做好充分准备",
+      "date": "2026-12-21T03:29:19.355695Z",
+      "url": "https://www.mehrnews.com/news/7049194/%D9%81%D8%B1%D9%85%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%B4%D9%88%D8%B1%D8%A7%D9%87%D8%A7-%D8%A2%D9%85%D8%A7%D8%AF%DA%AF%DB%8C-%DA%A9%D8%A7%D9%85%D9%84-%D8%AF%D8%A7%D8%B4%D8%AA%D9%87-%D8%A8%D8%A7%D8%B4%D9%86%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "فرمانداران برای برگزاری انتخابات شوراها آمادگی کامل داشته باشند"
+      }
+    },
+    {
+      "id": "evt_a508015a",
+      "title": "特朗普否决失败表明共和党人也不支持他",
+      "summary": "特朗普否决失败表明共和党人也不支持他",
+      "date": "2026-12-21T03:29:18.447660Z",
+      "url": "https://www.mehrnews.com/news/7049185/%D8%B4%DA%A9%D8%B3%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%AF%D8%B1-%D9%88%D8%AA%D9%88-%D9%86%D8%B4%D8%A7%D9%86-%D8%AF%D8%A7%D8%AF-%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%A7%D9%86-%D9%86%DB%8C%D8%B2-%D8%AF%DB%8C%DA%AF%D8%B1-%D9%BE%D8%B4%D8%AA-%D8%A7%D9%88-%D9%86%D9%85%DB%8C-%D8%A7%DB%8C%D8%B3%D8%AA%D9%86%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "شکست ترامپ در وتو نشان داد جمهوری‌خواهان هم پشت او نمی‌ایستند"
+      }
+    },
+    {
+      "id": "evt_4d6ee44d",
+      "title": "降雨系统今日将移出我国；严寒和霜冻预警",
+      "summary": "降雨系统今日将移出我国；严寒和霜冻预警",
+      "date": "2026-12-21T03:29:17.619765Z",
+      "url": "https://www.mehrnews.com/news/7048893/%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D8%A8%D8%A7%D8%B1%D8%B4%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A7%D8%B2-%DA%A9%D8%B4%D9%88%D8%B1-%D8%AE%D8%A7%D8%B1%D8%AC-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%88-%DB%8C%D8%AE%D8%A8%D9%86%D8%AF%D8%A7%D9%86",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "سامانه بارشی امروز از کشور خارج می‌شود؛ هشدار سرمای شدید و یخبندان"
+      }
+    },
+    {
+      "id": "evt_cc99c8ad",
+      "title": "两艘废弃油轮在霍尔木兹海峡西部和加纳姆岛北部爆炸",
+      "summary": "两艘废弃油轮在霍尔木兹海峡西部和加纳姆岛北部爆炸",
+      "date": "2026-12-21T03:29:16.685864Z",
+      "url": "https://www.mehrnews.com/news/7049260/%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D9%88-%D9%86%D9%81%D8%AA%DA%A9%D8%B4-%D9%85%D8%AA%D8%AE%D9%84%D9%81-%D8%AF%D8%B1-%D8%BA%D8%B1%D8%A8-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2-%D9%88-%D8%B4%D9%85%D8%A7%D9%84-%D8%AC%D8%B2%DB%8C%D8%B1%D9%87-%D8%BA%D9%86%D9%85",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "انفجار دو نفتکش متخلف در غرب تنگه هرمز و شمال جزیره غنم"
+      }
+    },
+    {
+      "id": "evt_3f893fcb",
+      "title": "阿克拉米尼亚：我们有能力打击美国在西亚以外的利益",
+      "summary": "阿克拉米尼亚：我们有能力打击美国在西亚以外的利益",
+      "date": "2026-12-21T03:29:15.735003Z",
+      "url": "https://www.mehrnews.com/news/7049283/%D8%A7%DA%A9%D8%B1%D9%85%DB%8C-%D9%86%DB%8C%D8%A7-%D8%AA%D9%88%D8%A7%D9%86%D8%A7%DB%8C%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D9%81%D8%B9-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D8%B2-%D8%BA%D8%B1%D8%A8-%D8%A2%D8%B3%DB%8C%D8%A7-%D8%B1%D8%A7-%D8%AF%D8%A7%D8%B1%DB%8C%D9%85",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "اکرمی‌نیا: توانایی حمله به منافع آمریکا خارج از غرب آسیا را داریم"
+      }
+    },
+    {
+      "id": "evt_911d82a6",
+      "title": "伊朗革命卫队发言人对美国航空母舰出现在阿拉伯海的讽刺",
+      "summary": "伊朗革命卫队发言人对美国航空母舰出现在阿拉伯海的讽刺",
+      "date": "2026-12-21T03:29:14.921600Z",
+      "url": "https://www.mehrnews.com/news/7049355/%DA%A9%D9%86%D8%A7%DB%8C%D9%87-%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87-%D8%A8%D9%87-%D8%AD%D8%B6%D9%88%D8%B1-%D9%86%D8%A7%D9%88-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7%D8%A8%D8%B1-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C-%D8%B9%D8%B1%D8%A8",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "کنایه سخنگوی سپاه به حضور ناو هواپیمابر آمریکا در دریای عرب"
+      }
+    },
+    {
+      "id": "evt_f75d3dea",
+      "title": "一艘滞留的油轮在霍尔木兹海峡触雷",
+      "summary": "一艘滞留的油轮在霍尔木兹海峡触雷",
+      "date": "2026-12-21T03:29:14.054607Z",
+      "url": "https://www.mehrnews.com/news/7049373/%D9%86%D9%81%D8%AA%DA%A9%D8%B4-%D9%85%D8%AA%D8%AE%D9%84%D9%81-%D8%AF%D8%B1-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2-%DA%AF%D8%B1%D9%81%D8%AA%D8%A7%D8%B1-%D9%85%DB%8C%D9%86-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%B4%D8%AF",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "نفتکش متخلف در تنگه هرمز گرفتار مین دریایی شد"
+      }
+    },
+    {
+      "id": "evt_9dc9b794",
+      "title": "两周的承诺花了10个月；媒体对针对伊朗的战争的报道",
+      "summary": "两周的承诺花了10个月；媒体对针对伊朗的战争的报道",
+      "date": "2026-12-21T03:29:13.237220Z",
+      "url": "https://www.mehrnews.com/news/7048303/%D8%A8%D8%A7%D8%B2%D8%AA%D8%A7%D8%A8-%D9%BE%DB%8C%D8%A7%D9%85%D8%AF%D9%87%D8%A7%DB%8C-%D8%AC%D9%86%DA%AF-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D8%B3%D8%A7%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "وعده دو هفته‌ای، ۱۰ ماه طول کشید؛ بازتاب جنگ علیه ایران در رسانه‌ها"
+      }
+    },
+    {
+      "id": "evt_785b3c69",
+      "title": "“斋月战争”档案/242；",
+      "summary": "“斋月战争”档案/242；",
+      "date": "2026-12-21T03:29:12.369114Z",
+      "url": "https://www.mehrnews.com/news/7048303/بازتاب-پیامدهای-جنگ-علیه-ایران-در-رسانه-های-جهان",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Mehr",
+          "url": "https://www.mehrnews.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "پرونده «جنگ رمضان»/۲۴۲؛"
+      }
+    },
+    {
+      "id": "evt_da94aa18",
+      "title": "马拉尔德发生汽车爆炸，造成两人死亡",
+      "summary": "马拉尔德发生汽车爆炸，造成两人死亡",
+      "date": "2026-12-21T03:29:08.475220Z",
+      "url": "https://www.tehrantimes.com/news/533364/Two-killed-in-vehicle-explosion-in-Malard",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Tehran Times",
+          "url": "https://www.tehrantimes.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "Two killed in vehicle explosion in Malard"
+      }
+    },
+    {
+      "id": "evt_d1817c39",
+      "title": "霍尔木兹海峡又有两艘油轮起火",
+      "summary": "霍尔木兹海峡又有两艘油轮起火",
+      "date": "2026-12-21T03:29:07.619847Z",
+      "url": "https://www.tehrantimes.com/news/533362/Two-more-tankers-catch-fire-in-Strait-of-Hormuz",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Tehran Times",
+          "url": "https://www.tehrantimes.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "Two more tankers catch fire in Strait of Hormuz"
+      }
+    },
+    {
+      "id": "evt_e06d0e90",
+      "title": "对黎巴嫩什叶派的战争：从内部实施的美以计划",
+      "summary": "对黎巴嫩什叶派的战争：从内部实施的美以计划",
+      "date": "2026-12-21T03:29:06.694729Z",
+      "url": "https://www.tehrantimes.com/news/532978/War-on-Lebanon-s-Shia-An-American-Israeli-project-executed-from",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Tehran Times",
+          "url": "https://www.tehrantimes.com/"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "War on Lebanon’s Shia: An American-Israeli project executed from within"
+      }
+    },
+    {
+      "id": "evt_00f1244c",
+      "title": "“主权倡议”：华盛顿针对黎巴嫩内部冲突的蓝图",
+      "summary": "“主权倡议”：华盛顿针对黎巴嫩内部冲突的蓝图",
+      "date": "2026-12-21T03:29:05.744039Z",
+      "url": "https://www.tehrantimes.com/news/533166/Sovereignty-Initiative-Washington-s-blueprint-for-Lebanon-s",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Tehran Times",
+          "url": "https://www.tehrantimes.com/"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "‘Sovereignty Initiative’: Washington’s blueprint for Lebanon’s internal conflict"
+      }
+    },
+    {
+      "id": "evt_b242b701",
+      "title": "特约撰稿人",
+      "summary": "特约撰稿人",
+      "date": "2026-12-21T03:29:04.843080Z",
+      "url": "https://www.tehrantimes.com/news/533360/Beirut-Crowds-Call-for-US-Envoy-s-Expulsion",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Tehran Times",
+          "url": "https://www.tehrantimes.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "By staff writer"
+      }
+    },
+    {
+      "id": "evt_b4640e10",
+      "title": "多媒体",
+      "summary": "多媒体",
+      "date": "2026-12-21T03:29:04.033289Z",
+      "url": "https://www.tehrantimes.com/service/multimedia",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Tehran Times",
+          "url": "https://www.tehrantimes.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "Multimedia"
+      }
+    },
+    {
+      "id": "evt_d449b4cb",
+      "title": "国际标准",
+      "summary": "国际标准",
+      "date": "2026-12-21T03:29:03.537820Z",
+      "url": "https://www.tehrantimes.com/service/international",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Tehran Times",
+          "url": "https://www.tehrantimes.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "International"
+      }
+    },
+    {
+      "id": "evt_a6e55ffb",
+      "title": "联系我们",
+      "summary": "联系我们",
+      "date": "2026-12-21T03:29:02.971944Z",
+      "url": "https://www.tehrantimes.com/news/300001/contact-us",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Tehran Times",
+          "url": "https://www.tehrantimes.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "Contact us"
+      }
+    },
+    {
+      "id": "evt_881d654f",
+      "title": "職責包括︰",
+      "summary": "職責包括︰",
+      "date": "2026-12-21T03:29:02.370463Z",
+      "url": "https://www.tehrantimes.com/subscription",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "Tehran Times",
+          "url": "https://www.tehrantimes.com/"
+        }
+      ],
+      "category": "political",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "伊朗/中东"
+      },
+      "languages": [
+        "zh",
+        "fa"
+      ],
+      "originalTexts": {
+        "fa": "Membership"
+      }
+    },
+    {
+      "id": "evt_3ba6278e",
+      "title": "数万名真主党支持者在贝鲁特市中心举行大规模抗议活动",
+      "summary": "该武装组织的支持者举行抗议活动之际，正值该组织与黎巴嫩政府近二十年来最严重的对抗。",
+      "date": "2026-12-21T03:20:39Z",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "中东地区"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
+      }
+    },
+    {
+      "id": "evt_45b95506",
+      "title": "沙特领导的联军发布胡塞导弹拦截视频",
+      "summary": "沙特领导的联军发布了视频，声称视频显示拦截了胡塞武装发射的导弹和无人机。",
+      "date": "2026-12-21T02:25:07Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "中东地区"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Saudi-led coalition releases video of Houthi missile interceptions"
+      }
+    },
+    {
+      "id": "evt_e532d5fd",
+      "title": "真主党领袖纳伊姆·卡西姆表示，有1万人被以色列杀害",
+      "summary": "真主党领导人纳伊姆·卡西姆表示，不到两年的时间里，已有1万人丧生，至少3万人受伤。",
+      "date": "2026-12-21T00:51:23Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss"
         }
       ],
       "category": "military",
@@ -37,20 +2307,20 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Thousands join Israel’s biggest protest yet against new government"
+        "en": "Hezbollah chief Naim Qassem says 10,000 killed by Israel"
       }
     },
     {
-      "id": "evt_bf725455",
-      "title": "13岁伊朗女孩冲入球场拥抱最喜爱的球员",
-      "summary": "人群为一名13岁的伊朗女孩欢呼，她冲进足球场拥抱自己最喜爱的球员。",
-      "date": "2026-12-20T01:41:09Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+      "id": "evt_5a1ae45d",
+      "title": "伊朗战争直播：阿拉格齐表示，尽管美国实施制裁，伊朗人也不会屈服",
+      "summary": "这位高级外交官发表上述言论之际，伊朗军方表示，又有两艘油轮在霍尔木兹海峡触雷并起火。",
+      "date": "2026-12-21T00:00:00Z",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss"
         }
       ],
       "category": "military",
@@ -65,20 +2335,132 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "13 year old Iranian girl invades pitch to hug favourite player"
+        "en": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions"
       }
     },
     {
-      "id": "evt_14483fc7",
-      "title": "为什么美国军人要离开军队？",
-      "summary": "美国空军飞行员亚历杭德罗·穆尼兹（Alejandro Muniz）因对伊朗的战争而辞职，而像他这样的人绝非个例。",
-      "date": "2026-12-20T01:12:41Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+      "id": "evt_e2a97c2f",
+      "title": "叙利亚哈马的大学生侥幸逃离校园大火",
+      "summary": "视频显示，在叙利亚哈马的一处大学宿舍楼发生火灾时，学生们仓皇逃生。",
+      "date": "2026-12-20T23:46:22Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss"
+        }
+      ],
+      "category": "diplomatic",
+      "location": {
+        "lat": 33.5138,
+        "lng": 36.2765,
+        "name": "叙利亚"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Students narrowly escape university fire in Hama, Syria"
+      }
+    },
+    {
+      "id": "evt_76ee6162",
+      "title": "黎巴嫩总理对真主党抗议活动中的枪击致死事件做出回应",
+      "summary": "黎巴嫩总理纳瓦夫·萨拉姆在真主党支持者在贝鲁特遭到枪击后呼吁民族团结。",
+      "date": "2026-12-20T23:32:15Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 33.8938,
+        "lng": 35.5018,
+        "name": "黎巴嫩"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Lebanon’s PM reacts after shooting death at Hezbollah protest"
+      }
+    },
+    {
+      "id": "evt_681a52d4",
+      "title": "联合国驻黎巴嫩特派团的结束意味着什么？",
+      "summary": "联合国维和人员将分阶段撤离黎巴嫩，但联合国驻叙利亚特派团的任务期限已延长。",
+      "date": "2026-12-20T21:16:55Z",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss"
+        }
+      ],
+      "category": "diplomatic",
+      "location": {
+        "lat": 33.8938,
+        "lng": 35.5018,
+        "name": "黎巴嫩"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "What will the end of the UN mission in Lebanon mean?"
+      }
+    },
+    {
+      "id": "evt_ec760dbe",
+      "title": "耶路撒冷拉丁礼天主教宗主教在战火中主持加沙圣诞节前弥撒",
+      "summary": "耶路撒冷拉丁礼天主教宗主教皮扎巴拉枢机主教主持了加沙的圣诞节前弥撒。",
+      "date": "2026-12-20T20:47:08Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "www.aljazeera.com",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.5,
+        "lng": 34.47,
+        "name": "加沙"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war"
+      }
+    },
+    {
+      "id": "evt_1fc2c78d",
+      "title": "真主党支持者在与黎巴嫩政府僵持之际于贝鲁特举行抗议活动",
+      "summary": "据法新社援引一位匿名安全人士的消息报道，超过15万名真主党支持者参加了抗议活动。",
+      "date": "2026-12-20T16:23:27Z",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
         }
       ],
       "category": "military",
@@ -93,152 +2475,12 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Why are US servicemen leaving the military?"
-      }
-    },
-    {
-      "id": "evt_e703c06c",
-      "title": "伊拉克民兵抗议政府的解除武装令",
-      "summary": "在政府下达解除武装令后，伊拉克真主党旅的支持者在巴士拉举行集会。",
-      "date": "2026-12-20T01:00:05Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 33.3152,
-        "lng": 44.3661,
-        "name": "伊拉克"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iraqi militias protest government disarmament order"
-      }
-    },
-    {
-      "id": "evt_576406a2",
-      "title": "据官方媒体报道，约旦将处决三名参与致命教堂袭击的男子",
-      "summary": "这三名男子是两名约旦兄弟及其姐夫，他们于11月被判处死刑。",
-      "date": "2026-12-20T00:54:42Z",
-      "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 32.0,
-        "lng": 53.0,
-        "name": "中东地区"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Jordan to execute three men for deadly church attack, state media say"
-      }
-    },
-    {
-      "id": "evt_2ae06c99",
-      "title": "以色列爆发反政府示威活动",
-      "summary": "以色列前总理本雅明·内塔尼亚胡在特拉维夫向数千名反政府示威者发表讲话。",
-      "date": "2026-12-20T00:04:24Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Anti-govt protests erupt in Israel"
-      }
-    },
-    {
-      "id": "evt_4d710b43",
-      "title": "伊朗战争直播：德黑兰警告美国，如果战斗再起，将面临“更大”的风险",
-      "summary": "这一警告是在叙利亚和尼泊尔要求以色列对造成四名尼泊尔维和人员死亡的袭击承担责任之际发出的。",
-      "date": "2026-12-20T00:00:26Z",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes"
-      }
-    },
-    {
-      "id": "evt_0ab54006",
-      "title": "伊朗声称美国正在武装反对派。这是真的吗？",
-      "summary": "伊朗表示，情报部上个月发现了近500件走私武器并予以没收。",
-      "date": "2026-12-19T23:44:32Z",
-      "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 32.0,
-        "lng": 53.0,
-        "name": "中东地区"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iran claims the US is arming dissidents. Is it true?"
+        "en": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government"
       }
     },
     {
       "id": "evt_f1fba604",
-      "title": "美国计划向以色列运送价值60亿美元的武器，令民主党高层“感到愤怒”",
+      "title": "美国计划向以色列运送价值60亿美元的武器，令顶级民主党人“感到愤怒”",
       "summary": "美国国务院表示，将向四个盟国出售价值78亿美元（61亿英镑）的武器。",
       "date": "2026-12-19T19:12:38Z",
       "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
@@ -265,429 +2507,9 @@ const siteData = {
       }
     },
     {
-      "id": "evt_86867baa",
-      "title": "意大利驻德黑兰代表团面临信任考验",
-      "summary": "德黑兰——据Mehr通讯社报道，鉴于罗马在对伊朗的40天战争期间采取的立场存在争议，意大利外交和领事代表团对德黑兰的可能访问或将成为两国之间信任的又一次考验。",
-      "date": "2026-12-19T18:59:24Z",
-      "url": "https://www.tehrantimes.com/news/533331/Italy-s-Tehran-mission-faces-a-test-of-trust",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533331/Italy-s-Tehran-mission-faces-a-test-of-trust"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Italy’s Tehran mission faces a test of trust"
-      }
-    },
-    {
-      "id": "evt_f4185be4",
-      "title": "伊朗资深演员法拉马尔兹·塞迪吉去世，享年77岁",
-      "summary": "德黑兰——伊朗资深演员法拉马尔兹·塞迪吉（Faramarz Sedighi）因出演《蛇牙》（Snake Fang）和《心碎者》（Delshodegan）等广受好评的电影而闻名，他于周五晚在德黑兰的家中因心脏骤停去世，享年77岁。",
-      "date": "2026-12-19T18:47:04Z",
-      "url": "https://www.tehrantimes.com/news/533305/Veteran-Iranian-actor-Faramarz-Sedighi-dies-at-77",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533305/Veteran-Iranian-actor-Faramarz-Sedighi-dies-at-77"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Veteran Iranian actor Faramarz Sedighi dies at 77"
-      }
-    },
-    {
-      "id": "evt_6d513723",
-      "title": "哈达德·阿德尔强调波斯语在伊朗软实力中的作用",
-      "summary": "德黑兰——萨迪基金会主席古拉姆-阿里·哈达德-阿德尔强调了保护波斯语和在全球范围内推广波斯语教学的重要性，他将语言描述为国家软实力的关键组成部分和文化外交的重要工具。",
-      "date": "2026-12-19T18:46:32Z",
-      "url": "https://www.tehrantimes.com/news/533306/Haddad-Adel-stresses-Persian-s-role-in-Iran-s-soft-power",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533306/Haddad-Adel-stresses-Persian-s-role-in-Iran-s-soft-power"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Haddad-Adel stresses Persian's role in Iran's soft power"
-      }
-    },
-    {
-      "id": "evt_a616f241",
-      "title": "退伍军人哈吉·贾拉勒·哈吉巴巴埃的回忆录以英文出版",
-      "summary": "德黑兰——由莱拉·纳扎里·吉兰德（Leila Nazari Gilandeh）撰写、伊朗大学出版社出版的《哈吉·贾拉勒：哈吉·贾拉勒·哈吉巴巴伊的回忆录》（Hajj Jalal: The Memoirs of Hajj Jalal Hajibabaei）英文版于周三在哈马丹（Hamedan）举行揭幕仪式，伊朗文化和伊斯兰指导部部长赛义德·阿巴斯·萨利希（Seyed Abbas Salehi）出席了仪式。",
-      "date": "2026-12-19T18:45:58Z",
-      "url": "https://www.tehrantimes.com/news/533300/Memoirs-of-war-veteran-Hajj-Jalal-Hajibabaei-published-in-English",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533300/Memoirs-of-war-veteran-Hajj-Jalal-Hajibabaei-published-in-English"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Memoirs of war veteran Hajj Jalal Hajibabaei published in English"
-      }
-    },
-    {
-      "id": "evt_012a6be4",
-      "title": "在艾森科特的领导下，同样的屠杀和封锁仍在继续",
-      "summary": "德黑兰——以色列于周六封锁了被占领的约旦河西岸，关闭了50多个检查站，并在夜间突袭中抓捕了至少16名巴勒斯坦人。与此同时，以色列议员推动多项法案，旨在向巴勒斯坦人支付遣散费，让他们永久离开。而在加沙，流离失所的家庭正遭受严寒和洪水侵袭，15万顶帐篷被困在边境。",
-      "date": "2026-12-19T18:45:23Z",
-      "url": "https://www.tehrantimes.com/news/533315/Under-Eisenkot-the-same-killings-and-lockdowns-continue",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533315/Under-Eisenkot-the-same-killings-and-lockdowns-continue"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Under Eisenkot, the same killings and lockdowns continue"
-      }
-    },
-    {
-      "id": "evt_f7e8ff8d",
-      "title": "伊拉克抵抗组织警告称，突袭和扣押将付出沉重代价，并拒绝解除武装",
-      "summary": "德黑兰——阿布·侯赛因·哈米达维周五采取了强硬立场。伊拉克真主党旅的秘书长警告说，任何对抵抗战士或其家人的伤害都将付出沉重代价，并谴责最近对清真寺和住宅的突袭是一种不可坐视的侮辱。",
-      "date": "2026-12-19T18:43:35Z",
-      "url": "https://www.tehrantimes.com/news/533314/Iraqi-resistance-warns-raids-and-seizures-will-carry-heavy-price",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533314/Iraqi-resistance-warns-raids-and-seizures-will-carry-heavy-price"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iraqi resistance warns raids and seizures will carry heavy price, rejects disarmament"
-      }
-    },
-    {
-      "id": "evt_6b134f49",
-      "title": "针对伊朗人民的心理战",
-      "summary": "《伊朗日报》分析了围绕伊朗核设施所受威胁的心理战和媒体攻势。在最近的紧张局势以及军事行动未能实现美国和以色列的目标之后，人们的注意力转向了一场以核威胁为中心、旨在在伊朗人中散播恐惧的精心策划的心理战。",
-      "date": "2026-12-19T18:41:04Z",
-      "url": "https://www.tehrantimes.com/news/533330/Psychological-warfare-against-Iranian-people",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533330/Psychological-warfare-against-Iranian-people"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Psychological warfare against Iranian people"
-      }
-    },
-    {
-      "id": "evt_11c27f6f",
-      "title": "伊朗驳斥美国的指控，要求以色列无条件撤出黎巴嫩南部",
-      "summary": "德黑兰——伊朗驻联合国代表团驳斥了美国就黎巴嫩问题对德黑兰的指控，指责华盛顿企图转移人们对以色列持续占领黎巴嫩领土、一再侵犯该国主权和领土完整以及对该国人民犯下罪行的注意力。",
-      "date": "2026-12-19T18:07:35Z",
-      "url": "https://www.tehrantimes.com/news/533328/Iran-rejects-US-accusations-demands-unconditional-Israeli-withdrawal",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533328/Iran-rejects-US-accusations-demands-unconditional-Israeli-withdrawal"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iran rejects US accusations, demands unconditional Israeli withdrawal from S. Lebanon"
-      }
-    },
-    {
-      "id": "evt_0d5bd5da",
-      "title": "伊朗称，两名国民在英国被定罪反映了“仇视伊朗情绪”",
-      "summary": "德黑兰——伊朗驻伦敦大使馆驳斥了英国政府关于伊朗参与两名伊朗国民近期在英国被定罪的间谍活动的指控，并表示被告与伊朗政府之间不存在经证实的联系。",
-      "date": "2026-12-19T18:04:18Z",
-      "url": "https://www.tehrantimes.com/news/533321/Conviction-of-two-nationals-in-UK-reflects-Iranophobia-Iran",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533321/Conviction-of-two-nationals-in-UK-reflects-Iranophobia-Iran"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Conviction of two nationals in UK reflects ‘Iranophobia’, Iran says"
-      }
-    },
-    {
-      "id": "evt_ae2e48b1",
-      "title": "伊朗将军警告称，美国再次挑起冲突将导致人员和经济损失日益增加",
-      "summary": "德黑兰——伊朗武装部队总参谋长警告称，与伊朗再次发生军事对抗将使美国军人面临比以往冲突更大的风险，同时进一步消耗华盛顿的军事资源，并给美国纳税人带来额外的经济负担。",
-      "date": "2026-12-19T18:04:03Z",
-      "url": "https://www.tehrantimes.com/news/533324/Iranian-general-warns-of-mounting-human-and-economic-costs-of",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533324/Iranian-general-warns-of-mounting-human-and-economic-costs-of"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iranian general warns of mounting human and economic costs of renewed US conflict"
-      }
-    },
-    {
-      "id": "evt_8d9792c5",
-      "title": "伊朗敦促金砖国家建立金融机制，以应对单边制裁",
-      "summary": "德黑兰——伊朗呼吁金砖国家成员将反对单边制裁的立场转化为切实的经济和金融措施，并提议建立一个协调框架，以加强集团内部贸易、扩大银行业合作、促进以本国货币进行交易，并减少成员国受域外限制的影响。",
-      "date": "2026-12-19T18:01:27Z",
-      "url": "https://www.tehrantimes.com/news/533325/Iran-urges-BRICS-to-build-financial-mechanisms-to-counter-unilateral",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533325/Iran-urges-BRICS-to-build-financial-mechanisms-to-counter-unilateral"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iran urges BRICS to build financial mechanisms to counter unilateral sanctions"
-      }
-    },
-    {
-      "id": "evt_4b2c76e6",
-      "title": "伊朗在国际海事组织（IMO）对美国的海上措施提出质疑",
-      "summary": "德黑兰——伊朗已在国际海事组织（IMO）正式对美国针对其航运业的军事和制裁相关措施提出质疑，呼吁立即停止对伊朗港口的海上封锁、滥用国际指定的紧急无线电频率以及对伊朗船只卫星通信的限制。",
-      "date": "2026-12-19T17:58:15Z",
-      "url": "https://www.tehrantimes.com/news/533319/Iran-challenges-US-maritime-measures-at-IMO",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533319/Iran-challenges-US-maritime-measures-at-IMO"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iran challenges US maritime measures at IMO"
-      }
-    },
-    {
-      "id": "evt_8de41623",
-      "title": "伊朗驳斥柏林单方面声明，称其无助于地区和平",
-      "summary": "德黑兰——伊朗批评了八国外长在柏林会晤后发表的联合声明，表示除非他们正视危机的根源，明确谴责对伊朗的军事侵略并追究责任人的责任，否则旨在缓解西亚和波斯湾紧张局势的外交努力将依然无效。",
-      "date": "2026-12-19T17:57:32Z",
-      "url": "https://www.tehrantimes.com/news/533320/Iran-dismisses-one-sided-Berlin-statement-as-unhelpful-to-regional",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533320/Iran-dismisses-one-sided-Berlin-statement-as-unhelpful-to-regional"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iran dismisses one-sided Berlin statement as unhelpful to regional peace"
-      }
-    },
-    {
-      "id": "evt_3034056e",
-      "title": "佩泽什基安指责伊朗的对手虚伪，称他们正试图将地区局势的责任推卸给伊朗。",
-      "summary": "德黑兰——马苏德·佩泽什基安总统周六谴责伊朗的敌对方对伊朗人民犯下的“严重罪行”，指责他们以平民为目标，同时援引人权并试图将伊朗描绘成地区不安全的根源。",
-      "date": "2026-12-19T17:56:45Z",
-      "url": "https://www.tehrantimes.com/news/533322/Pezeshkian-accuses-Iran-s-adversaries-of-hypocrisy-says-they",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533322/Pezeshkian-accuses-Iran-s-adversaries-of-hypocrisy-says-they"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Pezeshkian accuses Iran’s adversaries of hypocrisy, says they are seeking to shift blame for regiona"
-      }
-    },
-    {
-      "id": "evt_8e7c922e",
-      "title": "联合国维和部队将于明年逐步撤出黎巴嫩",
-      "summary": "联合国安理会投票通过一项决议，允许黎巴嫩维和特派团在部队任务期限结束后继续开展部分活动。",
-      "date": "2026-12-18T19:57:35Z",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "category": "diplomatic",
-      "location": {
-        "lat": 33.8938,
-        "lng": 35.5018,
-        "name": "黎巴嫩"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "UN peacekeepers to phase out Lebanon withdrawal over next year"
-      }
-    },
-    {
       "id": "evt_02a3e01c",
       "title": "和平委员会与开罗签署协议，在埃及培训加沙新警察部队",
-      "summary": "这支新的文职部队将根据从哈马斯移交管治权的计划，协助管理加沙。",
+      "summary": "这支新的文职部队将根据从哈马斯移交管辖权的计划，协助管理加沙。",
       "date": "2026-12-18T02:02:10Z",
       "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -742,8 +2564,8 @@ const siteData = {
     },
     {
       "id": "evt_9cf82791",
-      "title": "与沙特有关的油轮在吉布提海岸附近发生火灾，7人失踪",
-      "summary": "吉布提表示，油轮起火原因不明，但印度表示油轮遭到袭击，失踪人员中包括两名印度海员。",
+      "title": "与沙特有关的油轮在吉布提海岸附近失火，7人失踪",
+      "summary": "吉布提表示，油轮起火的原因尚不清楚，但印度表示油轮遭到了袭击，失踪人员中包括两名印度海员。",
       "date": "2026-12-17T14:42:20Z",
       "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -854,8 +2676,8 @@ const siteData = {
     },
     {
       "id": "evt_31c731e5",
-      "title": "特朗普将于下周在佛罗里达州接待以色列新总理",
-      "summary": "这将是这位前军方首脑自周四获得以色列议员的足够支持以组建政府以来的首次与特朗普会晤。",
+      "title": "特朗普将于下周在佛罗里达州会见以色列新总理",
+      "summary": "这将是自这位前军方首脑周四获得以色列议员的足够支持以组建政府以来的首次与特朗普会晤。",
       "date": "2026-12-14T05:17:58Z",
       "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -883,7 +2705,7 @@ const siteData = {
     {
       "id": "evt_30b2778e",
       "title": "以色列新任外交部长表示，加沙人的苦难是一场“人间悲剧”",
-      "summary": "在首次重要讲话中，雅伊尔·拉皮德表示，加沙地带巴勒斯坦人的困境“对以色列的安全毫无助益”。",
+      "summary": "在首次重要讲话中，亚伊尔·拉皮德表示，加沙地带巴勒斯坦人的困境“对以色列的安全毫无助益”。",
       "date": "2026-12-13T18:45:13Z",
       "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -906,118 +2728,6 @@ const siteData = {
       "originalTexts": {
         "fa": null,
         "en": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'"
-      }
-    },
-    {
-      "id": "evt_643d3376",
-      "title": "加沙医生救活了在以色列空袭中丧生的母亲所生下的婴儿",
-      "summary": "以色列新任总理加迪·艾森科特（Gadi Eisenkot）上任之初，人们曾抱持谨慎的乐观态度，但最近的袭击事件打破了这种乐观情绪。",
-      "date": "2026-12-12T12:44:39Z",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Gaza doctors save baby delivered from mother killed in Israeli air strike"
-      }
-    },
-    {
-      "id": "evt_47beb4ec",
-      "title": "加迪·艾森科特成为以色列新总理——这会如何改变该国？",
-      "summary": "这位前军方首脑领导了以色列历史上最多元的联合政府，将本雅明·内塔尼亚胡赶下台。",
-      "date": "2026-12-11T00:12:22Z",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Gadi Eisenkot is Israel's new PM – how could it change the country?"
-      }
-    },
-    {
-      "id": "evt_252f8e65",
-      "title": "阿萨德上台两年后，叙利亚的乐观情绪让位于现实主义",
-      "summary": "这里可能更加稳定和安全，但许多叙利亚人表示，现在的生活比在阿萨德统治时期还要艰难。",
-      "date": "2026-12-08T05:53:15Z",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "category": "diplomatic",
-      "location": {
-        "lat": 33.5138,
-        "lng": 36.2765,
-        "name": "叙利亚"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Two years after Assad, optimism gives way to realism in Syria"
-      }
-    },
-    {
-      "id": "evt_13b0ba75",
-      "title": "保护巴勒斯坦人免受西岸定居者袭击的以色列退役将军",
-      "summary": "在今年定居者暴力行为激增之后，他们正试图防止对采摘橄榄的巴勒斯坦人实施袭击。",
-      "date": "2026-12-01T06:12:20Z",
-      "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "The retired Israeli generals protecting Palestinians from West Bank settler attacks"
       }
     }
   ]
