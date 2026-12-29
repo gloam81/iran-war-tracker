@@ -1,11 +1,11 @@
-// 自动生成的数据 - 更新时间: 2026-12-28T04:09:25.740232Z
+// 自动生成的数据 - 更新时间: 2026-12-29T05:29:44.870587Z
 const siteData = {
   "metadata": {
     "title": "伊朗战争追踪",
-    "lastUpdate": "2026-12-28T04:09:25.740189Z",
-    "totalEvents": 30,
+    "lastUpdate": "2026-12-29T05:29:44.870532Z",
+    "totalEvents": 29,
     "sources": {
-      "international": 16,
+      "international": 15,
       "iranian": 14,
       "social": 0,
       "osm": 0
@@ -13,44 +13,16 @@ const siteData = {
   },
   "events": [
     {
-      "id": "evt_3e993622",
-      "title": "贝鲁特南部郊区发生三起爆炸",
-      "summary": "据报道，真主党的据点贝鲁特南部郊区发生了三起爆炸。",
-      "date": "2026-12-28T02:16:37Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+      "id": "evt_c33daa98",
+      "title": "摩洛哥与以色列的关系因加沙战争而面临公众的反对",
+      "summary": "在加沙战争的背景下，齐内卜·本塔希拉（Zineb Bentahila）被任命为摩洛哥首任驻以色列大使，这再次引发了对关系正常化的反对声音。",
+      "date": "2026-12-29T00:11:14Z",
+      "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 32.0,
-        "lng": 53.0,
-        "name": "中东地区"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Three explosions in Beirut’s southern suburbs"
-      }
-    },
-    {
-      "id": "evt_9149764a",
-      "title": "黎巴嫩贝鲁特郊区发生三起爆炸，多栋建筑被毁",
-      "summary": "黎巴嫩和以色列的安全部门消息来源提供了相互矛盾的报道，真主党大本营爆炸的起因尚不清楚。",
-      "date": "2026-12-28T01:52:16Z",
-      "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss"
         }
       ],
       "category": "military",
@@ -65,27 +37,27 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Three blasts destroy buildings in Lebanon’s Beirut suburbs"
+        "en": "Morocco’s Israel ties face public opposition over Gaza war"
       }
     },
     {
-      "id": "evt_fecb9d04",
-      "title": "伊朗战争直播：德黑兰将增加国防开支；贝鲁特发生爆炸",
-      "summary": "爆炸发生前一天，以色列军队在贝鲁特以南暗杀了真主党的一名指挥官。",
-      "date": "2026-12-28T00:00:00Z",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+      "id": "evt_39b702c5",
+      "title": "被伊朗监禁的英国夫妇呼吁国际社会提供帮助",
+      "summary": "克雷格·福尔曼和琳赛·福尔曼正在埃文监狱绝食抗议，他们敦促各国政府和国际组织帮助他们获得释放。",
+      "date": "2026-12-28T23:34:13Z",
+      "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss"
         }
       ],
       "category": "military",
       "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
+        "lat": 32.0,
+        "lng": 53.0,
+        "name": "中东地区"
       },
       "languages": [
         "zh",
@@ -93,20 +65,20 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Iran war live: Tehran to boost defence spending; blasts rock Beirut"
+        "en": "British couple imprisoned in Iran plead for international help"
       }
     },
     {
-      "id": "evt_6736cd73",
-      "title": "在鲁比奥的敦促下，美国可能即将入侵古巴",
-      "summary": "德黑兰——自2025年1月20日重返白宫以来，唐纳德·特朗普一直在马可·卢比奥的授意下考虑对古巴发动军事入侵。",
-      "date": "2026-12-27T17:52:10Z",
-      "url": "https://www.tehrantimes.com/news/533541/Possible-imminent-US-invasion-of-Cuba-at-Rubio-s-urging",
+      "id": "evt_4fab83c4",
+      "title": "礼萨·巴巴克将在德黑兰导演瓦茨拉夫·哈维尔的《寂寞的行板》朗读会",
+      "summary": "德黑兰——著名捷克作家兼政治异见人士瓦茨拉夫·哈维尔（Václav Havel）的戏剧《沉默的哀悼》（Largo Desolato）将于2027年1月2日（星期六）在德黑兰的伊朗沙赫尔剧院（Iranshahr Theater）上演一场朗读表演。",
+      "date": "2026-12-28T17:29:18Z",
+      "url": "https://www.tehrantimes.com/news/533568/Reza-Babak-to-direct-reading-of-V%C3%A1clav-Havel-s-Largo-Desolato",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533541/Possible-imminent-US-invasion-of-Cuba-at-Rubio-s-urging"
+          "url": "https://www.tehrantimes.com/news/533568/Reza-Babak-to-direct-reading-of-V%C3%A1clav-Havel-s-Largo-Desolato"
         }
       ],
       "category": "military",
@@ -121,20 +93,20 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Possible imminent US invasion of Cuba at Rubio’s urging"
+        "en": "Reza Babak to direct reading of Václav Havel’s ‘Largo Desolato’ in Tehran"
       }
     },
     {
-      "id": "evt_decd122c",
-      "title": "也门军队攻占塔伊兹据点，利雅得发电厂起火",
-      "summary": "德黑兰——周日，也门军队肃清了塔伊兹省马什拉阿-瓦-哈德南镇中心和萨勒赫县大片地区，同时在山区取得进展，并对利雅得的电网发动袭击，使其陷入危机。",
-      "date": "2026-12-27T17:51:38Z",
-      "url": "https://www.tehrantimes.com/news/533540/Yemeni-forces-overrun-Taiz-strongholds-as-Riyadh-power-plants",
+      "id": "evt_46113357",
+      "title": "《大臣之死》波斯语译本时隔48年后重新出版",
+      "summary": "德黑兰——俄罗斯形式主义学派领军人物尤里·尼古拉耶维奇·特尼亚诺夫的小说《公使之死》波斯语译本第二版时隔48年后在伊朗出版。",
+      "date": "2026-12-28T17:28:49Z",
+      "url": "https://www.tehrantimes.com/news/533572/Persian-translation-of-The-Death-of-Vazir-Mukhtar-republished",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533540/Yemeni-forces-overrun-Taiz-strongholds-as-Riyadh-power-plants"
+          "url": "https://www.tehrantimes.com/news/533572/Persian-translation-of-The-Death-of-Vazir-Mukhtar-republished"
         }
       ],
       "category": "military",
@@ -149,20 +121,20 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Yemeni forces overrun Taiz strongholds as Riyadh power plants burn"
+        "en": "Persian translation of “The Death of Vazir-Mukhtar” republished after 48 years"
       }
     },
     {
-      "id": "evt_436dcae8",
-      "title": "黎巴嫩最近的抗议活动过后，一切都将不再一样",
-      "summary": "德黑兰——本月早些时候，真主党发起的抗议运动进入第二十天，发生的事情绝非寻常。",
-      "date": "2026-12-27T17:51:14Z",
-      "url": "https://www.tehrantimes.com/news/533539/After-Lebanon-s-latest-protests-nothing-will-ever-be-the-same",
+      "id": "evt_5fbc2142",
+      "title": "关于基亚罗斯塔米的纪录片在第16届中国纪录片电影学院奖上获奖",
+      "summary": "德黑兰——由塞福拉·萨马迪安（Seifollah Samadian）执导的伊朗纪录片《与阿巴斯·基亚罗斯塔米同行》（On the Road with Abbas Kiarostami）在12月26日举行的第16届中国纪录片电影学院奖上获奖。",
+      "date": "2026-12-28T17:28:15Z",
+      "url": "https://www.tehrantimes.com/news/533573/Documentary-about-Kiarostami-wins-at-16th-China-Academy-Awards",
       "sources": [
         {
           "type": "iranian",
           "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533539/After-Lebanon-s-latest-protests-nothing-will-ever-be-the-same"
+          "url": "https://www.tehrantimes.com/news/533573/Documentary-about-Kiarostami-wins-at-16th-China-Academy-Awards"
         }
       ],
       "category": "military",
@@ -177,7 +149,315 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "After Lebanon’s latest protests, nothing will ever be the same"
+        "en": "Documentary about Kiarostami wins at 16th China Academy Awards for Documentary Films"
+      }
+    },
+    {
+      "id": "evt_a928a7ed",
+      "title": "议员：美国在伊朗边境部署了6000名武装分子，企图分裂该国",
+      "summary": "德黑兰——一位伊朗高级议员表示，美国已在伊朗北部边境武装部署了至少6000名官兵，这是其在40天战争期间肢解伊朗的计划的一部分。",
+      "date": "2026-12-28T17:27:49Z",
+      "url": "https://www.tehrantimes.com/news/533595/US-deployed-6-000-militants-along-Iran-s-borders-in-plot-to-divide",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533595/US-deployed-6-000-militants-along-Iran-s-borders-in-plot-to-divide"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "US deployed 6,000 militants along Iran’s borders in plot to divide country: Lawmaker"
+      }
+    },
+    {
+      "id": "evt_f2b012e8",
+      "title": "努力防止伊朗西部边境出现潜在紧张局势",
+      "summary": "《沙尔格报》探讨了伊拉克代表团在伊拉克近期政治和安全动荡之际访问德黑兰背后的目的。巴格达面临着两大重大挑战：一方面要对威胁其能源出口的油轮神秘袭击事件做出明确评估，另一方面又要防止与东部邻国的政治和安全紧张局势升级。",
+      "date": "2026-12-28T17:26:24Z",
+      "url": "https://www.tehrantimes.com/news/533594/Efforts-to-prevent-potential-tensions-on-Iran-s-western-borders",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533594/Efforts-to-prevent-potential-tensions-on-Iran-s-western-borders"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Efforts to prevent potential tensions on Iran’s western borders"
+      }
+    },
+    {
+      "id": "evt_24dc3b0d",
+      "title": "“我们将保卫我们的祖国”：古巴谴责美国对哈瓦那的袭击",
+      "summary": "德黑兰——古巴驻伊朗大使谴责美国对哈瓦那港设施的军事打击是一次无理的侵略行为，公然违反了《联合国宪章》和国际法的基本原则，并驳斥了华盛顿关于该设施被用于制造无人机、导弹和其他进攻性武器的说法是虚假的。",
+      "date": "2026-12-28T17:23:01Z",
+      "url": "https://www.tehrantimes.com/news/533593/We-will-defend-our-homeland-Cuba-condemns-US-strike-on-Havana",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533593/We-will-defend-our-homeland-Cuba-condemns-US-strike-on-Havana"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "‘We will defend our homeland’: Cuba condemns US strike on Havana"
+      }
+    },
+    {
+      "id": "evt_345598e2",
+      "title": "贝里：仇恨言论无法解决黎巴嫩面临的挑战",
+      "summary": "黎巴嫩议会议长纳比·贝里周日强调，停止以色列的袭击并结束对黎巴嫩领土的占领必须优先于所有其他国家优先事项，并呼吁国家机构和政治派别团结一致，共同应对以色列持续的军事升级。",
+      "date": "2026-12-28T17:20:36Z",
+      "url": "https://www.tehrantimes.com/news/533592/Challenges-facing-Lebanon-cannot-be-addressed-through-hate-speech",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533592/Challenges-facing-Lebanon-cannot-be-addressed-through-hate-speech"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "name": "以色列"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Challenges facing Lebanon cannot be addressed through hate speech: Berri"
+      }
+    },
+    {
+      "id": "evt_935a66e4",
+      "title": "伊朗谴责美国对古巴的袭击，敦促全球采取行动，追究华盛顿的责任",
+      "summary": "德黑兰——伊朗强烈谴责美国对古巴的军事袭击，呼吁国际社会对华盛顿采取坚决行动，并警告称，不维护国际法将进一步侵蚀全球秩序的基础。",
+      "date": "2026-12-28T17:18:59Z",
+      "url": "https://www.tehrantimes.com/news/533584/Iran-condemns-US-attack-on-Cuba-urges-global-action-to-hold",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533584/Iran-condemns-US-attack-on-Cuba-urges-global-action-to-hold"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iran condemns US attack on Cuba, urges global action to hold Washington accountable"
+      }
+    },
+    {
+      "id": "evt_cb586346",
+      "title": "韦拉亚提：任何外部势力都无法破坏伊朗与伊拉克的友谊",
+      "summary": "德黑兰——伊朗伊斯兰革命领袖顾问阿里·阿克巴尔·韦拉亚提（Ali Akbar Velayati）重申了伊朗与伊拉克之间根深蒂固的友好关系，强调任何域外势力都无法破坏这两个邻国之间长期的关系。",
+      "date": "2026-12-28T17:18:22Z",
+      "url": "https://www.tehrantimes.com/news/533587/Velayati-No-outside-power-can-undermine-Iran-Iraq-friendship",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533587/Velayati-No-outside-power-can-undermine-Iran-Iraq-friendship"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Velayati: No outside power can undermine Iran-Iraq friendship"
+      }
+    },
+    {
+      "id": "evt_ecefb517",
+      "title": "伊朗开展全国性网络演习，以加强数字主权和国家安全",
+      "summary": "德黑兰——伊朗已启动其第二次全国性网络安全演习，召集了30多家公共和私营部门组织参与这项旨在加强该国网络韧性并保护关键基础设施免受新兴数字威胁的举措。",
+      "date": "2026-12-28T17:18:01Z",
+      "url": "https://www.tehrantimes.com/news/533591/Iran-launches-nationwide-cyber-exercise-to-bolster-digital-sovereignty",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533591/Iran-launches-nationwide-cyber-exercise-to-bolster-digital-sovereignty"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iran launches nationwide cyber exercise to bolster digital sovereignty and national security"
+      }
+    },
+    {
+      "id": "evt_2b44b203",
+      "title": "阿拉格希向内阁通报伊拉克最新政治动态",
+      "summary": "德黑兰——伊朗外交部长阿巴斯·阿拉格齐周日向内阁通报了邻国伊拉克的最新政治动态，概述了德黑兰对不断变化局势的应对策略，以及为帮助维护稳定、加强伊拉克各政治团体之间对话所作的努力。",
+      "date": "2026-12-28T17:14:26Z",
+      "url": "https://www.tehrantimes.com/news/533589/Araghchi-briefs-cabinet-on-latest-political-developments-in",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533589/Araghchi-briefs-cabinet-on-latest-political-developments-in"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Araghchi briefs cabinet on latest political developments in Iraq"
+      }
+    },
+    {
+      "id": "evt_695e8f8d",
+      "title": "美国轰炸古巴，以使其“自由、快乐和成功”",
+      "summary": "德黑兰——古巴时间周一凌晨3点刚过，位于哈瓦那湾对岸、与老哈瓦那隔湾相望的卡萨布兰卡滨水区传来爆炸声。整夜都在下雨，在黑暗中醒来的居民最初将爆炸声误以为是雷声。接着，黑烟滚滚，燃烧的燃料散发出恶臭。",
+      "date": "2026-12-28T17:12:30Z",
+      "url": "https://www.tehrantimes.com/news/533582/US-bombs-Cuba-to-make-it-free-joyous-and-successful",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533582/US-bombs-Cuba-to-make-it-free-joyous-and-successful"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "US bombs Cuba to make it \"free, joyous, and successful\""
+      }
+    },
+    {
+      "id": "evt_a4384c4d",
+      "title": "巴盖伊：不解决制裁问题，与美国的直接谈判毫无意义",
+      "summary": "德黑兰——伊朗外交部发言人埃斯梅尔·巴盖伊周一表示，除非华盛顿准备解决其对伊朗的制裁和经济封锁，否则与美国的直接谈判将毫无意义。他还警告称，如果对伊朗或其盟友采取任何进一步的侵略行为，都将遭到更强有力的回击。",
+      "date": "2026-12-28T17:05:50Z",
+      "url": "https://www.tehrantimes.com/news/533588/Baqaei-Direct-talks-with-US-meaningless-without-addressing-sanctions",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533588/Baqaei-Direct-talks-with-US-meaningless-without-addressing-sanctions"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Baqaei: Direct talks with US meaningless without addressing sanctions"
+      }
+    },
+    {
+      "id": "evt_ff4b2897",
+      "title": "伊朗对泄露的万斯-贝森特信函作出回应：“心理战”",
+      "summary": "德黑兰——据美国和以色列媒体报道，本月早些时候，美国副总统J·D·万斯和财政部长斯科特·贝森特向伊朗发出一封机密书面函文，敦促德黑兰在几天内与华盛顿展开直接谈判，以防止局势进一步升级，并摆脱当前的“非战非和”状态。",
+      "date": "2026-12-28T16:55:49Z",
+      "url": "https://www.tehrantimes.com/news/533586/Iran-reacts-to-leaked-Vance-Bessent-letter-psychological-warfare",
+      "sources": [
+        {
+          "type": "iranian",
+          "name": "www.tehrantimes.com",
+          "url": "https://www.tehrantimes.com/news/533586/Iran-reacts-to-leaked-Vance-Bessent-letter-psychological-warfare"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iran reacts to leaked Vance-Bessent letter: \"psychological warfare\""
       }
     },
     {
@@ -209,317 +489,9 @@ const siteData = {
       }
     },
     {
-      "id": "evt_94b9a80a",
-      "title": "随着以色列在艾森科特领导下加剧地区侵略，黎巴嫩为穆罕默德·阿里·沙拉夫的逝世哀悼",
-      "summary": "德黑兰——黎巴嫩抵抗运动正在哀悼13个月内牺牲的第二位军事指挥官。周六晚，高级领导人穆罕默德·阿里·沙拉夫（人称哈吉·阿布·伊萨）在以色列对贝鲁特以南杜哈特·埃尔·霍斯的居民楼发动的空袭中殉难。",
-      "date": "2026-12-27T17:50:44Z",
-      "url": "https://www.tehrantimes.com/news/533542/Lebanon-mourns-Mohammad-Ali-Sharaf-as-Israel-s-regional-aggression",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533542/Lebanon-mourns-Mohammad-Ali-Sharaf-as-Israel-s-regional-aggression"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Lebanon mourns Mohammad Ali Sharaf as Israel’s regional aggression escalates under Eisenkot"
-      }
-    },
-    {
-      "id": "evt_b8885c6a",
-      "title": "烈士领袖推荐的关于伊朗日本烈士母亲的书籍被改编成电视剧",
-      "summary": "德黑兰——在伊朗电视剧《山村夫人》 《山村夫人》正在进行后期制作，饰演女主角的女演员首张剧照已发布。",
-      "date": "2026-12-27T17:50:15Z",
-      "url": "https://www.tehrantimes.com/news/533538/Book-endorsed-by-Martyr-Leader-about-mother-of-Japanese-martyr",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533538/Book-endorsed-by-Martyr-Leader-about-mother-of-Japanese-martyr"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Book endorsed by Martyr Leader about mother of Japanese martyr in Iran adapted into series"
-      }
-    },
-    {
-      "id": "evt_04192598",
-      "title": "伊朗动画片《守护者的传承》将在俄罗斯上映",
-      "summary": "德黑兰——由埃马德·拉赫马尼（Emad Rahmani）和梅赫达德·梅赫拉比·加尔加里（Mehrdad Mehrabi Gargari）联合执导的伊朗动画剧情片《守护者的传承》（Legacy of the Guardian）已签署发行协议，将在俄罗斯影院上映。",
-      "date": "2026-12-27T17:49:49Z",
-      "url": "https://www.tehrantimes.com/news/533535/Iranian-animation-Legacy-of-the-Guardian-to-be-released-in",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533535/Iranian-animation-Legacy-of-the-Guardian-to-be-released-in"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iranian animation “Legacy of the Guardian” to be released in Russia"
-      }
-    },
-    {
-      "id": "evt_a936983d",
-      "title": "世界各地的漫画家呼吁人们关注米纳卜儿童的悲剧",
-      "summary": "德黑兰——来自世界各地的漫画家参与了一项国际艺术倡议，以纪念在伊朗南部米纳卜的沙贾雷·泰耶贝学校（Shajareh Tayyebeh School）遭美国袭击中遇难的儿童。数十位艺术家通过画作凸显战争对儿童造成的毁灭性后果，并呼吁保护儿童的基本权利。",
-      "date": "2026-12-27T17:49:10Z",
-      "url": "https://www.tehrantimes.com/news/533531/Cartoonists-worldwide-draw-attention-to-Minab-children-s-tragedy",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533531/Cartoonists-worldwide-draw-attention-to-Minab-children-s-tragedy"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Cartoonists worldwide draw attention to Minab children's tragedy"
-      }
-    },
-    {
-      "id": "evt_8f811997",
-      "title": "阿拉格齐与古巴外长会谈，伊朗重申对古巴的支持",
-      "summary": "德黑兰——伊朗外交部长阿巴斯·阿拉格齐在与古巴外交部长布鲁诺·罗德里格斯·帕里利亚的通话中重申，德黑兰声援古巴，并反对美国对该岛国的威胁。",
-      "date": "2026-12-27T17:48:36Z",
-      "url": "https://www.tehrantimes.com/news/533549/Iran-reaffirms-support-for-Cuba-as-Araghchi-speaks-with-Cuban",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533549/Iran-reaffirms-support-for-Cuba-as-Araghchi-speaks-with-Cuban"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iran reaffirms support for Cuba as Araghchi speaks with Cuban counterpart"
-      }
-    },
-    {
-      "id": "evt_77969b2f",
-      "title": "佩泽什基安敦促伊朗和阿塞拜疆保护双边关系免受外国干涉",
-      "summary": "德黑兰——伊朗总统马苏德·佩泽什基安呼吁加强伊朗与阿塞拜疆共和国之间的合作，并警告称，不应允许外来干涉和挑衅破坏这两个邻国之间长期存在的联系。",
-      "date": "2026-12-27T17:48:18Z",
-      "url": "https://www.tehrantimes.com/news/533546/Pezeshkian-urges-Iran-Azerbaijan-to-shield-ties-from-foreign",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533546/Pezeshkian-urges-Iran-Azerbaijan-to-shield-ties-from-foreign"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Pezeshkian urges Iran, Azerbaijan to shield ties from foreign interference"
-      }
-    },
-    {
-      "id": "evt_5e5fe5fd",
-      "title": "据报道，多艘油轮在霍尔木兹海峡附近发生多起火灾。",
-      "summary": "德黑兰——据伊朗海军的声明，周日，有四艘油轮在霍尔木兹海峡附近因触碰水雷而在多起独立事件中起火。",
-      "date": "2026-12-27T17:48:02Z",
-      "url": "https://www.tehrantimes.com/news/533555/Oil-tankers-reportedly-catch-fire-in-separate-incidents-near",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533555/Oil-tankers-reportedly-catch-fire-in-separate-incidents-near"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Oil tankers reportedly catch fire in separate incidents near Strait of Hormuz"
-      }
-    },
-    {
-      "id": "evt_b0cc3eb8",
-      "title": "阿拉格奇强调伊朗与乌兹别克斯坦的历史渊源",
-      "summary": "德黑兰——伊朗外交部长阿巴斯·阿拉格齐表示，伊朗与乌兹别克斯坦以及更广泛的中亚地区的联系植根于共同的历史和文明传承，并呼吁两国将长期的文化纽带转化为更牢固的经济、科学和区域合作框架。",
-      "date": "2026-12-27T17:47:47Z",
-      "url": "https://www.tehrantimes.com/news/533543/Araghchi-highlights-Iran-Uzbekistan-historical-ties",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533543/Araghchi-highlights-Iran-Uzbekistan-historical-ties"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Araghchi highlights Iran-Uzbekistan historical ties"
-      }
-    },
-    {
-      "id": "evt_0f9197fc",
-      "title": "礼萨伊誓言挫败美国破坏伊朗-伊拉克关系的企图",
-      "summary": "德黑兰——伊朗最高国家安全委员会秘书莫森·礼萨伊（Mohsen Rezaei）誓言，德黑兰将挫败美国破坏伊朗与伊拉克关系的企图，并呼吁伊拉克各政治派别维护国家团结，对华盛顿企图在该国重拾影响力的举动保持警惕。",
-      "date": "2026-12-27T17:47:27Z",
-      "url": "https://www.tehrantimes.com/news/533552/Rezaei-vows-to-foil-US-efforts-to-undermine-Iran-Iraq-ties",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533552/Rezaei-vows-to-foil-US-efforts-to-undermine-Iran-Iraq-ties"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Rezaei vows to foil US efforts to undermine Iran-Iraq ties"
-      }
-    },
-    {
-      "id": "evt_1fc7cfbc",
-      "title": "佩泽什基安敦促加强区域团结、扩大外交接触，以对抗美国的压力",
-      "summary": "德黑兰——伊朗总统马苏德·佩泽什基安呼吁加强区域合作，并与亚洲和欧洲各国开展更紧密的外交接触，他表示，邻国和区域国家之间的团结对于抵御美国的压力以及促进和平、稳定和经济发展至关重要。",
-      "date": "2026-12-27T17:47:06Z",
-      "url": "https://www.tehrantimes.com/news/533550/Pezeshkian-urges-regional-unity-wider-diplomatic-engagement",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533550/Pezeshkian-urges-regional-unity-wider-diplomatic-engagement"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Pezeshkian urges regional unity, wider diplomatic engagement to counter US pressure"
-      }
-    },
-    {
-      "id": "evt_5c3f776e",
-      "title": "加利巴夫表示，美国和以色列在与伊朗的对抗中未能实现目标",
-      "summary": "德黑兰——伊朗议会议长穆罕默德·巴盖尔·加利巴夫周日表示，尽管美国和以色列拥有相当强大的军事实力，但在军事和政治上对抗伊朗方面，两国均未实现其目标。",
-      "date": "2026-12-27T17:46:50Z",
-      "url": "https://www.tehrantimes.com/news/533547/US-Israel-have-failed-to-achieve-goals-in-confrontation-with",
-      "sources": [
-        {
-          "type": "iranian",
-          "name": "www.tehrantimes.com",
-          "url": "https://www.tehrantimes.com/news/533547/US-Israel-have-failed-to-achieve-goals-in-confrontation-with"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 35.6892,
-        "lng": 51.389,
-        "name": "德黑兰, 伊朗"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "US, Israel have failed to achieve goals in confrontation with Iran, Qalibaf says"
-      }
-    },
-    {
       "id": "evt_63104632",
       "title": "贝鲁特航班在街头抗议导致停飞后恢复运营",
-      "summary": "在真主党与政府多年来最激烈的对抗中，旅客被迫步行拖着行李。",
+      "summary": "在真主党与政府多年来最严重的对抗中，旅客被迫步行拖拽行李。",
       "date": "2026-12-27T09:18:03Z",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -546,7 +518,7 @@ const siteData = {
     },
     {
       "id": "evt_a7e76374",
-      "title": "巴勒斯坦官员向BBC透露，土耳其出于对以色列暗杀的担忧，对哈马斯领导人实施保护。",
+      "title": "巴勒斯坦官员向BBC透露，土耳其出于对以色列暗杀的担忧，将哈马斯领导人置于保护之下",
       "summary": "该官员声称，土耳其告诉哈利勒·哈亚，他们已追踪到秘密消息，表明以色列密谋在那里暗杀哈马斯领导人。",
       "date": "2026-12-26T19:03:59Z",
       "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
@@ -574,7 +546,7 @@ const siteData = {
     },
     {
       "id": "evt_215a7d4d",
-      "title": "前叙利亚宪兵司令因赛奈亚监狱酷刑被判处死刑",
+      "title": "前叙利亚宪兵司令因赛德纳亚监狱酷刑被判处死刑",
       "summary": "阿克拉姆·阿卜杜拉曾控制这座臭名昭著的监狱长达三年，大赦国际称之为“人间屠宰场”。",
       "date": "2026-12-23T18:54:05Z",
       "url": "https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&at_campaign=rss",
@@ -631,7 +603,7 @@ const siteData = {
     {
       "id": "evt_e1dfcfb8",
       "title": "英国外交部表示，伊朗对英国夫妇的拘留是任意的",
-      "summary": "来自东萨塞克斯的林赛·福尔曼和克雷格·福尔曼于2025年1月在伊朗被拘留。",
+      "summary": "来自东萨塞克斯的林赛·福尔曼（Lindsay Foreman）和克雷格·福尔曼（Craig Foreman）于2025年1月在伊朗被拘留。",
       "date": "2026-12-23T13:54:28Z",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkdl04202o?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -659,7 +631,7 @@ const siteData = {
     {
       "id": "evt_ea933030",
       "title": "空袭造成17人死亡后，胡塞武装和也门政府相互指责",
-      "summary": "胡塞武装称，沙特飞机轰炸了一处平民营地，但政府表示，该地区被一枚胡塞武装的弹道导弹击中。",
+      "summary": "胡塞武装称，沙特飞机轰炸了一处平民营地，但政府称该地区被胡塞武装的弹道导弹击中。",
       "date": "2026-12-22T17:11:51Z",
       "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -687,7 +659,7 @@ const siteData = {
     {
       "id": "evt_d1c0ab2a",
       "title": "伊朗指责美国在伊拉克发动致命无人机袭击",
-      "summary": "美国尚未就其周一在伊拉克南部袭击一辆汽车、造成三名伊朗人和一名伊拉克人死亡的指控发表评论。",
+      "summary": "美国尚未就其周一在伊拉克南部撞击一辆汽车、造成三名伊朗人和一名伊拉克人死亡的指控发表评论。",
       "date": "2026-12-22T12:47:13Z",
       "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -742,8 +714,8 @@ const siteData = {
     },
     {
       "id": "evt_f5982932",
-      "title": "卫生官员称，在艾森科特与和平委员会会晤后，以色列对加沙的空袭造成7人死亡",
-      "summary": "以色列军方表示，空袭的目标是哈马斯武装人员，其中一次空袭炸死了一名躲在联合国办公楼（已关闭）内的儿童。",
+      "title": "卫生官员称，在艾森科特会见和平委员会后，以色列对加沙的空袭造成七人死亡。",
+      "summary": "以色列军方表示，空袭的目标是哈马斯武装人员，其中一次空袭炸死了一名躲在已关闭的联合国办公楼内的儿童。",
       "date": "2026-12-21T22:44:35Z",
       "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -798,8 +770,8 @@ const siteData = {
     },
     {
       "id": "evt_18f2c8b3",
-      "title": "霍尔木兹海峡船舶遇袭事件创下新的周记录",
-      "summary": "据报道，12月14日至20日期间，有13艘船只（大多为油轮）在霍尔木兹海峡和波斯湾北部遭到袭击。",
+      "title": "霍尔木兹海峡船舶袭击事件创下新的周记录",
+      "summary": "据报道，12月14日至20日期间，有13艘船只（大多为油轮）在海峡和海湾北部遭到袭击。",
       "date": "2026-12-21T14:02:10Z",
       "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
       "sources": [
