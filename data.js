@@ -1,11 +1,11 @@
-// 自动生成的数据 - 更新时间: 2026-12-31T04:37:52.795063Z
+// 自动生成的数据 - 更新时间: 2027-01-01T04:53:10.543044Z
 const siteData = {
   "metadata": {
     "title": "伊朗战争追踪",
-    "lastUpdate": "2026-12-31T04:37:52.795019Z",
-    "totalEvents": 31,
+    "lastUpdate": "2027-01-01T04:53:10.542995Z",
+    "totalEvents": 29,
     "sources": {
-      "international": 19,
+      "international": 17,
       "iranian": 12,
       "social": 0,
       "osm": 0
@@ -13,23 +13,23 @@ const siteData = {
   },
   "events": [
     {
-      "id": "evt_e90eb1e4",
-      "title": "以色列总统谴责针对阿拉伯少数族裔的种族主义袭击",
-      "summary": "以色列总统伊萨克·赫尔佐格谴责针对以色列巴勒斯坦公民的种族主义袭击。",
-      "date": "2026-12-31T03:05:58Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+      "id": "evt_9479c0ec",
+      "title": "值此新年之际，加沙的家庭生活在恶劣的条件下",
+      "summary": "加沙地带数千个流离失所的巴勒斯坦家庭仍在极其绝望的条件下生活。",
+      "date": "2027-01-01T02:45:44Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss"
         }
       ],
       "category": "military",
       "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
+        "lat": 31.5,
+        "lng": 34.47,
+        "name": "加沙"
       },
       "languages": [
         "zh",
@@ -37,55 +37,27 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Israeli president condemns racist attacks against Arab minority"
+        "en": "Gaza families live in dire conditions as world ushers in New Year"
       }
     },
     {
-      "id": "evt_15cff83e",
-      "title": "随着维和人员任务期限的结束，古特雷斯赞扬联黎部队在黎巴嫩的使命",
-      "summary": "尽管联黎部队的任务期限已结束，但联黎部队仍将于2027年底前完成从黎巴嫩的撤离。",
-      "date": "2026-12-31T03:03:33Z",
-      "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+      "id": "evt_3cdb02a6",
+      "title": "特朗普暗示不会立即对伊朗发动袭击，而德黑兰则表示“已做好战争准备”",
+      "summary": "由于人们担心美国与伊朗之间再次爆发敌对行动，该地区的 дипломатические努力正在加紧。",
+      "date": "2027-01-01T00:16:17Z",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss"
-        }
-      ],
-      "category": "diplomatic",
-      "location": {
-        "lat": 33.8938,
-        "lng": 35.5018,
-        "name": "黎巴嫩"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends"
-      }
-    },
-    {
-      "id": "evt_4e7ac767",
-      "title": "以色列无人机袭击黎巴嫩北部一辆叙利亚客车",
-      "summary": "一架以色列无人机袭击了黎巴嫩北部的一辆叙利亚客车，据称该车正运载运往真主党的武器。",
-      "date": "2026-12-31T00:45:45Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
         }
       ],
       "category": "military",
       "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
       },
       "languages": [
         "zh",
@@ -93,20 +65,48 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Israeli drone strikes Syrian passenger bus in north Lebanon"
+        "en": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’"
       }
     },
     {
-      "id": "evt_eac5a7fc",
-      "title": "伊朗战争直播：更多油轮在霍尔木兹海峡触雷后起火",
-      "summary": "在特朗普准备与他的团队商讨伊朗问题之际，又有更多油轮在霍尔木兹海峡触雷起火。",
-      "date": "2026-12-31T00:00:00Z",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+      "id": "evt_a6a9ee4f",
+      "title": "伊朗战争直播：特朗普表示，在伊朗问题上“没有迫在眉睫的威胁”，美国正在权衡各种选择",
+      "summary": "特朗普表示，在伊朗问题上“没有迫在眉睫的事情”，并指责德黑兰“行为不当”，与此同时，美国官员正在权衡下一步行动。",
+      "date": "2027-01-01T00:00:00Z",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
       "sources": [
         {
           "type": "international",
           "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss"
+        }
+      ],
+      "category": "military",
+      "location": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "德黑兰, 伊朗"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "originalTexts": {
+        "fa": null,
+        "en": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options"
+      }
+    },
+    {
+      "id": "evt_5a0cc070",
+      "title": "据报道，特朗普正在考虑对伊朗发动大规模袭击，伊朗警告称已“严阵以待”。",
+      "summary": "有报道称，美国总统周三在一次会议上讨论了恢复大规模作战行动，受此影响，油价飙升逾6%。",
+      "date": "2026-12-31T12:33:17Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "type": "international",
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
         }
       ],
       "category": "military",
@@ -121,35 +121,7 @@ const siteData = {
       ],
       "originalTexts": {
         "fa": null,
-        "en": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines"
-      }
-    },
-    {
-      "id": "evt_6e4242c4",
-      "title": "以色列总统在巴勒斯坦公民遭到袭击后谴责种族主义",
-      "summary": "赫尔佐格向以色列的巴勒斯坦公民表示，对任何形式的种族主义都“零容忍”。",
-      "date": "2026-12-30T23:29:19Z",
-      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "www.aljazeera.com",
-          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "name": "以色列"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Israeli president condemns racism after attacks on Palestinian citizens"
+        "en": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes"
       }
     },
     {
@@ -182,8 +154,8 @@ const siteData = {
     },
     {
       "id": "evt_fac0e722",
-      "title": "伊拉克人将举行大规模集会，纪念美国刺杀苏莱曼尼和穆汉迪斯七周年",
-      "summary": "德黑兰——伊拉克人民动员组织（PMU）呼吁于2027年1月2日在巴格达举行大规模集会，以纪念美国暗杀伊朗伊斯兰革命卫队（IRGC）圣城部队指挥官卡西姆·苏莱曼尼将军、伊拉克指挥官阿布·马赫迪·穆汉迪斯及其同伴七周年。",
+      "title": "伊拉克人将举行大规模集会，纪念苏莱曼尼和穆汉迪斯被美国暗杀七周年",
+      "summary": "德黑兰——伊拉克人民动员部队（PMU）呼吁于2027年1月2日在巴格达举行大规模集会，纪念美国暗杀伊朗伊斯兰革命卫队（IRGC）圣城部队指挥官卡西姆·苏莱曼尼将军、伊拉克指挥官阿布·马赫迪·穆罕迪斯及其同伴七周年。",
       "date": "2026-12-30T17:57:27Z",
       "url": "https://www.tehrantimes.com/news/533674/Iraqis-to-hold-mass-rally-marking-seventh-anniversary-of-US-assassination",
       "sources": [
@@ -211,7 +183,7 @@ const siteData = {
     {
       "id": "evt_71c71403",
       "title": "奇幻小说系列《Dungeon Crawler Carl》第一卷波斯文版现已出版",
-      "summary": "德黑兰——美国作家马特·丁尼曼（Matt Dinniman）的科幻文学角色扮演游戏（LitRPG）系列丛书《Dungeon Crawler Carl》的第一卷已翻译成波斯文，并在全国各地的书店上架。",
+      "summary": "德黑兰——美国作家马特·丁尼曼（Matt Dinniman）的科幻文学角色扮演游戏（LitRPG）系列丛书《地牢爬行者卡尔》（Dungeon Crawler Carl）的第一卷已翻译成波斯文，并在全国各地的书店上架。",
       "date": "2026-12-30T17:47:37Z",
       "url": "https://www.tehrantimes.com/news/533653/First-volume-of-fantasy-book-series-Dungeon-Crawler-Carl-available",
       "sources": [
@@ -239,7 +211,7 @@ const siteData = {
     {
       "id": "evt_dccca48f",
       "title": "IAF将放映韩国动作恐怖片《釜山行》",
-      "summary": "德黑兰——德黑兰的伊朗艺术家论坛（IAF）将于周五放映由延尚昊执导的2016年韩国动作恐怖片《釜山行》。",
+      "summary": "德黑兰——德黑兰的伊朗艺术家论坛（IAF）将于周五放映由延相昊执导的2016年韩国动作恐怖片《釜山行》。",
       "date": "2026-12-30T17:47:15Z",
       "url": "https://www.tehrantimes.com/news/533654/IAF-to-show-Korean-action-horror-film-Train-to-Busan",
       "sources": [
@@ -267,7 +239,7 @@ const siteData = {
     {
       "id": "evt_a1dc70ab",
       "title": "“十二”艺术展通过音乐和书法探索鲁米诗歌",
-      "summary": "德黑兰——一场以波斯神秘主义诗人贾拉勒丁·鲁米（Jalal al-Din Rumi）的《沙姆斯诗集》（Divan-e Shams）中的十二首加扎勒诗（ghazal）为灵感的艺术展览正在德黑兰米拉德塔（Milad Tower）的天穹厅（Sky Dome）举办，通过多媒体形式将音乐与书法绘画相结合，呈现这位诗人的文学遗产。",
+      "summary": "德黑兰——一场以波斯神秘主义诗人贾拉勒·丁·鲁米（Jalal al-Din Rumi）的《沙姆斯诗集》（Divan-e Shams）中的十二首抒情诗为灵感的艺术展览正在德黑兰米拉德塔的天穹厅（Sky Dome）举行，通过多媒体形式将音乐与书法绘画相结合，呈现这位诗人的文学遗产。",
       "date": "2026-12-30T17:46:45Z",
       "url": "https://www.tehrantimes.com/news/533652/Twelve-art-exhibition-explores-Rumi-s-poetry-through-music",
       "sources": [
@@ -294,8 +266,8 @@ const siteData = {
     },
     {
       "id": "evt_60c1f2f8",
-      "title": "伊朗摄影师荣获中国南荡湿地摄影大赛最高奖",
-      "summary": "德黑兰——伊朗环境摄影师Mehdi Mohebipour凭借在伊朗北部米扬卡莱国际湿地拍摄的照片《湿地的死亡》（Death of the Wetland）在中国2026年南岗国际湿地摄影大赛的“全球湿地”类别中荣获一等奖。",
+      "title": "伊朗摄影师荣获中国南岗湿地摄影大赛最高奖",
+      "summary": "德黑兰——伊朗环境摄影师Mehdi Mohebipour凭借在伊朗北部米扬卡莱国际湿地拍摄的照片《湿地的消亡》（Death of the Wetland）荣获中国2024年南岗国际湿地摄影大赛“全球湿地”类别的头等奖。",
       "date": "2026-12-30T17:46:15Z",
       "url": "https://www.tehrantimes.com/news/533651/Iranian-photographer-wins-top-prize-at-China-s-Nandagang-wetland",
       "sources": [
@@ -323,7 +295,7 @@ const siteData = {
     {
       "id": "evt_b829aa38",
       "title": "小丑回来了",
-      "summary": "德黑兰——唐纳德·特朗普又一次发表了他最喜欢的宣言：“我们赢得了战争。” 据报道，他在1月至12月期间重复了66次这一说法。但如果美国已经取得了如此决定性的胜利，为什么其总统还要不断宣布这一点？重复并不能将战略失败变为胜利。到了某个时候，这种宣告本身就会沦为笑柄。",
+      "summary": "德黑兰——唐纳德·特朗普又一次发表了他最喜爱的宣言：“我们赢得了战争。” 据报道，他在1月至12月期间重复了66次这一说法。但如果美国已经取得了如此决定性的胜利，为什么其总统还要不断宣布这一点？重复并不能将战略失败变为胜利。在某个时刻，这种宣告本身就会沦为笑柄。",
       "date": "2026-12-30T17:45:02Z",
       "url": "https://www.tehrantimes.com/news/533669/The-joker-is-back",
       "sources": [
@@ -351,7 +323,7 @@ const siteData = {
     {
       "id": "evt_8d6d586a",
       "title": "美国对古巴侵略背后的秘密",
-      "summary": "霍拉桑谈到了美国对古巴的军事袭击及其背后的动机。美国军方对古巴境内的目标发动了袭击，理由是据称存在先进武器，且这些武器据称正在为袭击美国领土做准备。这次袭击迅速招致众多政治人物的批评，特别是民主党人，并受到包括伊朗、中国、俄罗斯和法国在内多个国家的谴责。",
+      "summary": "霍拉桑谈到了美国对古巴的军事袭击及其背后的动机。美国军方对古巴境内的目标发动了袭击，理由是据称有先进武器存在，且据称正在为袭击美国领土做准备。这次袭击迅速招致众多政治人物的批评，尤其是民主党人，并受到包括伊朗、中国、俄罗斯和法国在内多个国家的谴责。",
       "date": "2026-12-30T17:44:47Z",
       "url": "https://www.tehrantimes.com/news/533671/The-secret-behind-US-aggression-on-Cuba",
       "sources": [
@@ -379,7 +351,7 @@ const siteData = {
     {
       "id": "evt_4b2c6332",
       "title": "伊朗伊斯兰革命卫队总司令：敌人别无选择，只能接受失败",
-      "summary": "德黑兰——伊朗伊斯兰革命卫队（IRGC）司令艾哈迈德·瓦希迪（Ahmad Vahidi）少将表示，敌人已被击败，除了接受失败外，别无出路，他将这一结果归功于伊朗部队的决心和信念。",
+      "summary": "德黑兰——伊朗伊斯兰革命卫队（IRGC）司令艾哈迈德·瓦希迪（Ahmad Vahidi）少将表示，敌人已被击败，除了接受失败外，别无出路，并认为这一结果归功于伊朗军队的决心和信念。",
       "date": "2026-12-30T17:36:38Z",
       "url": "https://www.tehrantimes.com/news/533667/IRGC-cheif-Enemy-has-no-choice-but-to-accept-defeat",
       "sources": [
@@ -490,8 +462,8 @@ const siteData = {
     },
     {
       "id": "evt_94e70b0b",
-      "title": "Flydubai副驾驶员将在阿联酋因劫机和恐怖主义指控受审",
-      "summary": "副驾驶员被指控计划使这架载有170多名乘客的飞往以色列的飞机坠毁。",
+      "title": "Flydubai副驾驶员将在阿联酋因劫机和恐怖主义指控出庭受审",
+      "summary": "副驾驶员被指控计划使这架载有170多名乘客飞往以色列的飞机坠毁。",
       "date": "2026-12-30T12:21:22Z",
       "url": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -602,8 +574,8 @@ const siteData = {
     },
     {
       "id": "evt_63104632",
-      "title": "贝鲁特航班在街头抗议导致停飞后恢复运营",
-      "summary": "在真主党与政府多年来最严重的对抗中，旅客被迫步行拖拽行李。",
+      "title": "贝鲁特航班在街头抗议活动导致停飞后恢复运营",
+      "summary": "在真主党与政府多年来最严重的对抗中，旅客被迫步行拖着行李。",
       "date": "2026-12-27T09:18:03Z",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -631,7 +603,7 @@ const siteData = {
     {
       "id": "evt_75a3868a",
       "title": "支持内塔尼亚胡的抗议者与以色列警方发生冲突，造成多人受伤",
-      "summary": "当数百名示威者冲破路障进入特拉维夫的主要高速公路时，防暴警察使用了眩晕手榴弹。",
+      "summary": "数百名示威者冲破路障，进入特拉维夫的主要高速公路，防暴警察使用眩晕手榴弹。",
       "date": "2026-12-27T09:13:58Z",
       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -658,7 +630,7 @@ const siteData = {
     },
     {
       "id": "evt_a7e76374",
-      "title": "巴勒斯坦官员向BBC透露，土耳其出于对以色列暗杀的担忧，将哈马斯领导人置于保护之下",
+      "title": "巴勒斯坦官员向BBC透露，土耳其出于对以色列暗杀的担忧，对哈马斯领导人实施保护。",
       "summary": "该官员声称，土耳其告诉哈利勒·哈亚，他们已追踪到秘密消息，表明以色列密谋在该地暗杀哈马斯领导人。",
       "date": "2026-12-26T19:03:59Z",
       "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
@@ -687,7 +659,7 @@ const siteData = {
     {
       "id": "evt_108bf47a",
       "title": "在被伊朗称为“军事目标”后，英国广播公司向联合国提出申诉",
-      "summary": "该广播公司表示，为其波斯语频道工作的记者及其家人正面临日益严重的威胁。",
+      "summary": "该广播公司表示，为其波斯语频道工作的记者及其家人面临的威胁日益加剧。",
       "date": "2026-12-23T20:17:22Z",
       "url": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -715,7 +687,7 @@ const siteData = {
     {
       "id": "evt_215a7d4d",
       "title": "前叙利亚宪兵司令因赛奈亚监狱酷刑被判处死刑",
-      "summary": "阿克拉姆·阿卜杜拉曾掌控这座臭名昭著的监狱长达三年，大赦国际称之为“人间屠宰场”。",
+      "summary": "阿克拉姆·阿卜杜拉曾控制这座臭名昭著的监狱长达三年，大赦国际称之为“人间屠宰场”。",
       "date": "2026-12-23T18:54:05Z",
       "url": "https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -771,7 +743,7 @@ const siteData = {
     {
       "id": "evt_ea933030",
       "title": "空袭造成17人死亡后，胡塞武装和也门政府相互指责",
-      "summary": "胡塞武装称，沙特飞机轰炸了一个平民营地，但政府称，该地区被一枚胡塞武装的弹道导弹击中。",
+      "summary": "胡塞武装称，沙特飞机轰炸了一处平民营地，但政府称，该地区被一枚胡塞武装的弹道导弹击中。",
       "date": "2026-12-22T17:11:51Z",
       "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
       "sources": [
@@ -794,34 +766,6 @@ const siteData = {
       "originalTexts": {
         "fa": null,
         "en": "Houthis and Yemen government trade blame after strike kills 17"
-      }
-    },
-    {
-      "id": "evt_d1c0ab2a",
-      "title": "伊朗指责美国在伊拉克发动致命无人机袭击",
-      "summary": "美国尚未就其周一在伊拉克南部袭击一辆汽车、造成三名伊朗人和一名伊拉克人死亡的指控发表评论。",
-      "date": "2026-12-22T12:47:13Z",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "type": "international",
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "category": "military",
-      "location": {
-        "lat": 33.3152,
-        "lng": 44.3661,
-        "name": "伊拉克"
-      },
-      "languages": [
-        "zh",
-        "en"
-      ],
-      "originalTexts": {
-        "fa": null,
-        "en": "Iran blames US for deadly drone strike in Iraq"
       }
     },
     {
